@@ -3,31 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Paper Bell: learning to trade with $10,000 of pretend money</title>
-<meta name="description" content="A public paper trading experiment. Real S&P 500 prices, pretend money, and a plain reason for every trade.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%23f2b705' stroke='%2317263a' stroke-width='2' d='M16 4c-6 0-8 5-8 10 0 6-3 7-3 10h22c0-3-3-4-3-10 0-5-2-10-8-10zM12 26a4 4 0 0 0 8 0z'/></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;800&display=swap">
+<title>Paper Bell: an AI trades $100,000 of pretend money</title>
+<meta name="description" content="A public paper trading desk. Real S&P 500 prices, live candlestick charts, pretend money, and a plain reason for every trade.">
+<meta name="theme-color" content="#0f161e">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%23f2b705' d='M16 4c-6 0-8 5-8 10 0 6-3 7-3 10h22c0-3-3-4-3-10 0-5-2-10-8-10zM12 26a4 4 0 0 0 8 0z'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Condensed:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.dataset.theme=localStorage.getItem("theme")||"dark"</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header>
-  <a class="brand" href="#today">
-    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c-6 0-8 5-8 10 0 6-3 7-3 10h22c0-3-3-4-3-10 0-5-2-10-8-10zM12 26a4 4 0 0 0 8 0z"/></svg>
-    Paper Bell
-  </a>
-  <nav aria-label="Pages">
-    <a href="#today">Today</a><a href="#trades">Trades</a><a href="#strategies">Strategies</a><a href="#videos">Daily videos</a><a href="#learn">Learn</a>
-  </nav>
+<header class="top">
+  <a class="brand" href="#trade"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c-6 0-8 5-8 10 0 6-3 7-3 10h22c0-3-3-4-3-10 0-5-2-10-8-10zM12 26a4 4 0 0 0 8 0z"/></svg>Paper Bell</a>
+  <nav aria-label="Pages"><a href="#trade">Trade</a><a href="#portfolio">Portfolio</a><a href="#strategies">Strategies</a><a href="#learning">Learning</a><a href="#news">News</a><a href="#videos">Videos</a><a href="#guide">Guide</a></nav>
+  <div class="status"><span id="bell"></span><button id="theme" type="button" aria-label="Switch between dark and light">Light</button></div>
 </header>
-<main id="main" tabindex="-1"><p class="loading">Loading the desk</p></main>
-<footer>
-  <p>Pretend money, real prices. This is a learning project, not advice to buy or sell anything. Prices come from Yahoo Finance and can be late or wrong.</p>
-  <p><a href="https://github.com/Anjan50/paper-bell">Code and full trade record on GitHub</a></p>
-</footer>
-<div id="tip" role="status" hidden></div>
+<section id="account" aria-label="Account"></section>
+<main id="main" tabindex="-1"><p class="empty">Loading the desk</p></main>
+<footer><span>Pretend money, real prices. A learning project, not advice. Prices come from Yahoo Finance and can be late or wrong.</span><a href="https://github.com/Anjan50/paper-bell">Full record on GitHub</a></footer>
 <script src="app.js" type="module"></script>
 </body>
 </html>

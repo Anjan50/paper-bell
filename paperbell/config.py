@@ -4,7 +4,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 
-START_CASH = 10_000.0
+START_CASH = 100_000.0
 FIRST_DAY = "2026-12-30"
 LAST_DAY = "2027-01-29"          # 21 trading days, then everything is sold and the test ends
 

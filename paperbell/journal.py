@@ -36,7 +36,7 @@ def plain(day):
     result = f"{'made' if pnl >= 0 else 'lost'} {money(pnl)}"
     total = day["equity"] - C.START_CASH
     scenes = [{"type": "open", "headline": f"Day {n}: the account {result}", "say": [
-        f"This is day {n} of {day['of']}. I started with ten thousand pretend dollars, and I trade them on real prices.",
+        f"This is day {n} of {day['of']}. I started with one hundred thousand pretend dollars, and I trade them on real prices.",
         f"Today the account {result}. It is now worth {money(day['equity'])}. In total I am {'up' if total >= 0 else 'down'} {money(total)}.",
         "Every price and every reason is saved on GitHub, so you can check all of it."]}]
     if spx:
@@ -81,13 +81,13 @@ def plain(day):
         f"My tip: {info['tip']}"]})
     learned = [e["text"] for e in day["events"] if e["kind"] == "learn"]
     scenes.append({"type": "lesson", "headline": "What I learned today", "points": ["One day proves nothing", "Small losses keep you in the game", "Write the reason down first"], "say":
-        (learned or ["Today's results were not big enough to change how much I trust any strategy. One day proves almost nothing, and I need many trades before I change my mind."]) +
+        (learned[:4] or ["Today's results were not big enough to change how much I trust any strategy. One day proves almost nothing, and I need many trades before I change my mind."]) +
         ["The habit I want you to copy is simple. Before you buy, write down why, and write down the price where you would admit you are wrong.",
          "If you cannot finish those two sentences, you do not have a trade yet."]})
     scenes.append({"type": "close", "headline": "See you after the next bell", "say": [
         "That is today. The live account, every trade and all the code are free to look at. The links are in the description.",
         "This is pretend money and a learning project. It is not advice to buy or sell anything. See you after the next closing bell."]})
-    title = f"Day {n}: I {'made' if pnl >= 0 else 'lost'} {money(pnl)} paper trading | $10,000 experiment"
+    title = f"Day {n}: I {'made' if pnl >= 0 else 'lost'} {money(pnl)} paper trading | $100,000 experiment"
     return {"date": day["date"], "title": title, "author": "automatic", "scenes": scenes}
 
 

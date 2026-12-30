@@ -93,7 +93,7 @@ def shoot(args):
         page.on("pageerror", lambda e: errors.append(str(e)))
         page.goto((HERE / "scenes.html").resolve().as_uri())
         page.evaluate("j => load(j)", payload)
-        page.evaluate("Promise.all([400,600,800].map(w => document.fonts.load(w + ' 40px \"Atkinson Hyperlegible Next\"')))")
+        page.evaluate("Promise.all([400,600,700].map(w => document.fonts.load(w + ' 40px \"IBM Plex Sans\"')))")
         for si in scenes:
             for bi in range(len(payload["scenes"][si]["say"])):
                 for f in range(1, MOVE + 1):
@@ -105,6 +105,23 @@ def shoot(args):
     if errors:
         raise RuntimeError(errors[0])
     return bad
+
+
+def candles(data, day):
+    """Real candles for the market and every trade, joined so that at most 80 fit on screen."""
+    def read(name, since):
+        p = data / f"candles/{name}.json"
+        rows = [r for r in json.loads(p.read_text(encoding="utf8")) if r[0] >= since] if p.exists() else []
+        k = -(-len(rows) // 80) or 1
+        parts = [rows[i:i + k] for i in range(0, len(rows), k)]
+        return [[g[0][0], g[0][1], max(r[2] for r in g), min(r[3] for r in g), g[-1][4], sum(r[5] for r in g)] for g in parts]
+    dawn = lambda t: t - 6 * 3600           # early enough to include the opening bell, late enough to leave out the day before
+    out = {t["id"]: read(f"trades/{t['id']}", dawn(t["bought"])) for t in day["sold"]}
+    out |= {t["id"]: read(t["symbol"], dawn(t["bought"])) for t in day["positions"]}
+    spx = next((i for i in day["market"].get("indexes", []) if i["symbol"] == "^GSPC"), None)
+    if spx and spx["points"]:
+        out["GSPC"] = [r[:5] for r in read("GSPC", spx["points"][0][0])]
+    return {k: v for k, v in out.items() if len(v) > 1}
 
 
 def main():
@@ -138,7 +155,7 @@ def main():
         w.setparams((1, 2, RATE, 0, "NONE", ""))
         w.writeframes((pcm * 32767).astype("<i2").tobytes())
 
-    payload = {"scenes": scenes, "day": day, "at": at, "label": a.label}
+    payload = {"scenes": scenes, "day": day, "candles": candles(data, day), "at": at, "label": a.label}
     order = sorted(range(len(scenes)), key=lambda i: -len(scenes[i]["say"]))
     with ThreadPoolExecutor(4) as pool:
         misfit = [x for r in pool.map(shoot, [(payload, order[k::4], work) for k in range(4) if order[k::4]]) for x in r]
@@ -163,7 +180,7 @@ def main():
         if mb <= MAX_MB:
             break
     (out / "thumbnail.png").write_bytes(b"")
-    subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", f"frames/00-{len(scenes[0]['say']) - 1:02d}-{MOVE}.jpg", "-vf", "crop=1920:880:0:0,pad=1920:1080:0:100:0xe6eee8,scale=1280:720", "thumbnail.png"], cwd=out, check=True)
+    subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", f"frames/00-{len(scenes[0]['say']) - 1:02d}-{MOVE}.jpg", "-vf", "crop=1920:880:0:0,pad=1920:1080:0:100:0x0f161e,scale=1280:720", "thumbnail.png"], cwd=out, check=True)
 
     secs = total / RATE
     stamp = lambda x: f"{int(x // 60)}:{int(x % 60):02d}"
@@ -178,7 +195,7 @@ CHAPTERS
 {chapters}
 
 ABOUT
-An AI starts with $10,000 of pretend money and trades S&P 500 stocks on real prices for 21 trading days. Every order, reason and mistake is saved in public. The trades are simulated. The script is written with AI, and the narration uses {"an AI version of my voice" if whose == "anjan" else "an AI voice"}.
+An AI starts with $100,000 of pretend money and trades S&P 500 stocks on real prices for 21 trading days. Every order, reason and mistake is saved in public. The trades are simulated. The script is written with AI, and the narration uses {"an AI version of my voice" if whose == "anjan" else "an AI voice"}.
 
 This is a learning project, not financial advice. Do not copy these trades. Past results do not predict future results.
 

@@ -12,15 +12,10 @@ from collections import defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from datetime import datetime
 
+from . import broker
 from . import config as C
 from . import market as M
 from . import strategies as S
-
-
-def trade_r(entry, exit_, stop):
-    """Result in R: +1 means the trade made what it risked, -1 means it lost what it risked."""
-    paid = entry * (1 + C.SLIPPAGE)
-    return (exit_ - paid) / (paid - stop)
 
 
 def swing_symbol(bars, key):
@@ -30,20 +25,10 @@ def swing_symbol(bars, key):
         i += 1
         if not p or bars[i]["l"] > p["limit"]:
             continue
-        entry, held, done = min(bars[i]["o"], p["limit"]), 0, None
-        for j in range(i, len(bars)):
-            b, held = bars[j], j - i + 1
-            if j > i and (held > p["max_days"] or (p["exit_ma"] and bars[j - 1]["c"] > S.mean([x["c"] for x in bars[j - p["exit_ma"]:j]]))):
-                done = (j, b["o"] * (1 - C.SLIPPAGE))
-            elif b["l"] <= p["stop"]:
-                done = (j, min(b["o"], p["stop"]) * (1 - C.SLIPPAGE))
-            elif j > i and p["target"] and b["h"] >= p["target"]:
-                done = (j, max(b["o"], p["target"]))
-            if done:
-                break
+        done = broker.play_swing(bars, i, p)
         if not done:
             break
-        out.append(trade_r(entry, done[1], p["stop"]))
+        out.append(broker.in_r(min(bars[i]["o"], p["limit"]), done[1], p["stop"]))
         i = done[0]
     return out
 
@@ -82,7 +67,7 @@ def day_symbol(bars):
                 if b["h"] >= p["target"]:
                     exit_ = max(b["o"], p["target"])
                     break
-            out[key].append(trade_r(entry, exit_, p["stop"]))
+            out[key].append(broker.in_r(entry, exit_, p["stop"]))
     return out
 
 

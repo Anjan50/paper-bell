@@ -11,13 +11,12 @@ import json
 import sys
 from datetime import date, datetime
 
-from . import broker, news
+from . import broker, learning, news
 from . import config as C
 from . import market as M
 from . import strategies as S
 
 INDEXES = {"^GSPC": "S&P 500", "^IXIC": "Nasdaq", "^DJI": "Dow", "^VIX": "Fear index (VIX)"}
-PRIOR_WEIGHT = 20       # the backtest counts as 20 trades, so live results take over within a few weeks
 
 
 def load(name, default):
@@ -31,34 +30,30 @@ def save(name, value):
     p.write_text(json.dumps(value, indent=1, ensure_ascii=False), encoding="utf8", newline="\n")
 
 
+def row(b):
+    return [b["t"]] + [round(b[k], 2) for k in "ohlc"] + [b["v"]]
+
+
+def save_rows(name, rows):
+    """Candles as [time, open, high, low, close, volume], one per line, so each commit only adds the new lines."""
+    p = C.DATA / name
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text("[" + ",\n".join(json.dumps(r, separators=(",", ":")) for r in rows) + "]", encoding="utf8", newline="\n")
+
+
 def day_number(day):
     days = M.trading_days(C.FIRST_DAY, C.LAST_DAY)
     return sum(d <= day for d in days), len(days)
 
 
-def strategies():
-    """Backtest numbers plus everything learned live."""
-    saved = load("strategies.json", {})
-    past = {**load("backtest-swing.json", {}), **load("backtest-day.json", {})}
-    out = {}
-    for key, info in S.INFO.items():
-        live = saved.get(key, {}).get("live", {"trades": 0, "wins": 0, "sum_r": 0.0, "pnl": 0.0})
-        b = past.get(key, {"trades": 0, "win_rate": 0.45, "avg_r": 0.0, "period": "none"})
-        n = live["trades"]
-        win = (b["win_rate"] * PRIOR_WEIGHT + live["wins"]) / (PRIOR_WEIGHT + n)
-        avg = (b["avg_r"] * PRIOR_WEIGHT + live["sum_r"]) / (PRIOR_WEIGHT + n)
-        status = "paused" if n >= 8 and avg < -0.15 else "full" if avg > 0.02 else "half"
-        out[key] = {**info, "backtest": b, "live": live, "win_chance": round(win, 3), "avg_r": round(avg, 3), "status": status}
-    return out
-
-
-def confidence(strat, mood, tone, adjust):
+def confidence(strat, mood, tone, adjust, learned=()):
     """My estimate of the chance that a trade makes money, with every ingredient listed."""
     parts = [["How often this setup has worked", round(strat["win_chance"] * 100)]]
     if mood:
         parts.append(["The whole market is " + ("rising" if mood > 0 else "falling"), 3 * mood])
     if tone:
         parts.append(["Recent headlines sound " + ("good" if tone > 0 else "bad"), 3 * tone])
+    parts += [list(p) for p in learned]
     if adjust:
         parts.append(["My own reading of the news", max(-10, min(10, adjust))])
     return max(20, min(75, sum(p[1] for p in parts))), parts
@@ -75,7 +70,8 @@ class Desk:
         self.trades = load("trades.json", [])
         self.events = load("events.json", [])
         self.notes = []
-        self.strat = strategies()
+        self.practice = load("practice.json", [])
+        _, self.strat, self.patterns, self.cal = learning.state()
 
     # ---- small helpers
     def say(self, kind, text, symbol=None, t=None):
@@ -105,10 +101,22 @@ class Desk:
             return "I already used my three new trades for today."
         return None
 
+    def learned(self, key, tone, sector):
+        """What my own past days say about a trade like this one, at most 10 points in total."""
+        now = learning.situation(S.INFO[key]["kind"], self.s["market"].get("mood", 0), tone, sector, learning.minute_of(self.now))
+        found = [("My own record: " + p["name"].lower(), p["points"]) for p in self.patterns if p["points"] and now.get(p["dim"]) == p["name"]]
+        if self.cal["points"]:
+            found.append(("Correcting my past " + ("overconfidence" if self.cal["points"] < 0 else "caution"), self.cal["points"]))
+        total = sum(v for _, v in found)
+        if abs(total) > 10:
+            found.append(("Limit on how much I change at once", (10 if total > 0 else -10) - total))
+        return found
+
     def plan(self, key, symbol, entry, stop, tone, facts):
         """Turn a setup into a sized trade, or say why not."""
         st, call = self.strat[key], self.calls().get("stocks", {}).get(symbol, {})
-        conf, parts = confidence(st, self.s["market"].get("mood", 0), tone, call.get("adjust", 0))
+        mood, who = self.s["market"].get("mood", 0), self.members()[symbol]
+        conf, parts = confidence(st, mood, tone, call.get("adjust", 0), self.learned(key, tone, who["sector"]))
         risk = C.RISK_FULL if st["status"] == "full" else C.RISK_HALF
         qty = broker.size(self.s["equity"], self.free_cash(), entry, stop, risk)
         no = ("This strategy is paused after poor results." if st["status"] == "paused" else
@@ -118,7 +126,7 @@ class Desk:
         why = S.why(key, facts)
         if call.get("reason") and not call.get("skip"):
             why += " " + call["reason"]
-        return {"strategy": key, "symbol": symbol, "name": self.members()[symbol]["name"], "sector": self.members()[symbol]["sector"],
+        return {"strategy": key, "symbol": symbol, "name": who["name"], "sector": who["sector"], "mood": mood, "tone": tone,
                 "qty": qty, "confidence": conf, "parts": parts, "why": why, "facts": facts, "no": no}
 
     def members(self):
@@ -135,10 +143,10 @@ class Desk:
         ideas = []
         for key, fn in S.SWING.items():
             found = [(sym, fn(b)) for sym, b in good.items()]
-            top = sorted(((s, p) for s, p in found if p), key=lambda x: -x[1]["score"])[:4]
+            top = sorted(((s, p) for s, p in found if p), key=lambda x: -x[1]["score"])[:8]
             for sym, p in top:
                 last = good[sym][-1]
-                ideas.append({**p, "strategy": key, "symbol": sym, "last": last["c"], "last_day": last["d"], "chart": [round(b["c"], 2) for b in good[sym][-60:]]})
+                ideas.append({**p, "strategy": key, "symbol": sym, "last": last["c"], "last_day": last["d"], "chart": [round(b["c"], 2) for b in good[sym][-30:]]})
         since = self.now - 3 * 86400
         heads, _ = M.many([i["symbol"] for i in ideas], lambda s: news.stock(s, since), 6)
         for i in ideas:
@@ -160,6 +168,11 @@ class Desk:
             if note:
                 p["exit_at"], p["exit_note"] = self.clock("09:30"), note
                 self.say("plan", f"I will sell {p['symbol']} at the open. {note}", p["symbol"])
+        self.daily = good
+        for old in (C.DATA / "candles").glob("*.json"):
+            old.unlink()            # rebuilt below for today's list; candles of finished trades live in candles/trades
+        index, _ = M.many(["^GSPC", "^IXIC", "^DJI"], lambda s: M.finished_days(M.chart(s)[0], self.now), 3)
+        self.daily = {**good, **index}
         self.s["prep_day"] = self.today
         self.say("plan", f"Checked {len(good)} stocks and found {len(ideas)} ideas worth a closer look.")
 
@@ -190,19 +203,19 @@ class Desk:
         used = {x["symbol"] for x in self.s["positions"]}
         sectors = [x["sector"] for x in self.s["positions"]]
         for i in self.s["ideas"]:
-            if len(self.s["orders"]) >= 2:      # leave room for day trades
-                break
             i.update(self.plan(i["strategy"], i["symbol"], i["limit"], i["stop"], i["tone"], i["facts"]))
-            stop_reason = self.blocked()
+            stop_reason = "I already placed my two orders for today." if len(self.s["orders"]) >= 2 else self.blocked()     # leave room for day trades
             if stop_reason and not i["no"]:
                 i["no"] = stop_reason
             elif i["symbol"] in used:
                 i["no"] = "I already own it."
             elif i["sector"] in sectors and not i["no"]:
                 i["no"] = f"I already have a stock from the same group, {i['sector']}. If one falls the other often does too."
-            if i["no"]:
+            if i["no"]:         # not bought, but followed on paper so the desk learns whether skipping was right
+                if not any(p["symbol"] == i["symbol"] and ("r" not in p or p["day"] == self.today) for p in self.practice) and i["symbol"] not in used:
+                    self.practice.append(learning.record(self.today, i, "swing", **{k: i[k] for k in ("limit", "stop", "target", "max_days", "exit_ma")}))
                 continue
-            o = {k: i[k] for k in ("symbol", "name", "sector", "strategy", "qty", "limit", "stop", "target", "max_days", "exit_ma", "confidence", "parts", "why", "facts", "news")}
+            o = {k: i[k] for k in ("symbol", "name", "sector", "strategy", "qty", "limit", "stop", "target", "max_days", "exit_ma", "confidence", "parts", "why", "facts", "news", "mood", "tone")}
             o.update(placed=max(self.now, self.clock("09:30")), expires=M.session(self.today)[1], day=self.today)
             self.s["orders"].append(o)
             sectors.append(i["sector"])
@@ -219,7 +232,7 @@ class Desk:
         paid = price * (1 + C.SLIPPAGE)
         self.s["cash"] -= paid * plan["qty"]
         self.s["new_today"] += 1
-        p = {**{k: plan[k] for k in ("symbol", "name", "sector", "strategy", "qty", "confidence", "parts", "why", "facts")},
+        p = {**{k: plan[k] for k in ("symbol", "name", "sector", "strategy", "qty", "confidence", "parts", "why", "facts", "mood", "tone")},
              "id": f"{self.today}-{plan['symbol']}", "news": plan.get("news", []), "kind": kind, "day": self.today, "bought": t, "entry": round(paid, 4),
              "stop": round(stop, 2), "target": round(target, 2) if target else None, "risk": round((paid - stop) * plan["qty"], 2),
              "last": price, "checked": t + 60, "path": [], **extra}
@@ -279,15 +292,11 @@ class Desk:
         done.update(sold=t, exit=round(price, 4), pnl=round(pnl, 2), r=round(r, 2), exit_reason=reason, exit_note=note, sold_day=self.today)
         done["path"].append([t, round(price, 2)])
         self.trades.append(done)
-        live = self.strat[p["strategy"]]["live"]
-        live["trades"] += 1
-        live["wins"] += pnl > 0
-        live["sum_r"] = round(live["sum_r"] + r, 3)
-        live["pnl"] = round(live["pnl"] + pnl, 2)
+        self.save_trade_candles(done)
         self.say("sell", f"Sold {p['qty']} {p['symbol']} at ${price:.2f}: {'made' if pnl >= 0 else 'lost'} ${abs(pnl):.2f}. {note}", p["symbol"], t)
 
     def scan_day_trades(self):
-        if self.blocked() or not (self.clock("09:45") <= self.now <= self.clock(C.ORB_LAST_ENTRY) + 600):
+        if not (self.clock("09:45") <= self.now <= self.clock(C.ORB_LAST_ENTRY) + 600):
             return
         gap_time = self.clock(C.GAP_WINDOW[0]) <= self.now <= self.clock(C.GAP_WINDOW[1])
         look, missed = M.spark(list(self.members()))
@@ -328,8 +337,6 @@ class Desk:
                 reward = (plan["target"] - plan["entry"]) / (plan["entry"] - plan["stop"])
                 setups.append({**plan, "key": key, "symbol": sym, "price": price, "reward": reward})
         for x in sorted(setups, key=lambda x: -x["score"]):
-            if self.blocked():
-                break
             try:
                 heads = news.stock(x["symbol"], self.now - 86400)
             except Exception:
@@ -337,10 +344,13 @@ class Desk:
             t = sum(n["tone"] for n in heads)
             p = self.plan(x["key"], x["symbol"], x["price"], x["stop"], (t > 0) - (t < 0), x["facts"])
             p["news"] = heads
+            if not any(k["day"] == self.today and k["symbol"] == x["symbol"] for k in self.practice):
+                self.practice.append(learning.record(self.today, p, "day", t=self.now, entry=x["price"], stop=x["stop"], target=x["price"] + x["reward"] * (x["price"] - x["stop"])))
+            p["no"] = p["no"] or self.blocked()
             if p["no"]:
                 seen = self.s.setdefault("skipped", [])
                 if x["symbol"] not in [k["symbol"] for k in seen]:
-                    seen.append({k: p[k] for k in ("symbol", "name", "strategy", "confidence", "why", "no")})
+                    seen.append({k: p[k] for k in ("symbol", "name", "strategy", "confidence", "parts", "why", "no")} | {"stop": round(x["stop"], 2), "target": round(x["price"] + x["reward"] * (x["price"] - x["stop"]), 2), "limit": x["price"], "news": heads})
                 continue
             self.open_position(p, self.now, x["price"], x["stop"], x["price"] + x["reward"] * (x["price"] - x["stop"]), "day", {})
 
@@ -356,13 +366,10 @@ class Desk:
             eq.append({"date": "start", "equity": C.START_CASH, "sp": sp["prev"] if sp else None})
         eq.append({"date": self.today, "equity": self.s["equity"], "sp": sp["price"] if sp else None})
         save("equity.json", eq)
-        before = {k: v["status"] for k, v in self.strat.items()}
-        save("strategies.json", {k: {"live": v["live"]} for k, v in self.strat.items()})
-        self.strat = strategies()
-        words = {"full": "full size", "half": "half size", "paused": "paused"}
-        for k, v in self.strat.items():
-            if v["status"] != before[k]:
-                self.say("learn", f"{v['name']} moves from {words[before[k]]} to {words[v['status']]}, because its results changed what I expect from it.")
+        for t in self.trades:
+            if t["sold_day"] == self.today:
+                self.save_trade_candles(t)      # again, so the chart also shows what happened after I sold
+        self.relearn()
         n, total = day_number(self.today)
         sold = [t for t in self.trades if t["sold_day"] == self.today]
         pnl = round(self.s["equity"] - self.s["day_start"], 2)
@@ -372,6 +379,49 @@ class Desk:
             "sold": sold, "positions": self.s["positions"], "ideas": self.s["ideas"], "skipped": self.s.get("skipped", []), "curve": self.s["curve"],
             "events": [e for e in self.events if e["t"] >= self.clock("00:00")], "strategies": self.strat, "equity_history": eq})
         self.s["close_day"] = self.today
+
+    def relearn(self):
+        """Mark every setup of the last days, then rebuild every belief from the desk's own record."""
+        before = self.strat
+        self.practice = learning.follow(self.practice, self.now, self.today)
+        save("practice.json", self.practice)
+        save("trades.json", self.trades)
+        rows, self.strat, self.patterns, self.cal = learning.state()
+        new = [r for r in rows if (r.get("sold_day") or r.get("done")) == self.today]
+        found = learning.lessons(before, self.strat, self.patterns, self.cal, new)
+        for text in found:
+            self.say("learn", text)
+        log = [d for d in load("learning.json", {"days": []})["days"] if d["date"] != self.today]
+        log.append({"date": self.today, "lessons": found, "finished": len(new), "following": sum("r" not in p for p in self.practice),
+                    "beliefs": {k: {f: v[f] for f in ("win_chance", "avg_r", "status", "own")} for k, v in self.strat.items()}})
+        save("learning.json", {"days": log, "patterns": self.patterns, "calibration": self.cal})
+
+    def five_minutes(self, symbol, days):
+        """Finished 5-minute candles of the last few sessions. Yahoo adds an empty one at the closing bell; it is dropped."""
+        bars = [b for b in M.finished(M.chart(symbol, "5d", "5m")[0], 300, self.now) if (datetime.fromtimestamp(b["t"], M.NY)).hour < 16]
+        dates = sorted({datetime.fromtimestamp(b["t"], M.NY).date() for b in bars})[-days:]
+        return [row(b) for b in bars if datetime.fromtimestamp(b["t"], M.NY).date() in dates]
+
+    def save_trade_candles(self, trade):
+        try:
+            save_rows(f"candles/trades/{trade['id']}.json", self.five_minutes(trade["symbol"], 5))
+            save_rows(f"candles/trades/{trade['id']}.day.json", [row(b) for b in M.finished_days(M.chart(trade["symbol"])[0], self.now)[-120:]])
+        except Exception as e:      # a missing picture must never stop a sale from being recorded
+            self.s["health"] = f"The chart of {trade['symbol']} did not save: {e}"
+
+    def save_candles(self, symbols):
+        """Candles for the charts in the app."""
+        own = {p["symbol"] for p in self.s["positions"]}
+        got, _ = M.many(symbols, lambda s: self.five_minutes(s, 5 if s in own else 2), 6)
+        for s, rows in got.items():
+            save_rows(f"candles/{s.strip('^')}.json", rows)
+        for s, bars in getattr(self, "daily", {}).items():
+            if s in symbols:
+                save_rows(f"candles/{s.strip('^')}.day.json", [row(b) for b in bars[-252:]])
+
+    def on_screen(self):
+        s = self.s
+        return list(dict.fromkeys(["^GSPC", "^IXIC", "^DJI"] + [x["symbol"] for x in s["positions"] + s["orders"] + s["ideas"][:14] + s.get("skipped", [])[:8]]))
 
     def tick(self):
         if not M.is_trading_day(self.today) or not (C.FIRST_DAY <= self.today <= C.LAST_DAY) or self.now < self.clock("08:00"):
@@ -404,8 +454,9 @@ class Desk:
         save("state.json", self.s)
         save("trades.json", self.trades)
         save("events.json", self.events)
-        save("strategies.json", {k: {"live": v["live"]} for k, v in self.strat.items()})
-        save("strategies-view.json", self.strat)
+        save("practice.json", self.practice)
+        save("strategies.json", self.strat)
+        self.save_candles(self.on_screen())
 
 
 def main():

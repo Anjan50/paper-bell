@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-from paperbell import broker, engine, news
+from paperbell import broker, engine, learning, news
 from paperbell import config as C
 from paperbell import market as M
 from paperbell import strategies as S
@@ -78,23 +78,44 @@ class Strategies(unittest.TestCase):
 
 
 class Learning(unittest.TestCase):
-    def run_with(self, live):
+    def rows(self, results, strategy="dip", per_day=1, real=True):
+        return [{"day": f"2027-01-{4 + i // per_day:02d}", "symbol": f"S{i}", "strategy": strategy, "kind": "swing", "mood": 1, "tone": 0, "sector": "Energy",
+                 "confidence": 55, "r": r, "pnl": r * 100, "w": 1.0 if real else 0.5, "real": real} for i, r in enumerate(results)]
+
+    def belief(self, rows):
         with tempfile.TemporaryDirectory() as d, mock.patch.object(C, "DATA", Path(d)):
             (Path(d) / "backtest-swing.json").write_text(json.dumps({"dip": {"trades": 100, "win_rate": 0.6, "avg_r": 0.03, "period": "x"}}))
-            (Path(d) / "strategies.json").write_text(json.dumps({"dip": {"live": live}}))
-            return engine.strategies()["dip"]
+            return learning.beliefs(rows)["dip"]
 
-    def test_bad_results_shrink_then_pause(self):
-        self.assertEqual(self.run_with({"trades": 0, "wins": 0, "sum_r": 0, "pnl": 0})["status"], "full")
-        self.assertEqual(self.run_with({"trades": 3, "wins": 0, "sum_r": -3, "pnl": -90})["status"], "half")
-        bad = self.run_with({"trades": 9, "wins": 0, "sum_r": -9, "pnl": -900})
+    def test_bad_results_shrink_then_pause_and_good_ones_recover(self):
+        self.assertEqual(self.belief([])["status"], "full")
+        self.assertEqual(self.belief(self.rows([-1] * 2))["status"], "half")
+        bad = self.belief(self.rows([-1] * 9))
         self.assertEqual(bad["status"], "paused")
         self.assertLess(bad["win_chance"], 0.6)
+        self.assertNotEqual(self.belief(self.rows([-1] * 9 + [1.5] * 12))["status"], "paused")
+
+    def test_one_wild_day_cannot_pause_a_strategy(self):
+        crash = self.belief(self.rows([-1] * 40, per_day=40))
+        self.assertEqual(crash["status"], "half")
+        self.assertLess(crash["own"], 0.25)
+
+    def test_own_record_outweighs_the_backtest(self):
+        self.assertGreater(self.belief(self.rows([1] * 15))["own"], 0.5)
+
+    def test_patterns_need_several_days_before_they_count(self):
+        strat = {"dip": {"win_chance": 0.5}}
+        self.assertEqual({p["points"] for p in learning.patterns(self.rows([1] * 12, per_day=12), strat)}, {0})
+        self.assertTrue(all(0 < p["points"] <= 6 for p in learning.patterns(self.rows([1] * 12), strat)))
+
+    def test_a_trade_is_not_counted_twice(self):
+        t = {"day": "2027-01-04", "symbol": "A", "bought": 1, "r": 1}
+        self.assertEqual(len(learning.evidence([t], [{"day": "2027-01-04", "symbol": "A", "r": 1}, {"day": "2027-01-04", "symbol": "B", "r": -1}, {"day": "2027-01-04", "symbol": "C"}])), 2)
 
     def test_confidence_adds_up_and_is_capped(self):
-        c, parts = engine.confidence({"win_chance": 0.5}, 1, -1, 99)
+        c, parts = engine.confidence({"win_chance": 0.5}, 1, -1, 99, [("My own record: rising market", 4)])
         self.assertEqual(c, sum(p[1] for p in parts))
-        self.assertEqual(c, 60)
+        self.assertEqual(c, 64)
 
 
 class News(unittest.TestCase):

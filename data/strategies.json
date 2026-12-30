@@ -1,42 +1,142 @@
 {
  "orb": {
+  "name": "Opening breakout",
+  "kind": "day",
+  "idea": "The first 15 minutes set a high and a low. If the price then closes above that high on busy trading, buyers are in charge, so I join them for the rest of the day.",
+  "buy": "A 5-minute candle closes above the high of the first 15 minutes, before 11:30 am, on at least 1.5 times the usual opening volume.",
+  "stop": "Halfway back into the opening range.",
+  "exit": "At 1.5 times the risk, or 3:50 pm New York time the same day.",
+  "tip": "Wait for the candle to close above the line. A quick poke above it often falls straight back.",
+  "backtest": {
+   "trades": 1284,
+   "win_rate": 0.445,
+   "avg_r": -0.039,
+   "period": "last 60 days, 5-minute candles"
+  },
+  "win_chance": 0.445,
+  "avg_r": -0.039,
+  "status": "half",
+  "own": 0.0,
   "live": {
    "trades": 0,
    "wins": 0,
-   "sum_r": 0.0,
-   "pnl": 0.0
+   "pnl": 0
+  },
+  "practice": {
+   "trades": 0,
+   "wins": 0
   }
  },
  "gap": {
+  "name": "Gap that holds",
+  "kind": "day",
+  "idea": "Big news overnight can make a stock open well above yesterday's close. If it is still holding that jump after 30 minutes, the news may matter to big investors.",
+  "buy": "The stock opens 2% to 10% higher, and at 10:00 am it is above both its opening price and the day's average price.",
+  "stop": "The lowest price of the first 30 minutes.",
+  "exit": "At 2 times the risk, or 3:50 pm New York time the same day.",
+  "tip": "Never buy a gap in the first minutes. Let the early rush finish and see who is left.",
+  "backtest": {
+   "trades": 447,
+   "win_rate": 0.541,
+   "avg_r": 0.134,
+   "period": "last 60 days, 5-minute candles"
+  },
+  "win_chance": 0.541,
+  "avg_r": 0.134,
+  "status": "full",
+  "own": 0.0,
   "live": {
    "trades": 0,
    "wins": 0,
-   "sum_r": 0.0,
-   "pnl": 0.0
+   "pnl": 0
+  },
+  "practice": {
+   "trades": 0,
+   "wins": 0
   }
  },
  "dip": {
+  "name": "Dip in a rising stock",
+  "kind": "swing",
+  "idea": "Healthy stocks take breathers. When a stock in a long climb drops sharply for a few days, it often bounces.",
+  "buy": "The price is above its 200-day average, but the 2-day RSI is under 10, which means it fell hard and fast. I place a limit order at the last close.",
+  "stop": "2.5 normal days of movement below the entry.",
+  "exit": "When it closes above its 5-day average, or after 5 trading days.",
+  "tip": "A dip is only a dip if the bigger trend is up. In a falling stock it is just a fall.",
+  "backtest": {
+   "trades": 5637,
+   "win_rate": 0.599,
+   "avg_r": 0.028,
+   "period": "about 2 years, daily candles"
+  },
+  "win_chance": 0.599,
+  "avg_r": 0.028,
+  "status": "full",
+  "own": 0.0,
   "live": {
    "trades": 0,
    "wins": 0,
-   "sum_r": 0.0,
-   "pnl": 0.0
+   "pnl": 0
+  },
+  "practice": {
+   "trades": 0,
+   "wins": 0
   }
  },
  "breakout": {
+  "name": "20-day high",
+  "kind": "swing",
+  "idea": "A stock that closes at its highest price in a month has no recent buyers sitting on a loss and waiting to sell. That can let it keep going.",
+  "buy": "It closes at a 20-day high on 1.5 times normal volume, in a rising trend. I place a limit order at that close.",
+  "stop": "2 normal days of movement below the entry.",
+  "exit": "At 1.5 times the risk, or after 10 trading days.",
+  "tip": "Volume is the lie detector. A new high that nobody traded is easy to undo.",
+  "backtest": {
+   "trades": 3212,
+   "win_rate": 0.457,
+   "avg_r": 0.003,
+   "period": "about 2 years, daily candles"
+  },
+  "win_chance": 0.457,
+  "avg_r": 0.003,
+  "status": "half",
+  "own": 0.0,
   "live": {
    "trades": 0,
    "wins": 0,
-   "sum_r": 0.0,
-   "pnl": 0.0
+   "pnl": 0
+  },
+  "practice": {
+   "trades": 0,
+   "wins": 0
   }
  },
  "leader": {
+  "name": "Leader on sale",
+  "kind": "swing",
+  "idea": "The strongest stocks of the last few months tend to stay strong for a while. I wait for one to come back to its 20-day average instead of chasing it.",
+  "buy": "Up at least 20% in 3 months, above its 50-day average, and back within 1% of its 20-day average. I place a limit order at the last close.",
+  "stop": "2 normal days of movement below the entry.",
+  "exit": "At 2 times the risk, or after 10 trading days.",
+  "tip": "Strong stock, calm price. If you feel you must buy this second, you are probably chasing.",
+  "backtest": {
+   "trades": 1223,
+   "win_rate": 0.456,
+   "avg_r": 0.039,
+   "period": "about 2 years, daily candles"
+  },
+  "win_chance": 0.456,
+  "avg_r": 0.039,
+  "status": "full",
+  "own": 0.0,
   "live": {
    "trades": 0,
    "wins": 0,
-   "sum_r": 0.0,
-   "pnl": 0.0
+   "pnl": 0
+  },
+  "practice": {
+   "trades": 0,
+   "wins": 0
   }
  }
 }

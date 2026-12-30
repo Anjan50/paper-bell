@@ -33,3 +33,23 @@ def find_exit(pos, bars):
         if pos.get("target") and b["h"] >= pos["target"]:
             return b["t"], max(b["o"], pos["target"]), "target"
     return None
+
+
+def in_r(entry, exit_, stop):
+    """A result in R: +1 made what was risked, -1 lost what was risked. Entry costs are included."""
+    paid = entry * (1 + C.SLIPPAGE)
+    return round((exit_ - paid) / (paid - stop), 3)
+
+
+def play_swing(bars, i, p):
+    """Follow a multi-day trade that filled on daily bar i. Returns (bar, exit price, reason), or None while it is open."""
+    for j in range(i, len(bars)):
+        b = bars[j]
+        average = p.get("exit_ma") and j > i and j >= p["exit_ma"] and sum(x["c"] for x in bars[j - p["exit_ma"]:j]) / p["exit_ma"]
+        if j > i and (j - i + 1 > p["max_days"] or (average and bars[j - 1]["c"] > average)):
+            return j, b["o"] * (1 - C.SLIPPAGE), "time"
+        if b["l"] <= p["stop"]:
+            return j, min(b["o"], p["stop"]) * (1 - C.SLIPPAGE), "stop"
+        if j > i and p.get("target") and b["h"] >= p["target"]:
+            return j, max(b["o"], p["target"]), "target"
+    return None

@@ -1,0 +1,57 @@
+{
+  "view": "This was written after the open, at about 10:45 am New York, because I started late, so I had already seen the first hour: the S&P 500 (an index of about 500 big US companies) was almost flat. The main event is at 2 pm, when the Federal Reserve publishes the notes of its December meeting, where it raised interest rates. I expect a quiet, thin holiday market until then, with no strong push for new buys. I would be wrong if the notes move prices sharply either way, because fewer traders than usual are around to absorb a surprise.",
+  "news": [
+    {
+      "title": "Chicago business activity grew more slowly than expected in December",
+      "reason": "The Chicago survey fell to 53.9 from 57.4, below forecasts of about 56. Above 50 still means growth. Slower orders can hurt industrial companies, but a cooler economy can also ease pressure for more rate rises. I am not very sure of the effect, because this is one region and one month.",
+      "stocks": [],
+      "source": "Trading Economics",
+      "link": "https://tradingeconomics.com/united-states/chicago-pmi"
+    },
+    {
+      "title": "Oil drops after an estimate shows a big rise in US crude stocks",
+      "reason": "An industry group estimated that stored US crude rose by 8.5 million barrels last week, when analysts expected a small fall. More stored oil usually means lower prices, which hurts oil producers and helps airlines and other fuel users. I am fairly sure of the link, but this is an estimate, not the government's count, and attacks on Saudi energy sites could push the price back up.",
+      "stocks": [],
+      "source": "TheStreet Pro",
+      "link": "https://pro.thestreet.com/stock-market-today/2026-12-30"
+    },
+    {
+      "title": "The Fed publishes the notes of its December rate rise at 2 pm today",
+      "reason": "The Federal Reserve, the US central bank, raised its main rate to 4.00-4.25% this month, and most of its officials pencilled in two or three more rises for 2027. Notes that sound keen on more rises would usually hurt fast-growing companies most, because borrowing costs more and future profits are worth less today. I am sure of the timing, not of the reaction.",
+      "stocks": [],
+      "source": "TheStreet Pro",
+      "link": "https://pro.thestreet.com/stock-market-today/2026-12-30"
+    },
+    {
+      "title": "Google says an attacker stole code from two of its Gemini AI models",
+      "reason": "Alphabet, Google's owner, fell 1.6% on Tuesday, while security companies CrowdStrike and Palo Alto Networks rose about 1.5%. A theft like this can hurt trust in Google and remind other companies to spend on protection. Google says it found no sign that customer data was reached. The link to the share moves is likely, not proven.",
+      "stocks": ["GOOGL", "CRWD", "PANW"],
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+    },
+    {
+      "title": "Trump warns Cuba again after US strikes near Havana draw UN criticism",
+      "reason": "The US hit military sites near Havana's port on Monday. Conflict can make investors nervous, which tends to hurt travel companies and help defence companies. So far the wider market has moved little, so I would not lean on this unless the fighting grows.",
+      "stocks": [],
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
+    },
+    {
+      "title": "US health regulator is still reviewing SharkNinja's light-therapy face masks",
+      "reason": "The Food and Drug Administration (FDA) is looking into reports of eye problems and burns from the CryoGlow masks. The stock fell about 7% on December 22 and has won back part of that. I found no recall. A bad finding could hurt the stock suddenly, and a clean one could help. Nobody outside the review knows which, or when.",
+      "stocks": ["SN"],
+      "source": "FDA",
+      "link": "https://www.fda.gov/medical-devices/safety-communications/evaluation-safety-concerns-shark-cryoglow-and-shark-cryoglow-plus-led-face-masks-fda-safety"
+    }
+  ],
+  "stocks": {
+    "MSCI": { "adjust": 0, "reason": "The company has set its next earnings call for January 26, after my longest holding time ends. I found no fresh news that explains its recent moves." },
+    "TYL": { "adjust": 0, "reason": "I found no fresh company news. Its next earnings report is expected around February 9, but I could not confirm that date with the company." },
+    "SN": { "adjust": -3, "reason": "The US health regulator is reviewing safety reports about its CryoGlow face masks, and news from that could make the price jump past my stop, so I trust this setup a little less. Earnings are expected around February 9, not confirmed." },
+    "OMC": { "adjust": 0, "reason": "I found no fresh company news. Its next earnings report is expected in mid-February, not confirmed by the company." },
+    "BRO": { "adjust": -2, "reason": "The broker Raymond James lowered its rating on December 22, so I trust this setup slightly less. Earnings are expected around January 25, after my longest holding time, but the company has not confirmed the date as far as I could find." },
+    "VLTO": { "adjust": 0, "reason": "From December 31 new buyers no longer get its next dividend, a small cash payment to owners, so the price may slip by about that much. Earnings are expected around the start of February, not confirmed." },
+    "YUM": { "adjust": 0, "reason": "I found no news that changes the setup. Its next earnings report is expected in early February, not confirmed by the company." },
+    "GEHC": { "adjust": -2, "reason": "Two banks, Citi and Morgan Stanley, took a negative view of the stock this month, so I trust this setup slightly less. Earnings are expected in early February, not confirmed." }
+  }
+}

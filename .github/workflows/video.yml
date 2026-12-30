@@ -6,7 +6,7 @@ on:
   schedule: [{ cron: "37 23 * * 1-5" }]
   workflow_dispatch:
     inputs:
-      date: { description: "Trading day, like 2026-12-30. Empty means today in New York", default: "" }
+      date: { description: "Trading day, like 2026-12-30. Empty means today in New York. Or: intro", default: "" }
       rehearsal: { description: "Make a test video from a replay of the last session", type: boolean, default: false }
 permissions: { contents: write }
 concurrency: { group: video, cancel-in-progress: false }
@@ -30,11 +30,12 @@ jobs:
             day=$(ls data/journal/*.json | tail -1 | xargs basename -s .json)
           fi
           go=true
+          [ "$ASK" = "intro" ] && data=video/intro
           [ -f "$data/days/$day.json" ] || { echo "No finished trading day for $day."; go=false; }
           [ "$WHY" = "schedule" ] && gh release view "day-$day" >/dev/null 2>&1 && go=false
           echo "day=$day" >> "$GITHUB_OUTPUT"; echo "data=$data" >> "$GITHUB_OUTPUT"; echo "go=$go" >> "$GITHUB_OUTPUT"
       - name: Check the script, or write a plain one
-        if: steps.pick.outputs.go == 'true' && env.REHEARSAL != 'true'
+        if: steps.pick.outputs.go == 'true' && env.REHEARSAL != 'true' && env.ASK != 'intro'
         env: { DAY: "${{ steps.pick.outputs.day }}" }
         run: |
           python -m paperbell.journal write "$DAY"

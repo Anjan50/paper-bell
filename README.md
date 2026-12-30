@@ -1,10 +1,10 @@
 # Paper Bell
 
-An AI gets $100,000 of pretend money and 21 trading days. It trades S&P 500 stocks on real prices, explains every decision in plain words, and makes a five-minute video after each closing bell.
+An AI gets $100,000 of pretend money and 60 days. It trades S&P 500 stocks on real prices, explains every decision in plain words, and makes a five-minute video after each closing bell.
 
 **Live account:** https://anjan50.github.io/paper-bell/
 
-First day: December 30, 2026. Last day: January 29, 2027.
+First day: December 30, 2026. Last day: February 26, 2027. That is 40 trading days.
 
 > Pretend money only. This is a learning project, not financial advice. Please do not copy the trades.
 
@@ -50,7 +50,7 @@ It relearns every evening, from its own days.
 4. **It checks its own honesty.** If "50% confident" trades win less often than that, later scores are lowered.
 5. **It changes size.** Full size while the expected result is clearly positive, half size when it is not, paused after eight counted trades with poor results. A paused strategy keeps practising and can come back.
 
-Lessons move a confidence score by 10 points at most. The five strategies' rules stay fixed. A month is a small sample, so this can still learn the wrong thing.
+Lessons move a confidence score by 10 points at most. The five strategies' rules stay fixed. Forty trading days is a small sample, so this can still learn the wrong thing.
 
 ## Where everything is
 

@@ -6,7 +6,7 @@ DATA = ROOT / "data"
 
 START_CASH = 100_000.0
 FIRST_DAY = "2026-12-30"
-LAST_DAY = "2027-01-29"          # 21 trading days, then everything is sold and the test ends
+LAST_DAY = "2027-02-26"          # 60 days, 40 of them trading days; then everything is sold and the test ends
 
 RISK_FULL = 0.010                # lose at most about 1% of the account if a stop is hit
 RISK_HALF = 0.005                # half size for a strategy that has not proved itself

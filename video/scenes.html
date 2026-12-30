@@ -33,7 +33,10 @@ function chart(rows,{w=1120,h=540,lines=[],marks=[],note=""}={}){
 const DRAW={orb:{p:[50,54,47,52,46,53,50,53,57,60,58,63,67,66,71],stop:50,buy:8,sell:14,extra:[[54.5,"15-minute high"]]},gap:{p:[40,41,40,58,61,56,60,62,61,66,65,70,74,73,78],stop:55,buy:7,sell:14,extra:[[41,"Yesterday"]]},
 dip:{p:[40,46,50,55,61,66,70,67,61,56,55,59,63,66,68],stop:47,buy:10,sell:13,extra:[]},breakout:{p:[50,55,58,54,57,52,56,58,54,57,63,66,64,70,75],stop:55,buy:10,sell:14,extra:[[58.5,"Old high"]]},
 leader:{p:[30,38,45,50,58,66,72,70,66,64,66,70,75,79,84],stop:57,buy:9,sell:14,extra:[]}};
+let pictures=[];
 const ART={
+ title:s=>`<div class="huge">${esc(s.big)}</div><p style="font-size:56px;margin-top:30px" data-b="1">${esc(s.small)}</p><div class="days">${Array.from({length:J.day.of},()=>`<i></i>`).join("")}</div><p class="soft" style="margin-top:16px">${J.day.of} trading days</p>`,
+ screen:s=>`<img src="${esc(s.image)}" decoding="sync" style="width:100%;height:100%;object-fit:contain;object-position:left top;display:block">${s.note?`<p class="soft" style="position:absolute;right:0;top:-52px;font-size:28px">${esc(s.note)}</p>`:""}`,
  open:()=>{const n=J.day.day,t=J.day.of;return `<div class="huge">${usd(J.day.equity)}</div><p style="font-size:50px;margin-top:26px" data-b="1">Today ${sign(J.day.pnl)} &nbsp; Since the start ${sign(J.day.equity-J.day.equity_history[0].equity)}</p>
   <div class="days">${Array.from({length:t},(_,i)=>`<i class="${i+1<n?"d":i+1===n?"n":""}"></i>`).join("")}</div><p class="soft" style="margin-top:16px">Day ${n} of ${t} trading days</p>`},
  market:()=>{const m=J.day.market.indexes,s=m.find(i=>i.symbol==="^GSPC")||m[0];return `<div class="split">${chart(J.candles.GSPC||s.points.map((p,i)=>{const o=s.points[Math.max(0,i-1)][1];return [p[0],o,Math.max(o,p[1]),Math.min(o,p[1]),p[1]]}),{lines:[{y:s.prev,n:"Yesterday",c:"var(--gold)"}]})}<div class="col">${m.map((i,k)=>`<div class="row" data-b="${k<2?k:2}"><small>${esc(i.name)}</small><b>${i.price.toLocaleString("en-US",{maximumFractionDigits:2})}</b> &nbsp; ${i.symbol==="^VIX"?(i.price<20?"Calm":i.price<30?"Nervous":"Worried"):pc(i.change)}</div>`).join("")}</div></div>`},
@@ -50,7 +53,7 @@ const ART={
  lesson:s=>`<div class="col">${s.points.map((p,i)=>`<div class="row" style="font-size:52px;padding:32px 40px" data-b="${Math.min(i,s.say.length-1)}"><b>${esc(p)}</b></div>`).join("")}</div>`,
  plan:s=>`<div class="col">${s.items.map((x,i)=>`<div class="row" data-b="${Math.min(i+1,s.say.length-1)}"><b>${esc(x.title)}</b><small>${esc(x.note)}</small></div>`).join("")}</div>`,
  close:()=>`<div class="huge" style="font-size:120px">${usd(J.day.equity)}</div><div class="col" style="margin-top:44px"><div class="row"><small>Live account and every trade</small><b>anjan50.github.io/paper-bell</b></div><div class="row"><small>All the code</small><b>github.com/Anjan50/paper-bell</b></div></div>`};
-function load(j){J=j;S=-1;$("when").textContent=new Date(j.day.date+"T12:00").toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"})+(j.label?", "+j.label:"")}
+function load(j){J=j;pictures=j.scenes.filter(s=>s.image).map(s=>{const i=new Image();i.src=s.image;return i.decode()});S=-1;$("when").textContent=new Date(j.day.date+"T12:00").toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"})+(j.label?", "+j.label:"")}
 function go(si,b,p){const s=J.scenes[si],e=1-(1-p)**3;if(S!==si){S=si;$("h").textContent=s.headline;const top=$("h").getBoundingClientRect().bottom+44;$("art").style.top=top+"px";$("art").style.height=862-top+"px";$("art").innerHTML=(ART[s.type])(s)}
   $("say").textContent=s.say[b];$("bar").style.width=J.at[si][b]*100+"%";
   document.querySelectorAll("[data-b]").forEach(x=>{const k=+x.dataset.b;x.style.opacity=k<b?1:k===b?e:0});

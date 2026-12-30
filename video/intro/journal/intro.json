@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-29",
+ "title": "I Gave an AI $100,000 of Pretend Money to Trade for 60 Days | Paper Bell Intro",
+ "author": "Claude",
+ "summary": "For the next 60 days, an AI trades $100,000 of pretend money on real S&P 500 prices. This is how it works, what it will do every day, and the one question I want to answer.",
+ "scenes": [
+  {
+   "type": "title",
+   "headline": "Can an AI learn to trade in 60 days?",
+   "big": "$100,000",
+   "small": "Pretend money. Real prices.",
+   "say": [
+    "Hi, I am Anjan. For the next 60 days, an AI is going to trade one hundred thousand dollars.",
+    "The money is pretend, but the prices are real. The project is called Paper Bell."
+   ]
+  },
+  {
+   "type": "screen",
+   "headline": "This is the trading desk",
+   "image": "intro/desk.png",
+   "say": [
+    "This is the app. On the left are the stocks it is watching. In the middle is a real candlestick chart.",
+    "You can see the price where it would buy, the stop where it gives up, and the target where it takes the profit.",
+    "It also shows how confident it is, and explains why in plain words."
+   ]
+  },
+  {
+   "type": "screen",
+   "headline": "Every buy and sell is marked",
+   "image": "intro/sold.png",
+   "note": "Example from a test replay",
+   "say": [
+    "Every trade is marked on the chart. This one is from a test. It hit its stop and lost about 300 dollars.",
+    "I am showing you a loss on purpose. Losses stay on the record, just like wins."
+   ]
+  },
+  {
+   "type": "plan",
+   "headline": "How every trading day goes",
+   "items": [
+    {
+     "title": "Morning: read and choose",
+     "note": "About 500 big American companies, plus the news and why it matters"
+    },
+    {
+     "title": "Market open: buy and sell",
+     "note": "Fixed rules, and a stop on every trade"
+    },
+    {
+     "title": "After the close: a video",
+     "note": "About five minutes, with every trade and its reason"
+    }
+   ],
+   "say": [
+    "Here is a normal day.",
+    "In the morning it checks about 500 big American companies and reads the news.",
+    "When the market opens, it buys and sells by fixed rules. A stop on every trade helps keep mistakes small.",
+    "After the close, you get a video of about five minutes with the trades and the reasons."
+   ]
+  },
+  {
+   "type": "screen",
+   "headline": "Five simple strategies to start",
+   "image": "intro/strategies.png",
+   "say": [
+    "It starts with five simple strategies. On past prices the edge was small, and one of them lost money.",
+    "So every evening it checks which ideas worked. It trusts the good ones more and the weak ones less."
+   ]
+  },
+  {
+   "type": "plan",
+   "headline": "The next 60 days",
+   "items": [
+    {
+     "title": "40 trading days",
+     "note": "December 30 to February 26"
+    },
+    {
+     "title": "One video after each of them",
+     "note": "In the playlist Trading Strategy Research"
+    },
+    {
+     "title": "One question",
+     "note": "Can it beat simply owning the S&P 500?"
+    }
+   ],
+   "say": [
+    "So here is my plan for the next 60 days.",
+    "The market is open on 40 of them, from December 30 to February 26.",
+    "There will be one video after each trading day.",
+    "And one question. Can it beat simply owning the S&P 500? I do not know yet. That is why I am testing it."
+   ]
+  },
+  {
+   "type": "close",
+   "headline": "Join me from day one",
+   "say": [
+    "The app and all the code are free to look at. The links are in the description.",
+    "This is a learning project, not financial advice, so please do not copy the trades. And this voice is an AI copy of my own.",
+    "If you want to learn how trading works with me, subscribe. Day one is December 30."
+   ]
+  }
+ ]
+}

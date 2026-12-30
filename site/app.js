@@ -212,7 +212,7 @@ const guide = () => `<div class="page"><h1>Guide for beginners</h1><p>You do not
   <h2>How one trade works</h2><ol><li>I find a stock that fits one of five fixed setups.</li><li>I choose the price where I would admit I am wrong. That is the stop.</li><li>The distance to the stop decides how many shares I buy, so a normal loss costs about 1% of the account or less.</li><li>I sell at the stop, at the target, or when time runs out. I never move the stop lower.</li></ol>
   <h2>Words you will meet</h2><dl class="terms">${Object.entries(TERMS).map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>
   <h2>How I keep this honest</h2><ul><li>Orders only fill at prices that came after the order.</li><li>If one minute touches both the stop and the target, I count the loss.</li><li>If a stock opens below my stop, I take the worse opening price.</li><li>I check about every 10 minutes and can be late. Stops and targets are then worked out from the one-minute prices in between.</li><li>Every check is saved on GitHub with its time.</li></ul>
-  <h2>Before you use real money</h2><p>Most people who day trade lose money. One month is far too short to prove that a strategy works, even if this account ends higher. Treat it as a class, not as tips.</p></div>`;
+  <h2>Before you use real money</h2><p>Most people who day trade lose money. Two months are far too short to prove that a strategy works, even if this account ends higher. Treat it as a class, not as tips.</p></div>`;
 
 /* ---------- wiring ---------- */
 const PAGES = { trade: [trade, drawTrade], portfolio: [portfolio, drawPortfolio], strategies: [strategies], learning: [learning], news: [newsPage], videos: [videos], guide: [guide] };

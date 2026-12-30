@@ -93,7 +93,7 @@ def shoot(args):
         page.on("pageerror", lambda e: errors.append(str(e)))
         page.goto((HERE / "scenes.html").resolve().as_uri())
         page.evaluate("j => load(j)", payload)
-        page.evaluate("Promise.all([400,600,700].map(w => document.fonts.load(w + ' 40px \"IBM Plex Sans\"')))")
+        page.evaluate("Promise.all([...[400,600,700].map(w => document.fonts.load(w + ' 40px \"IBM Plex Sans\"')), ...pictures])")
         for si in scenes:
             for bi in range(len(payload["scenes"][si]["say"])):
                 for f in range(1, MOVE + 1):
@@ -195,7 +195,7 @@ CHAPTERS
 {chapters}
 
 ABOUT
-An AI starts with $100,000 of pretend money and trades S&P 500 stocks on real prices for 21 trading days. Every order, reason and mistake is saved in public. The trades are simulated. The script is written with AI, and the narration uses {"an AI version of my voice" if whose == "anjan" else "an AI voice"}.
+An AI starts with $100,000 of pretend money and trades S&P 500 stocks on real prices for 60 days, which is {day["of"]} trading days. Every order, reason and mistake is saved in public. The trades are simulated. The script is written with AI, and the narration uses {"an AI version of my voice" if whose == "anjan" else "an AI voice"}.
 
 This is a learning project, not financial advice. Do not copy these trades. Past results do not predict future results.
 

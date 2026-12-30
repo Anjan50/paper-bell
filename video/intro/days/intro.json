@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-29",
+ "day": 0,
+ "of": 40,
+ "equity": 100000.0,
+ "pnl": 0,
+ "market": {},
+ "news": [],
+ "sold": [],
+ "positions": [],
+ "ideas": [],
+ "strategies": {},
+ "equity_history": [
+  {
+   "date": "start",
+   "equity": 100000.0
+  }
+ ]
+}

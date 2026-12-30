@@ -15,9 +15,9 @@ def bar(t, o, h, l, c, v=1000):
 
 
 class Calendar(unittest.TestCase):
-    def test_experiment_is_21_trading_days(self):
+    def test_experiment_is_40_trading_days(self):
         days = M.trading_days(C.FIRST_DAY, C.LAST_DAY)
-        self.assertEqual(len(days), 21)
+        self.assertEqual(len(days), 40)
         self.assertNotIn("2027-01-01", days)
         self.assertNotIn("2027-01-18", days)
 

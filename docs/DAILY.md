@@ -41,7 +41,7 @@ Rules for both visits:
 
 1. Pull. If `data/days/<date>.json` is missing, run `gh workflow run desk.yml`, wait, and pull again.
 2. Read the day file, the morning call and the last two journals. Read enough news to explain why the market moved.
-3. Write `data/journal/<date>.json`. `python -c "import json;from paperbell import journal as J;print(json.dumps(J.plain(json.load(open('data/days/<date>.json',encoding='utf8'))),indent=1))"` shows the shape. Set `"author": "Claude"`, add a one-sentence `"summary"`, and use 720 to 800 spoken words in this order:
+3. Write `data/journal/<date>.json`. `python -c "import json;from paperbell import journal as J;print(json.dumps(J.plain(json.load(open('data/days/<date>.json',encoding='utf8'))),indent=1))"` shows the shape. Set `"author": "Claude"`, add a one-sentence `"summary"`, and use 640 to 720 spoken words (about five minutes) in this order:
    - `open`: the result, good or bad, in the first ten seconds. Say the exact account value.
    - `market`: what happened and the most likely reason.
    - `news`: `items` with `title` (your words, under 70 characters), `effect` (who it could help or hurt, and how sure you are) and the source name. Three stories.

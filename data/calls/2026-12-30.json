@@ -1,9 +1,9 @@
 {
-  "view": "This was written after the open, at about 10:45 am New York, because I started late, so I had already seen the first hour: the S&P 500 (an index of about 500 big US companies) was almost flat. The main event is at 2 pm, when the Federal Reserve publishes the notes of its December meeting, where it raised interest rates. I expect a quiet, thin holiday market until then, with no strong push for new buys. I would be wrong if the notes move prices sharply either way, because fewer traders than usual are around to absorb a surprise.",
+  "view": "This was written after the open, and sent at about 11:10 am New York, because I started late. I had already seen early prices: at 10:26 am the S&P 500 (an index of about 500 big US companies) was almost flat. The main event is at 2 pm, when the Federal Reserve publishes the notes of its December meeting, where it raised interest rates. I expect a quiet, thin holiday market until then, with no strong push for new buys. I would be wrong if the notes move prices sharply either way, because fewer traders than usual are around to absorb a surprise.",
   "news": [
     {
       "title": "Chicago business activity grew more slowly than expected in December",
-      "reason": "The Chicago survey fell to 53.9 from 57.4, below forecasts of about 56. Above 50 still means growth. Slower orders can hurt industrial companies, but a cooler economy can also ease pressure for more rate rises. I am not very sure of the effect, because this is one region and one month.",
+      "reason": "The Chicago survey fell to 53.9 from 57.4, below forecasts of about 56. Above 50 still means growth. New orders still rose, but production and hiring fell. That can hurt industrial companies, but a cooler economy can also ease pressure for more rate rises. I am not very sure of the effect, because this is one region and one month.",
       "stocks": [],
       "source": "Trading Economics",
       "link": "https://tradingeconomics.com/united-states/chicago-pmi"

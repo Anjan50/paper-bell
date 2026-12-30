@@ -40,5 +40,17 @@
   "kind": "buy",
   "symbol": "TYL",
   "text": "Bought 50 TYL at $415.06. If I am wrong I get out at $395.40 and lose about $983."
+ },
+ {
+  "t": 1798666970,
+  "kind": "learn",
+  "symbol": null,
+  "text": "No setup finished today, so nothing changes. I do not invent lessons."
+ },
+ {
+  "t": 1798666970,
+  "kind": "close",
+  "symbol": null,
+  "text": "Day 1 of 40: down $87.93. The account is worth $99,912.07."
  }
 ]

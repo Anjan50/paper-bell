@@ -1,0 +1,74 @@
+{
+ "days": [
+  {
+   "date": "2026-12-30",
+   "lessons": [
+    "No setup finished today, so nothing changes. I do not invent lessons."
+   ],
+   "finished": 0,
+   "following": 6,
+   "beliefs": {
+    "orb": {
+     "win_chance": 0.445,
+     "avg_r": -0.039,
+     "status": "half",
+     "own": 0.0
+    },
+    "gap": {
+     "win_chance": 0.541,
+     "avg_r": 0.134,
+     "status": "full",
+     "own": 0.0
+    },
+    "dip": {
+     "win_chance": 0.599,
+     "avg_r": 0.028,
+     "status": "full",
+     "own": 0.0
+    },
+    "breakout": {
+     "win_chance": 0.457,
+     "avg_r": 0.003,
+     "status": "half",
+     "own": 0.0
+    },
+    "leader": {
+     "win_chance": 0.456,
+     "avg_r": 0.039,
+     "status": "full",
+     "own": 0.0
+    }
+   }
+  }
+ ],
+ "patterns": [],
+ "calibration": {
+  "bands": [
+   {
+    "name": "Under 45%",
+    "seen": 0,
+    "said": 0.0,
+    "won": 0.0
+   },
+   {
+    "name": "45 to 49%",
+    "seen": 0,
+    "said": 0.0,
+    "won": 0.0
+   },
+   {
+    "name": "50 to 54%",
+    "seen": 0,
+    "said": 0.0,
+    "won": 0.0
+   },
+   {
+    "name": "55% and over",
+    "seen": 0,
+    "said": 0.0,
+    "won": 0.0
+   }
+  ],
+  "points": 0
+ }
+}

@@ -63,8 +63,8 @@
    "stop": 632.2,
    "target": 696.19,
    "risk": 820.35,
-   "last": 651.6599731445312,
-   "checked": 1798660920,
+   "last": 652.1799926757812,
+   "checked": 1798664460,
    "path": [
     [
      1798641000,
@@ -97,6 +97,18 @@
     [
      1798659000,
      651.6
+    ],
+    [
+     1798660800,
+     651.45
+    ],
+    [
+     1798662600,
+     652.0
+    ],
+    [
+     1798664400,
+     652.18
     ]
    ],
    "max_days": 10,
@@ -144,8 +156,8 @@
    "stop": 395.4,
    "target": 454.77,
    "risk": 982.94,
-   "last": 413.45001220703125,
-   "checked": 1798660980,
+   "last": 414.5199890136719,
+   "checked": 1798664460,
    "path": [
     [
      1798641000,
@@ -166,6 +178,14 @@
     [
      1798659000,
      413.86
+    ],
+    [
+     1798662600,
+     414.21
+    ],
+    [
+     1798664400,
+     414.52
     ]
    ],
    "max_days": 10,
@@ -850,6 +870,22 @@
  ],
  "news": [
   {
+   "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "source": "CNBC",
+   "t": 1798665467,
+   "tone": 0,
+   "reason": "Interest rates change what every loan costs. Higher rates usually hurt fast-growing and property companies. Lower rates usually help them."
+  },
+  {
+   "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+   "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+   "source": "CNBC",
+   "t": 1798664560,
+   "tone": 0,
+   "reason": null
+  },
+  {
    "title": "Prediction market traders are split on rate outlook for 2027",
    "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
    "source": "CNBC",
@@ -870,22 +906,6 @@
    "link": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
    "source": "CNBC",
    "t": 1798659806,
-   "tone": 0,
-   "reason": null
-  },
-  {
-   "title": "Treasury yields inch lower as investors assess Fed minutes",
-   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "source": "CNBC",
-   "t": 1798658618,
-   "tone": 0,
-   "reason": "Interest rates change what every loan costs. Higher rates usually hurt fast-growing and property companies. Lower rates usually help them."
-  },
-  {
-   "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-   "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-   "source": "CNBC",
-   "t": 1798658459,
    "tone": 0,
    "reason": null
   },
@@ -928,14 +948,6 @@
    "t": 1798570800,
    "tone": 0,
    "reason": null
-  },
-  {
-   "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
-   "link": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
-   "source": "CNBC Markets",
-   "t": 1798555867,
-   "tone": 0,
-   "reason": null
   }
  ],
  "market": {
@@ -944,8 +956,8 @@
    {
     "symbol": "^GSPC",
     "name": "S&P 500",
-    "price": 7310.26,
-    "change": -1.12,
+    "price": 7331.44,
+    "change": -0.84,
     "prev": 7393.4,
     "points": [
      [
@@ -1217,16 +1229,60 @@
       7310.46
      ],
      [
-      1798661112,
-      7310.26
+      1798661100,
+      7306.63
+     ],
+     [
+      1798661400,
+      7309.22
+     ],
+     [
+      1798661700,
+      7317.28
+     ],
+     [
+      1798662000,
+      7320.98
+     ],
+     [
+      1798662300,
+      7322.13
+     ],
+     [
+      1798662600,
+      7326.8
+     ],
+     [
+      1798662900,
+      7328.86
+     ],
+     [
+      1798663200,
+      7327.88
+     ],
+     [
+      1798663500,
+      7334.6
+     ],
+     [
+      1798663800,
+      7334.96
+     ],
+     [
+      1798664100,
+      7331.52
+     ],
+     [
+      1798664400,
+      7331.44
      ]
     ]
    },
    {
     "symbol": "^IXIC",
     "name": "Nasdaq",
-    "price": 24623.475,
-    "change": -1.25,
+    "price": 24729.818,
+    "change": -0.83,
     "prev": 24936.332,
     "points": [
      [
@@ -1498,16 +1554,60 @@
       24624.39
      ],
      [
-      1798661113,
-      24623.47
+      1798661100,
+      24605.42
+     ],
+     [
+      1798661400,
+      24624.61
+     ],
+     [
+      1798661700,
+      24662.55
+     ],
+     [
+      1798662000,
+      24676.23
+     ],
+     [
+      1798662300,
+      24677.31
+     ],
+     [
+      1798662600,
+      24697.83
+     ],
+     [
+      1798662900,
+      24709.79
+     ],
+     [
+      1798663200,
+      24700.15
+     ],
+     [
+      1798663500,
+      24722.78
+     ],
+     [
+      1798663800,
+      24739.44
+     ],
+     [
+      1798664100,
+      24727.47
+     ],
+     [
+      1798664400,
+      24729.82
      ]
     ]
    },
    {
     "symbol": "^DJI",
     "name": "Dow",
-    "price": 49883.98,
-    "change": -1.13,
+    "price": 49962.51,
+    "change": -0.98,
     "prev": 50455.94,
     "points": [
      [
@@ -1779,16 +1879,60 @@
       49885.81
      ],
      [
-      1798661112,
-      49883.98
+      1798661100,
+      49873.5
+     ],
+     [
+      1798661400,
+      49882.98
+     ],
+     [
+      1798661700,
+      49923.78
+     ],
+     [
+      1798662000,
+      49938.31
+     ],
+     [
+      1798662300,
+      49946.94
+     ],
+     [
+      1798662600,
+      49971.76
+     ],
+     [
+      1798662900,
+      49985.24
+     ],
+     [
+      1798663200,
+      49978.33
+     ],
+     [
+      1798663500,
+      50019.28
+     ],
+     [
+      1798663800,
+      50000.05
+     ],
+     [
+      1798664100,
+      49962.95
+     ],
+     [
+      1798664400,
+      49962.51
      ]
     ]
    },
    {
     "symbol": "^VIX",
     "name": "Fear index (VIX)",
-    "price": 17.15,
-    "change": 10.29,
+    "price": 16.82,
+    "change": 8.17,
     "prev": 15.55,
     "points": [
      [
@@ -2348,14 +2492,82 @@
       17.13
      ],
      [
-      1798660201,
-      17.15
+      1798660200,
+      17.12
+     ],
+     [
+      1798660500,
+      17.09
+     ],
+     [
+      1798660800,
+      17.33
+     ],
+     [
+      1798661100,
+      17.49
+     ],
+     [
+      1798661400,
+      17.43
+     ],
+     [
+      1798661700,
+      17.23
+     ],
+     [
+      1798662000,
+      17.09
+     ],
+     [
+      1798662300,
+      17.08
+     ],
+     [
+      1798662600,
+      16.92
+     ],
+     [
+      1798662900,
+      16.9
+     ],
+     [
+      1798663200,
+      16.9
+     ],
+     [
+      1798663500,
+      16.86
+     ],
+     [
+      1798663800,
+      16.84
+     ],
+     [
+      1798664100,
+      16.74
+     ],
+     [
+      1798664400,
+      16.86
+     ],
+     [
+      1798664700,
+      16.83
+     ],
+     [
+      1798665000,
+      16.81
+     ],
+     [
+      1798665300,
+      16.82
      ]
     ]
    }
   ]
  },
- "equity": 99838.81,
+ "equity": 99912.07,
  "day_start": 100000.0,
  "day": "2026-12-30",
  "new_today": 2,
@@ -2375,11 +2587,19 @@
   [
    1798661113,
    99838.81
+  ],
+  [
+   1798666970,
+   99912.07
+  ],
+  [
+   1798666970,
+   99912.07
   ]
  ],
  "scanned": 503,
  "prep_day": "2026-12-30",
- "updated": 1798661113,
+ "updated": 1798666970,
  "day_number": 1,
  "days_total": 40,
  "first_day": "2026-12-30",
@@ -2389,5 +2609,6 @@
  "next_day": "2026-12-31",
  "skipped": [],
  "health": null,
- "orders_day": "2026-12-30"
+ "orders_day": "2026-12-30",
+ "close_day": "2026-12-30"
 }

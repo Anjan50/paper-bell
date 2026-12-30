@@ -10,5 +10,23 @@
   "kind": "plan",
   "symbol": null,
   "text": "Checked 503 stocks and found 8 ideas worth a closer look."
+ },
+ {
+  "t": 1798651127,
+  "kind": "plan",
+  "symbol": null,
+  "text": "Checked 503 stocks and found 8 ideas worth a closer look."
+ },
+ {
+  "t": 1798651127,
+  "kind": "order",
+  "symbol": "MSCI",
+  "text": "Order: buy 38 MSCI if it trades at $653.53 or less today."
+ },
+ {
+  "t": 1798651127,
+  "kind": "order",
+  "symbol": "TYL",
+  "text": "Order: buy 50 TYL if it trades at $415.19 or less today."
  }
 ]

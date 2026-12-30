@@ -1,7 +1,114 @@
 {
  "cash": 100000.0,
  "positions": [],
- "orders": [],
+ "orders": [
+  {
+   "symbol": "MSCI",
+   "name": "MSCI",
+   "sector": "Financials",
+   "strategy": "leader",
+   "qty": 38,
+   "limit": 653.530029296875,
+   "stop": 632.1985909598214,
+   "target": 696.1929059709821,
+   "max_days": 10,
+   "exit_ma": null,
+   "confidence": 46,
+   "parts": [
+    [
+     "How often this setup has worked",
+     46
+    ],
+    [
+     "The whole market is falling",
+     -3
+    ],
+    [
+     "Recent headlines sound good",
+     3
+    ]
+   ],
+   "why": "It is up 21.1% in three months and has eased back to within 1.0% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping. The company has set its next earnings call for January 26, after my longest holding time ends. I found no fresh news that explains its recent moves.",
+   "facts": {
+    "gain3m": 21.1,
+    "from20": 1.0
+   },
+   "news": [
+    {
+     "title": "FactSet's ASV Rises 7% Y/Y: Can It Drive  FY27 Top Line Growth?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/factsets-asv-rises-7-y-123900761.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798634340,
+     "tone": 1,
+     "reason": null
+    },
+    {
+     "title": "FactSet Rallies 34% in 6 Months: How Should Investors Play This Stock?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/factset-rallies-34-6-months-130500442.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798463100,
+     "tone": 1,
+     "reason": null
+    },
+    {
+     "title": "Beat the Market the Zacks Way: LSCC, BR, ZIM in Focus",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/beat-market-zacks-way-lscc-130000664.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798462800,
+     "tone": 1,
+     "reason": null
+    }
+   ],
+   "mood": -1,
+   "tone": 1,
+   "placed": 1798651127,
+   "expires": 1798664400,
+   "day": "2026-12-30"
+  },
+  {
+   "symbol": "TYL",
+   "name": "Tyler Technologies",
+   "sector": "Information Technology",
+   "strategy": "leader",
+   "qty": 50,
+   "limit": 415.19000244140625,
+   "stop": 395.39857264927457,
+   "target": 454.77286202566967,
+   "max_days": 10,
+   "exit_ma": null,
+   "confidence": 43,
+   "parts": [
+    [
+     "How often this setup has worked",
+     46
+    ],
+    [
+     "The whole market is falling",
+     -3
+    ]
+   ],
+   "why": "It is up 31.3% in three months and has eased back to within 0.6% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping. I found no fresh company news. Its next earnings report is expected around February 9, but I could not confirm that date with the company.",
+   "facts": {
+    "gain3m": 31.3,
+    "from20": 0.6
+   },
+   "news": [
+    {
+     "title": "Axon Stock At 10 Times Sales Is Not Cheap",
+     "link": "https://www.trefis.com/stock/axon/articles/640302/axon-stock-at-10-times-sales-is-not-cheap/2026-12-30?.tsrc=rss",
+     "source": "trefis.com",
+     "t": 1798632614,
+     "tone": 0,
+     "reason": null
+    }
+   ],
+   "mood": -1,
+   "tone": 0,
+   "placed": 1798651127,
+   "expires": 1798664400,
+   "day": "2026-12-30"
+  }
+ ],
  "ideas": [
   {
    "limit": 653.530029296875,
@@ -52,6 +159,14 @@
    ],
    "news": [
     {
+     "title": "FactSet's ASV Rises 7% Y/Y: Can It Drive  FY27 Top Line Growth?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/factsets-asv-rises-7-y-123900761.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798634340,
+     "tone": 1,
+     "reason": null
+    },
+    {
      "title": "FactSet Rallies 34% in 6 Months: How Should Investors Play This Stock?",
      "link": "https://finance.yahoo.com/markets/stocks/articles/factset-rallies-34-6-months-130500442.html?.tsrc=rss",
      "source": "finance.yahoo.com",
@@ -88,84 +203,9 @@
      3
     ]
    ],
-   "why": "It is up 21.1% in three months and has eased back to within 1.0% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping.",
-   "no": null
-  },
-  {
-   "limit": 247.05999755859375,
-   "stop": 229.21284702845983,
-   "target": 282.7542986188616,
-   "max_days": 10,
-   "exit_ma": null,
-   "score": 3.5419860914516987,
-   "facts": {
-    "gain3m": 35.4,
-    "from20": -0.7
-   },
-   "strategy": "leader",
-   "symbol": "SN",
-   "last": 247.05999755859375,
-   "last_day": "2026-12-29",
-   "chart": [
-    223.29,
-    220.12,
-    230.09,
-    216.8,
-    212.64,
-    225.37,
-    228.93,
-    232.5,
-    236.98,
-    235.7,
-    240.42,
-    256.05,
-    257.99,
-    262.71,
-    264.23,
-    254.95,
-    248.93,
-    246.83,
-    241.23,
-    239.26,
-    243.33,
-    242.65,
-    248.44,
-    253.02,
-    253.36,
-    235.76,
-    244.66,
-    245.93,
-    248.53,
-    247.06
-   ],
-   "news": [
-    {
-     "title": "Dear SharkNinja Stock Fans, Keep an Eye on This FDA Review",
-     "link": "https://www.barchart.com/story/news/9454960/dear-sharkninja-stock-fans-keep-an-eye-on-this-fda-review?.tsrc=rss",
-     "source": "barchart.com",
-     "t": 1798475025,
-     "tone": 0,
-     "reason": null
-    }
-   ],
-   "tone": 0,
-   "name": "SharkNinja",
-   "sector": "Consumer Discretionary",
-   "mood": -1,
-   "qty": 56,
-   "confidence": 43,
-   "parts": [
-    [
-     "How often this setup has worked",
-     46
-    ],
-    [
-     "The whole market is falling",
-     -3
-    ]
-   ],
-   "why": "It is up 35.4% in three months and has eased back to within 0.7% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping.",
-   "no": null
+   "why": "It is up 21.1% in three months and has eased back to within 1.0% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping. The company has set its next earnings call for January 26, after my longest holding time ends. I found no fresh news that explains its recent moves.",
+   "no": null,
+   "ordered": true
   },
   {
    "limit": 415.19000244140625,
@@ -214,7 +254,16 @@
     412.16,
     415.19
    ],
-   "news": [],
+   "news": [
+    {
+     "title": "Axon Stock At 10 Times Sales Is Not Cheap",
+     "link": "https://www.trefis.com/stock/axon/articles/640302/axon-stock-at-10-times-sales-is-not-cheap/2026-12-30?.tsrc=rss",
+     "source": "trefis.com",
+     "t": 1798632614,
+     "tone": 0,
+     "reason": null
+    }
+   ],
    "tone": 0,
    "name": "Tyler Technologies",
    "sector": "Information Technology",
@@ -231,8 +280,9 @@
      -3
     ]
    ],
-   "why": "It is up 31.3% in three months and has eased back to within 0.6% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping.",
-   "no": null
+   "why": "It is up 31.3% in three months and has eased back to within 0.6% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping. I found no fresh company news. Its next earnings report is expected around February 9, but I could not confirm that date with the company.",
+   "no": null,
+   "ordered": true
   },
   {
    "limit": 91.0999984741211,
@@ -283,6 +333,14 @@
    ],
    "news": [
     {
+     "title": "T-Bills Now Pay About What SPYD Does: Switch?",
+     "link": "https://www.trefis.com/stock/spyd/articles/639887/t-bills-now-pay-about-what-spyd-dividend-etf-does-switch/2026-12-30?.tsrc=rss",
+     "source": "trefis.com",
+     "t": 1798638079,
+     "tone": 0,
+     "reason": null
+    },
+    {
      "title": "Want $3,000 In Passive Income? Invest $25,000 In Each of These 4 Dividend Stocks",
      "link": "https://247wallst.com/investing/2026/12/28/want-3000-in-passive-income-invest-25000-in-each-of-these-4-dividend-stocks/?.tsrc=rss",
      "source": "247wallst.com",
@@ -307,84 +365,8 @@
      -3
     ]
    ],
-   "why": "It is up 22.9% in three months and has eased back to within 0.7% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping.",
-   "no": null
-  },
-  {
-   "limit": 74.2300033569336,
-   "stop": 71.29571642194476,
-   "target": 80.09857722691127,
-   "max_days": 10,
-   "exit_ma": null,
-   "score": 2.249175779869552,
-   "facts": {
-    "gain3m": 22.5,
-    "from20": 0.6
-   },
-   "strategy": "leader",
-   "symbol": "BRO",
-   "last": 74.2300033569336,
-   "last_day": "2026-12-29",
-   "chart": [
-    73.51,
-    72.25,
-    72.9,
-    72.35,
-    73.07,
-    72.73,
-    76.01,
-    78.43,
-    78.38,
-    76.71,
-    73.75,
-    76.61,
-    75.61,
-    75.26,
-    75.65,
-    76.0,
-    74.8,
-    73.75,
-    73.1,
-    72.44,
-    72.43,
-    71.61,
-    71.37,
-    72.68,
-    72.81,
-    72.5,
-    73.06,
-    74.2,
-    74.33,
-    74.23
-   ],
-   "news": [
-    {
-     "title": "Earnings Preview: What To Expect From Brown & Brown's Report",
-     "link": "https://www.barchart.com/story/news/9461527/earnings-preview-what-to-expect-from-brown-brown-s-report?.tsrc=rss",
-     "source": "barchart.com",
-     "t": 1798535139,
-     "tone": 0,
-     "reason": "Profits drive prices over time. What a company expects next often matters more than the quarter it just finished."
-    }
-   ],
-   "tone": 0,
-   "name": "Brown & Brown",
-   "sector": "Financials",
-   "mood": -1,
-   "qty": 336,
-   "confidence": 43,
-   "parts": [
-    [
-     "How often this setup has worked",
-     46
-    ],
-    [
-     "The whole market is falling",
-     -3
-    ]
-   ],
-   "why": "It is up 22.5% in three months and has eased back to within 0.6% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping.",
-   "no": null
+   "why": "It is up 22.9% in three months and has eased back to within 0.7% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping. I found no fresh company news. Its next earnings report is expected in mid-February, not confirmed by the company.",
+   "no": "I already placed my two orders for today."
   },
   {
    "limit": 117.91999816894531,
@@ -433,16 +415,7 @@
     117.88,
     117.92
    ],
-   "news": [
-    {
-     "title": "Learn Why The Bull Case For Veralto Stock Could Change Following Dividend Increase",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-veralto-130659863.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "t": 1798376819,
-     "tone": 0,
-     "reason": null
-    }
-   ],
+   "news": [],
    "tone": 0,
    "name": "Veralto",
    "sector": "Industrials",
@@ -459,8 +432,8 @@
      -3
     ]
    ],
-   "why": "It is up 22.0% in three months and has eased back to within 0.7% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping.",
-   "no": null
+   "why": "It is up 22.0% in three months and has eased back to within 0.7% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping. From December 31 new buyers no longer get its next dividend, a small cash payment to owners, so the price may slip by about that much. Earnings are expected around the start of February, not confirmed.",
+   "no": "I already placed my two orders for today."
   },
   {
    "limit": 165.91000366210938,
@@ -543,8 +516,88 @@
      -3
     ]
    ],
-   "why": "It is up 20.5% in three months and has eased back to within 0.4% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping.",
-   "no": null
+   "why": "It is up 20.5% in three months and has eased back to within 0.4% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping. I found no news that changes the setup. Its next earnings report is expected in early February, not confirmed by the company.",
+   "no": "I already placed my two orders for today."
+  },
+  {
+   "limit": 74.2300033569336,
+   "stop": 71.29571642194476,
+   "target": 80.09857722691127,
+   "max_days": 10,
+   "exit_ma": null,
+   "score": 2.249175779869552,
+   "facts": {
+    "gain3m": 22.5,
+    "from20": 0.6
+   },
+   "strategy": "leader",
+   "symbol": "BRO",
+   "last": 74.2300033569336,
+   "last_day": "2026-12-29",
+   "chart": [
+    73.51,
+    72.25,
+    72.9,
+    72.35,
+    73.07,
+    72.73,
+    76.01,
+    78.43,
+    78.38,
+    76.71,
+    73.75,
+    76.61,
+    75.61,
+    75.26,
+    75.65,
+    76.0,
+    74.8,
+    73.75,
+    73.1,
+    72.44,
+    72.43,
+    71.61,
+    71.37,
+    72.68,
+    72.81,
+    72.5,
+    73.06,
+    74.2,
+    74.33,
+    74.23
+   ],
+   "news": [
+    {
+     "title": "Earnings Preview: What To Expect From Brown & Brown's Report",
+     "link": "https://www.barchart.com/story/news/9461527/earnings-preview-what-to-expect-from-brown-brown-s-report?.tsrc=rss",
+     "source": "barchart.com",
+     "t": 1798535139,
+     "tone": 0,
+     "reason": "Profits drive prices over time. What a company expects next often matters more than the quarter it just finished."
+    }
+   ],
+   "tone": 0,
+   "name": "Brown & Brown",
+   "sector": "Financials",
+   "mood": -1,
+   "qty": 336,
+   "confidence": 41,
+   "parts": [
+    [
+     "How often this setup has worked",
+     46
+    ],
+    [
+     "The whole market is falling",
+     -3
+    ],
+    [
+     "My own reading of the news",
+     -2
+    ]
+   ],
+   "why": "It is up 22.5% in three months and has eased back to within 0.6% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping. The broker Raymond James lowered its rating on December 22, so I trust this setup slightly less. Earnings are expected around January 25, after my longest holding time, but the company has not confirmed the date as far as I could find.",
+   "no": "I already placed my two orders for today."
   },
   {
    "limit": 79.95999908447266,
@@ -595,34 +648,34 @@
    ],
    "news": [
     {
+     "title": "DaVita Backs New K-LEAD Model to Advance Value-Based Kidney Care",
+     "link": "https://finance.yahoo.com/healthcare/articles/davita-backs-k-lead-model-135900682.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798639140,
+     "tone": 0,
+     "reason": null
+    },
+    {
+     "title": "Should Investors Add TMO Stock to Their Portfolios Now?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/investors-add-tmo-stock-portfolios-122200754.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798633320,
+     "tone": 0,
+     "reason": null
+    },
+    {
+     "title": "Prediction: GE Vernova Will Be Worth More Than GE Aerospace by 2030",
+     "link": "https://www.fool.com/investing/2026/12/30/prediction-ge-vernova-will-be-worth-more-than-ge-aerospace-by-2030/?.tsrc=rss",
+     "source": "fool.com",
+     "t": 1798628102,
+     "tone": 0,
+     "reason": null
+    },
+    {
      "title": "Here's Why You Should Retain Alcon Stock in Your Portfolio for Now?",
      "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-retain-alcon-stock-120900668.html?.tsrc=rss",
      "source": "finance.yahoo.com",
      "t": 1798546140,
-     "tone": 0,
-     "reason": null
-    },
-    {
-     "title": "Should Investors Add PODD Stock to Their Portfolios Now?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/investors-add-podd-stock-portfolios-120800997.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "t": 1798546080,
-     "tone": 0,
-     "reason": null
-    },
-    {
-     "title": "A $2 Billion Fund Bought These 3 Stocks Last Quarter",
-     "link": "https://www.tikr.com/blog/a-2-billion-fund-bought-these-3-stocks-last-quarter-2?ref=yahoofinance&tlnk=yf-261229-w54hc69x&.tsrc=rss",
-     "source": "tikr.com",
-     "t": 1798542425,
-     "tone": 0,
-     "reason": null
-    },
-    {
-     "title": "ISRG Faces ASC Competition: Can Its Ecosystem Protect Market Leadership?",
-     "link": "https://finance.yahoo.com/healthcare/articles/isrg-faces-asc-competition-ecosystem-131200522.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "t": 1798463520,
      "tone": 0,
      "reason": null
     }
@@ -632,7 +685,7 @@
    "sector": "Health Care",
    "mood": -1,
    "qty": 300,
-   "confidence": 43,
+   "confidence": 41,
    "parts": [
     [
      "How often this setup has worked",
@@ -641,58 +694,158 @@
     [
      "The whole market is falling",
      -3
+    ],
+    [
+     "My own reading of the news",
+     -2
     ]
    ],
-   "why": "It is up 20.3% in three months and has eased back to within 0.1% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping.",
-   "no": null
+   "why": "It is up 20.3% in three months and has eased back to within 0.1% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping. Two banks, Citi and Morgan Stanley, took a negative view of the stock this month, so I trust this setup slightly less. Earnings are expected in early February, not confirmed.",
+   "no": "I already placed my two orders for today."
+  },
+  {
+   "limit": 247.05999755859375,
+   "stop": 229.21284702845983,
+   "target": 282.7542986188616,
+   "max_days": 10,
+   "exit_ma": null,
+   "score": 3.5419860914516987,
+   "facts": {
+    "gain3m": 35.4,
+    "from20": -0.7
+   },
+   "strategy": "leader",
+   "symbol": "SN",
+   "last": 247.05999755859375,
+   "last_day": "2026-12-29",
+   "chart": [
+    223.29,
+    220.12,
+    230.09,
+    216.8,
+    212.64,
+    225.37,
+    228.93,
+    232.5,
+    236.98,
+    235.7,
+    240.42,
+    256.05,
+    257.99,
+    262.71,
+    264.23,
+    254.95,
+    248.93,
+    246.83,
+    241.23,
+    239.26,
+    243.33,
+    242.65,
+    248.44,
+    253.02,
+    253.36,
+    235.76,
+    244.66,
+    245.93,
+    248.53,
+    247.06
+   ],
+   "news": [
+    {
+     "title": "Dear SharkNinja Stock Fans, Keep an Eye on This FDA Review",
+     "link": "https://www.barchart.com/story/news/9454960/dear-sharkninja-stock-fans-keep-an-eye-on-this-fda-review?.tsrc=rss",
+     "source": "barchart.com",
+     "t": 1798475025,
+     "tone": 0,
+     "reason": null
+    }
+   ],
+   "tone": 0,
+   "name": "SharkNinja",
+   "sector": "Consumer Discretionary",
+   "mood": -1,
+   "qty": 56,
+   "confidence": 40,
+   "parts": [
+    [
+     "How often this setup has worked",
+     46
+    ],
+    [
+     "The whole market is falling",
+     -3
+    ],
+    [
+     "My own reading of the news",
+     -3
+    ]
+   ],
+   "why": "It is up 35.4% in three months and has eased back to within 0.7% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping. The US health regulator is reviewing safety reports about its CryoGlow face masks, and news from that could make the price jump past my stop, so I trust this setup a little less. Earnings are expected around February 9, not confirmed.",
+   "no": "I already placed my two orders for today."
   }
  ],
  "news": [
   {
-   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
    "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
    "source": "CNBC",
-   "t": 1798600070,
+   "t": 1798648740,
    "tone": 0,
    "reason": "Conflict makes investors nervous. Defence and energy stocks often rise first, while travel stocks often fall."
   },
   {
-   "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-   "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+   "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+   "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
    "source": "CNBC",
-   "t": 1798595172,
-   "tone": 0,
-   "reason": "Banks lend to everyone else. Trouble there can spread, and calm there supports the rest of the market."
-  },
-  {
-   "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-   "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-   "source": "CNBC",
-   "t": 1798588789,
-   "tone": 0,
-   "reason": "Many large American companies sell or build things in China, so trouble there can reach their profits."
-  },
-  {
-   "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-   "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-   "source": "CNBC",
-   "t": 1798581223,
+   "t": 1798647964,
    "tone": 0,
    "reason": null
   },
   {
-   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-   "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+   "title": "Restaurant bankruptcies hit record high in 2026",
+   "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
    "source": "CNBC",
-   "t": 1798578526,
-   "tone": 0,
-   "reason": "Chip and AI companies are a big part of the S&P 500, so news about them can move the whole index."
+   "t": 1798646716,
+   "tone": 1,
+   "reason": null
   },
   {
-   "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
-   "link": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
+   "title": "Our top 10 things to watch in the stock market Wednesday",
+   "link": "https://www.cnbc.com/investingclub/2026/12/30/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
    "source": "CNBC",
-   "t": 1798572456,
+   "t": 1798640253,
+   "tone": 0,
+   "reason": null
+  },
+  {
+   "title": "After years of waiting, some rare disease patients got first treatments this year",
+   "link": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
+   "source": "CNBC",
+   "t": 1798639651,
+   "tone": 0,
+   "reason": null
+  },
+  {
+   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+   "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+   "source": "CNBC",
+   "t": 1798638533,
+   "tone": 0,
+   "reason": "Conflict makes investors nervous. Defence and energy stocks often rise first, while travel stocks often fall."
+  },
+  {
+   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "source": "CNBC",
+   "t": 1798638515,
+   "tone": 0,
+   "reason": "Interest rates change what every loan costs. Higher rates usually hurt fast-growing and property companies. Lower rates usually help them."
+  },
+  {
+   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "source": "CNBC",
+   "t": 1798637611,
    "tone": 0,
    "reason": "Chip and AI companies are a big part of the S&P 500, so news about them can move the whole index."
   },
@@ -703,22 +856,6 @@
    "t": 1798570800,
    "tone": 0,
    "reason": null
-  },
-  {
-   "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
-   "link": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
-   "source": "CNBC",
-   "t": 1798568912,
-   "tone": 0,
-   "reason": null
-  },
-  {
-   "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
-   "link": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
-   "source": "CNBC",
-   "t": 1798566997,
-   "tone": 0,
-   "reason": "Chip and AI companies are a big part of the S&P 500, so news about them can move the whole index."
   },
   {
    "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
@@ -735,1612 +872,884 @@
    {
     "symbol": "^GSPC",
     "name": "S&P 500",
-    "price": 7393.4,
-    "change": -0.34,
-    "prev": 7418.97,
+    "price": 7347.91,
+    "change": -0.62,
+    "prev": 7393.4,
     "points": [
      [
-      1798554600,
-      7414.19
+      1798641000,
+      7390.15
      ],
      [
-      1798554900,
-      7414.81
+      1798641300,
+      7395.08
      ],
      [
-      1798555200,
-      7415.3
+      1798641600,
+      7398.2
      ],
      [
-      1798555500,
-      7410.58
+      1798641900,
+      7398.07
      ],
      [
-      1798555800,
-      7409.58
-     ],
-     [
-      1798556100,
-      7415.41
-     ],
-     [
-      1798556400,
-      7413.86
-     ],
-     [
-      1798556700,
-      7409.1
-     ],
-     [
-      1798557000,
-      7401.46
-     ],
-     [
-      1798557300,
-      7402.74
-     ],
-     [
-      1798557600,
-      7401.99
-     ],
-     [
-      1798557900,
-      7405.77
-     ],
-     [
-      1798558200,
-      7403.58
-     ],
-     [
-      1798558500,
-      7406.08
-     ],
-     [
-      1798558800,
-      7403.26
-     ],
-     [
-      1798559100,
-      7402.3
-     ],
-     [
-      1798559400,
-      7395.33
-     ],
-     [
-      1798559700,
-      7395.05
-     ],
-     [
-      1798560000,
-      7396.1
-     ],
-     [
-      1798560300,
-      7396.09
-     ],
-     [
-      1798560600,
-      7394.9
-     ],
-     [
-      1798560900,
-      7396.64
-     ],
-     [
-      1798561200,
-      7396.76
-     ],
-     [
-      1798561500,
-      7397.46
-     ],
-     [
-      1798561800,
-      7394.54
-     ],
-     [
-      1798562100,
-      7395.86
-     ],
-     [
-      1798562400,
-      7398.21
-     ],
-     [
-      1798562700,
-      7398.51
-     ],
-     [
-      1798563000,
-      7397.33
-     ],
-     [
-      1798563300,
-      7396.67
-     ],
-     [
-      1798563600,
-      7392.06
-     ],
-     [
-      1798563900,
-      7389.01
-     ],
-     [
-      1798564200,
-      7391.63
-     ],
-     [
-      1798564500,
+      1798642200,
       7393.52
      ],
      [
-      1798564800,
-      7393.43
+      1798642500,
+      7393.12
      ],
      [
-      1798565100,
-      7388.28
+      1798642800,
+      7389.27
      ],
      [
-      1798565400,
-      7389.43
+      1798643100,
+      7392.21
      ],
      [
-      1798565700,
-      7390.44
+      1798643400,
+      7392.29
      ],
      [
-      1798566000,
-      7389.25
+      1798643700,
+      7393.75
      ],
      [
-      1798566300,
-      7391.36
+      1798644000,
+      7394.45
      ],
      [
-      1798566600,
-      7393.08
+      1798644300,
+      7384.13
      ],
      [
-      1798566900,
-      7390.87
+      1798644600,
+      7375.67
      ],
      [
-      1798567200,
-      7388.41
+      1798644900,
+      7371.13
      ],
      [
-      1798567500,
-      7391.91
+      1798645200,
+      7362.51
      ],
      [
-      1798567800,
-      7388.82
+      1798645500,
+      7368.61
      ],
      [
-      1798568100,
-      7388.82
+      1798645800,
+      7368.21
      ],
      [
-      1798568400,
-      7388.41
+      1798646100,
+      7363.99
      ],
      [
-      1798568700,
-      7385.2
+      1798646400,
+      7365.59
      ],
      [
-      1798569000,
-      7382.07
+      1798646700,
+      7358.07
      ],
      [
-      1798569300,
-      7380.54
+      1798647000,
+      7353.71
      ],
      [
-      1798569600,
-      7377.5
+      1798647300,
+      7355.14
      ],
      [
-      1798569900,
-      7379.74
+      1798647600,
+      7350.48
      ],
      [
-      1798570200,
-      7383.61
+      1798647900,
+      7351.32
      ],
      [
-      1798570500,
-      7383.11
+      1798648200,
+      7352.88
      ],
      [
-      1798570800,
-      7388.27
+      1798648500,
+      7351.27
      ],
      [
-      1798571100,
-      7386.25
+      1798648800,
+      7348.71
      ],
      [
-      1798571400,
-      7383.01
+      1798649100,
+      7345.26
      ],
      [
-      1798571700,
-      7385.57
+      1798649400,
+      7349.25
      ],
      [
-      1798572000,
-      7383.43
+      1798649700,
+      7348.01
      ],
      [
-      1798572300,
-      7380.52
+      1798650000,
+      7346.33
      ],
      [
-      1798572600,
-      7381.43
+      1798650300,
+      7345.75
      ],
      [
-      1798572900,
-      7384.4
+      1798650600,
+      7345.69
      ],
      [
-      1798573200,
-      7388.67
+      1798650900,
+      7348.87
      ],
      [
-      1798573500,
-      7388.35
-     ],
-     [
-      1798573800,
-      7389.9
-     ],
-     [
-      1798574100,
-      7388.36
-     ],
-     [
-      1798574400,
-      7390.02
-     ],
-     [
-      1798574700,
-      7391.2
-     ],
-     [
-      1798575000,
-      7390.86
-     ],
-     [
-      1798575300,
-      7393.18
-     ],
-     [
-      1798575600,
-      7393.0
-     ],
-     [
-      1798575900,
-      7393.86
-     ],
-     [
-      1798576200,
-      7395.7
-     ],
-     [
-      1798576500,
-      7393.71
-     ],
-     [
-      1798576800,
-      7392.74
-     ],
-     [
-      1798577100,
-      7391.91
-     ],
-     [
-      1798577400,
-      7390.81
-     ],
-     [
-      1798577700,
-      7393.38
-     ],
-     [
-      1798578000,
-      7393.4
+      1798651132,
+      7347.91
      ]
     ]
    },
    {
     "symbol": "^IXIC",
     "name": "Nasdaq",
-    "price": 24936.332,
-    "change": -0.61,
-    "prev": 25090.63,
+    "price": 24770.623,
+    "change": -0.66,
+    "prev": 24936.332,
     "points": [
      [
-      1798554600,
-      25076.91
+      1798641000,
+      24932.3
      ],
      [
-      1798554900,
-      25090.08
+      1798641300,
+      24924.17
      ],
      [
-      1798555200,
-      25084.42
+      1798641600,
+      24954.14
      ],
      [
-      1798555500,
-      25061.56
+      1798641900,
+      24986.55
      ],
      [
-      1798555800,
-      25049.28
+      1798642200,
+      24973.54
      ],
      [
-      1798556100,
-      25075.01
+      1798642500,
+      24973.59
      ],
      [
-      1798556400,
-      25067.69
+      1798642800,
+      24958.73
      ],
      [
-      1798556700,
-      25045.17
+      1798643100,
+      24954.73
      ],
      [
-      1798557000,
-      25039.8
+      1798643400,
+      24943.71
      ],
      [
-      1798557300,
-      25063.29
+      1798643700,
+      24945.39
      ],
      [
-      1798557600,
-      25053.2
+      1798644000,
+      24960.71
      ],
      [
-      1798557900,
-      25072.12
+      1798644300,
+      24917.49
      ],
      [
-      1798558200,
-      25057.38
+      1798644600,
+      24861.27
      ],
      [
-      1798558500,
-      25082.7
+      1798644900,
+      24848.58
      ],
      [
-      1798558800,
-      25075.57
+      1798645200,
+      24804.89
      ],
      [
-      1798559100,
-      25062.33
+      1798645500,
+      24838.81
      ],
      [
-      1798559400,
-      25030.84
+      1798645800,
+      24841.2
      ],
      [
-      1798559700,
-      25032.75
+      1798646100,
+      24809.37
      ],
      [
-      1798560000,
-      25031.16
+      1798646400,
+      24818.09
      ],
      [
-      1798560300,
-      25024.39
+      1798646700,
+      24786.21
      ],
      [
-      1798560600,
-      25017.29
+      1798647000,
+      24777.11
      ],
      [
-      1798560900,
-      25020.74
+      1798647300,
+      24779.0
      ],
      [
-      1798561200,
-      25022.49
+      1798647600,
+      24761.42
      ],
      [
-      1798561500,
-      25021.04
+      1798647900,
+      24770.51
      ],
      [
-      1798561800,
-      25008.98
+      1798648200,
+      24786.72
      ],
      [
-      1798562100,
-      25018.41
+      1798648500,
+      24776.22
      ],
      [
-      1798562400,
-      25031.54
+      1798648800,
+      24766.54
      ],
      [
-      1798562700,
-      25032.08
+      1798649100,
+      24751.75
      ],
      [
-      1798563000,
-      25018.01
+      1798649400,
+      24778.71
      ],
      [
-      1798563300,
-      25015.88
+      1798649700,
+      24768.91
      ],
      [
-      1798563600,
-      24990.57
+      1798650000,
+      24753.98
      ],
      [
-      1798563900,
-      24974.99
+      1798650300,
+      24752.27
      ],
      [
-      1798564200,
-      24986.63
+      1798650600,
+      24760.07
      ],
      [
-      1798564500,
-      24994.44
+      1798650900,
+      24776.65
      ],
      [
-      1798564800,
-      24996.41
-     ],
-     [
-      1798565100,
-      24972.2
-     ],
-     [
-      1798565400,
-      24972.31
-     ],
-     [
-      1798565700,
-      24969.04
-     ],
-     [
-      1798566000,
-      24969.24
-     ],
-     [
-      1798566300,
-      24983.46
-     ],
-     [
-      1798566600,
-      24984.23
-     ],
-     [
-      1798566900,
-      24968.88
-     ],
-     [
-      1798567200,
-      24956.61
-     ],
-     [
-      1798567500,
-      24971.56
-     ],
-     [
-      1798567800,
-      24953.7
-     ],
-     [
-      1798568100,
-      24946.99
-     ],
-     [
-      1798568400,
-      24949.17
-     ],
-     [
-      1798568700,
-      24935.27
-     ],
-     [
-      1798569000,
-      24916.94
-     ],
-     [
-      1798569300,
-      24915.36
-     ],
-     [
-      1798569600,
-      24904.67
-     ],
-     [
-      1798569900,
-      24912.1
-     ],
-     [
-      1798570200,
-      24928.4
-     ],
-     [
-      1798570500,
-      24926.17
-     ],
-     [
-      1798570800,
-      24929.35
-     ],
-     [
-      1798571100,
-      24918.16
-     ],
-     [
-      1798571400,
-      24903.7
-     ],
-     [
-      1798571700,
-      24915.05
-     ],
-     [
-      1798572000,
-      24901.08
-     ],
-     [
-      1798572300,
-      24885.09
-     ],
-     [
-      1798572600,
-      24885.15
-     ],
-     [
-      1798572900,
-      24891.38
-     ],
-     [
-      1798573200,
-      24915.4
-     ],
-     [
-      1798573500,
-      24908.93
-     ],
-     [
-      1798573800,
-      24917.72
-     ],
-     [
-      1798574100,
-      24903.43
-     ],
-     [
-      1798574400,
-      24911.67
-     ],
-     [
-      1798574700,
-      24916.04
-     ],
-     [
-      1798575000,
-      24916.09
-     ],
-     [
-      1798575300,
-      24928.5
-     ],
-     [
-      1798575600,
-      24925.38
-     ],
-     [
-      1798575900,
-      24929.52
-     ],
-     [
-      1798576200,
-      24940.44
-     ],
-     [
-      1798576500,
-      24933.26
-     ],
-     [
-      1798576800,
-      24933.19
-     ],
-     [
-      1798577100,
-      24920.11
-     ],
-     [
-      1798577400,
-      24916.68
-     ],
-     [
-      1798577700,
-      24935.95
-     ],
-     [
-      1798578000,
-      24936.33
+      1798651132,
+      24770.62
      ]
     ]
    },
    {
     "symbol": "^DJI",
     "name": "Dow",
-    "price": 50455.94,
-    "change": -0.05,
-    "prev": 50481.92,
+    "price": 50095.23,
+    "change": -0.71,
+    "prev": 50455.94,
     "points": [
      [
-      1798554600,
-      50489.65
+      1798641000,
+      50438.07
      ],
      [
-      1798554900,
-      50493.68
+      1798641300,
+      50475.87
      ],
      [
-      1798555200,
-      50538.04
+      1798641600,
+      50491.21
      ],
      [
-      1798555500,
-      50515.45
+      1798641900,
+      50431.68
      ],
      [
-      1798555800,
-      50534.96
+      1798642200,
+      50385.8
      ],
      [
-      1798556100,
-      50564.75
+      1798642500,
+      50379.08
      ],
      [
-      1798556400,
-      50551.1
+      1798642800,
+      50347.66
      ],
      [
-      1798556700,
-      50523.88
+      1798643100,
+      50387.14
      ],
      [
-      1798557000,
-      50455.3
+      1798643400,
+      50391.12
      ],
      [
-      1798557300,
-      50421.18
+      1798643700,
+      50416.76
      ],
      [
-      1798557600,
-      50422.07
+      1798644000,
+      50402.15
      ],
      [
-      1798557900,
-      50454.18
+      1798644300,
+      50327.37
      ],
      [
-      1798558200,
-      50444.62
+      1798644600,
+      50283.22
      ],
      [
-      1798558500,
-      50453.57
+      1798644900,
+      50257.12
      ],
      [
-      1798558800,
-      50433.49
+      1798645200,
+      50210.93
      ],
      [
-      1798559100,
-      50440.51
+      1798645500,
+      50234.19
      ],
      [
-      1798559400,
-      50394.4
+      1798645800,
+      50225.94
      ],
      [
-      1798559700,
-      50392.94
+      1798646100,
+      50229.59
      ],
      [
-      1798560000,
-      50390.42
+      1798646400,
+      50225.67
      ],
      [
-      1798560300,
-      50408.42
+      1798646700,
+      50182.2
      ],
      [
-      1798560600,
-      50410.85
+      1798647000,
+      50148.88
      ],
      [
-      1798560900,
-      50418.9
+      1798647300,
+      50166.63
      ],
      [
-      1798561200,
-      50415.64
+      1798647600,
+      50139.92
      ],
      [
-      1798561500,
-      50423.19
+      1798647900,
+      50131.67
      ],
      [
-      1798561800,
-      50409.61
+      1798648200,
+      50128.5
      ],
      [
-      1798562100,
-      50411.08
+      1798648500,
+      50133.81
      ],
      [
-      1798562400,
-      50418.89
+      1798648800,
+      50116.91
      ],
      [
-      1798562700,
-      50424.05
+      1798649100,
+      50099.48
      ],
      [
-      1798563000,
-      50426.57
+      1798649400,
+      50109.21
      ],
      [
-      1798563300,
-      50426.87
+      1798649700,
+      50112.4
      ],
      [
-      1798563600,
-      50414.29
+      1798650000,
+      50110.65
      ],
      [
-      1798563900,
-      50408.28
+      1798650300,
+      50100.61
      ],
      [
-      1798564200,
-      50423.25
+      1798650600,
+      50085.53
      ],
      [
-      1798564500,
-      50435.05
+      1798650900,
+      50100.43
      ],
      [
-      1798564800,
-      50430.38
-     ],
-     [
-      1798565100,
-      50416.97
-     ],
-     [
-      1798565400,
-      50410.12
-     ],
-     [
-      1798565700,
-      50415.06
-     ],
-     [
-      1798566000,
-      50408.6
-     ],
-     [
-      1798566300,
-      50413.48
-     ],
-     [
-      1798566600,
-      50420.31
-     ],
-     [
-      1798566900,
-      50417.81
-     ],
-     [
-      1798567200,
-      50403.45
-     ],
-     [
-      1798567500,
-      50426.58
-     ],
-     [
-      1798567800,
-      50409.11
-     ],
-     [
-      1798568100,
-      50409.71
-     ],
-     [
-      1798568400,
-      50413.83
-     ],
-     [
-      1798568700,
-      50397.46
-     ],
-     [
-      1798569000,
-      50386.11
-     ],
-     [
-      1798569300,
-      50371.13
-     ],
-     [
-      1798569600,
-      50347.74
-     ],
-     [
-      1798569900,
-      50361.32
-     ],
-     [
-      1798570200,
-      50379.14
-     ],
-     [
-      1798570500,
-      50379.75
-     ],
-     [
-      1798570800,
-      50430.81
-     ],
-     [
-      1798571100,
-      50426.16
-     ],
-     [
-      1798571400,
-      50410.84
-     ],
-     [
-      1798571700,
-      50416.88
-     ],
-     [
-      1798572000,
-      50412.62
-     ],
-     [
-      1798572300,
-      50399.33
-     ],
-     [
-      1798572600,
-      50400.06
-     ],
-     [
-      1798572900,
-      50414.04
-     ],
-     [
-      1798573200,
-      50432.54
-     ],
-     [
-      1798573500,
-      50440.22
-     ],
-     [
-      1798573800,
-      50449.32
-     ],
-     [
-      1798574100,
-      50449.66
-     ],
-     [
-      1798574400,
-      50460.49
-     ],
-     [
-      1798574700,
-      50467.26
-     ],
-     [
-      1798575000,
-      50475.33
-     ],
-     [
-      1798575300,
-      50486.48
-     ],
-     [
-      1798575600,
-      50487.8
-     ],
-     [
-      1798575900,
-      50493.69
-     ],
-     [
-      1798576200,
-      50487.87
-     ],
-     [
-      1798576500,
-      50475.42
-     ],
-     [
-      1798576800,
-      50472.34
-     ],
-     [
-      1798577100,
-      50466.88
-     ],
-     [
-      1798577400,
-      50459.17
-     ],
-     [
-      1798577700,
-      50454.41
-     ],
-     [
-      1798578000,
-      50455.94
+      1798651132,
+      50095.23
      ]
     ]
    },
    {
     "symbol": "^VIX",
     "name": "Fear index (VIX)",
-    "price": 15.55,
-    "change": 0.78,
-    "prev": 15.43,
+    "price": 16.4,
+    "change": 5.47,
+    "prev": 15.55,
     "points": [
      [
-      1798532100,
-      15.54
-     ],
-     [
-      1798532400,
-      15.51
-     ],
-     [
-      1798532700,
-      15.54
-     ],
-     [
-      1798533000,
-      15.53
-     ],
-     [
-      1798533300,
-      15.54
-     ],
-     [
-      1798533600,
-      15.54
-     ],
-     [
-      1798533900,
-      15.66
-     ],
-     [
-      1798534200,
-      15.65
-     ],
-     [
-      1798534500,
-      15.62
-     ],
-     [
-      1798534800,
-      15.64
-     ],
-     [
-      1798535100,
-      15.77
-     ],
-     [
-      1798535400,
-      15.73
-     ],
-     [
-      1798535700,
-      15.79
-     ],
-     [
-      1798536000,
-      15.79
-     ],
-     [
-      1798536300,
-      15.8
-     ],
-     [
-      1798536600,
-      15.8
-     ],
-     [
-      1798536900,
-      15.85
-     ],
-     [
-      1798537200,
-      15.86
-     ],
-     [
-      1798537500,
-      15.86
-     ],
-     [
-      1798537800,
-      15.88
-     ],
-     [
-      1798538100,
-      15.89
-     ],
-     [
-      1798538400,
-      15.93
-     ],
-     [
-      1798538700,
-      15.95
-     ],
-     [
-      1798539000,
-      15.98
-     ],
-     [
-      1798539300,
-      15.95
-     ],
-     [
-      1798539600,
-      15.94
-     ],
-     [
-      1798539900,
-      15.92
-     ],
-     [
-      1798540200,
-      15.94
-     ],
-     [
-      1798540500,
-      15.94
-     ],
-     [
-      1798540800,
-      15.93
-     ],
-     [
-      1798541100,
-      15.87
-     ],
-     [
-      1798541400,
-      15.86
-     ],
-     [
-      1798541700,
-      15.87
-     ],
-     [
-      1798542000,
-      15.92
-     ],
-     [
-      1798542300,
-      15.96
-     ],
-     [
-      1798542600,
-      15.99
-     ],
-     [
-      1798542900,
-      16.01
-     ],
-     [
-      1798543200,
-      16.05
-     ],
-     [
-      1798543500,
-      16.04
-     ],
-     [
-      1798543800,
-      15.99
-     ],
-     [
-      1798544100,
-      15.95
-     ],
-     [
-      1798544400,
-      15.98
-     ],
-     [
-      1798544700,
-      16.03
-     ],
-     [
-      1798545000,
-      16.03
-     ],
-     [
-      1798545300,
-      16.02
-     ],
-     [
-      1798545600,
-      15.99
-     ],
-     [
-      1798545900,
-      16.0
-     ],
-     [
-      1798546200,
-      15.99
-     ],
-     [
-      1798546500,
-      16.0
-     ],
-     [
-      1798546800,
-      15.99
-     ],
-     [
-      1798547100,
-      15.9
-     ],
-     [
-      1798547400,
-      15.9
-     ],
-     [
-      1798547700,
-      15.9
-     ],
-     [
-      1798548000,
-      15.85
-     ],
-     [
-      1798548300,
+      1798618500,
       15.82
      ],
      [
-      1798548600,
+      1798618800,
+      15.81
+     ],
+     [
+      1798619100,
       15.84
      ],
      [
-      1798548900,
-      15.85
-     ],
-     [
-      1798549200,
+      1798619400,
       15.83
      ],
      [
-      1798549500,
+      1798619700,
       15.8
      ],
      [
-      1798549800,
-      15.81
+      1798620000,
+      15.79
      ],
      [
-      1798550100,
-      15.81
-     ],
-     [
-      1798550400,
+      1798620300,
       15.78
      ],
      [
-      1798550700,
-      15.8
-     ],
-     [
-      1798551000,
-      15.79
-     ],
-     [
-      1798551300,
-      15.79
-     ],
-     [
-      1798551600,
-      15.8
-     ],
-     [
-      1798551900,
+      1798620600,
       15.76
      ],
      [
-      1798552200,
-      15.75
+      1798620900,
+      15.74
      ],
      [
-      1798552500,
+      1798621200,
       15.72
      ],
      [
-      1798552800,
-      15.72
-     ],
-     [
-      1798553100,
-      15.69
-     ],
-     [
-      1798553400,
-      15.69
-     ],
-     [
-      1798553700,
-      15.68
-     ],
-     [
-      1798554000,
-      15.7
-     ],
-     [
-      1798554300,
-      15.7
-     ],
-     [
-      1798554600,
-      15.57
-     ],
-     [
-      1798554900,
-      15.44
-     ],
-     [
-      1798555200,
-      15.49
-     ],
-     [
-      1798555500,
-      15.54
-     ],
-     [
-      1798555800,
-      15.55
-     ],
-     [
-      1798556100,
-      15.48
-     ],
-     [
-      1798556400,
-      15.53
-     ],
-     [
-      1798556700,
-      15.58
-     ],
-     [
-      1798557000,
-      15.75
-     ],
-     [
-      1798557300,
-      15.65
-     ],
-     [
-      1798557600,
-      15.68
-     ],
-     [
-      1798557900,
-      15.56
-     ],
-     [
-      1798558200,
-      15.58
-     ],
-     [
-      1798558500,
-      15.53
-     ],
-     [
-      1798558800,
-      15.56
-     ],
-     [
-      1798559100,
-      15.6
-     ],
-     [
-      1798559400,
-      15.77
-     ],
-     [
-      1798559700,
-      15.81
-     ],
-     [
-      1798560000,
-      15.75
-     ],
-     [
-      1798560300,
-      15.7
-     ],
-     [
-      1798560600,
-      15.68
-     ],
-     [
-      1798560900,
-      15.64
-     ],
-     [
-      1798561200,
-      15.63
-     ],
-     [
-      1798561500,
-      15.62
-     ],
-     [
-      1798561800,
-      15.69
-     ],
-     [
-      1798562100,
-      15.66
-     ],
-     [
-      1798562400,
-      15.63
-     ],
-     [
-      1798562700,
-      15.61
-     ],
-     [
-      1798563000,
-      15.67
-     ],
-     [
-      1798563300,
-      15.66
-     ],
-     [
-      1798563600,
-      15.82
-     ],
-     [
-      1798563900,
-      15.85
-     ],
-     [
-      1798564200,
-      15.82
-     ],
-     [
-      1798564500,
-      15.8
-     ],
-     [
-      1798564800,
-      15.78
-     ],
-     [
-      1798565100,
-      15.85
-     ],
-     [
-      1798565400,
-      15.87
-     ],
-     [
-      1798565700,
-      15.82
-     ],
-     [
-      1798566000,
-      15.81
-     ],
-     [
-      1798566300,
-      15.75
-     ],
-     [
-      1798566600,
+      1798621500,
       15.73
      ],
      [
-      1798566900,
-      15.72
-     ],
-     [
-      1798567200,
-      15.79
-     ],
-     [
-      1798567500,
+      1798621800,
       15.71
      ],
      [
-      1798567800,
-      15.79
+      1798622100,
+      15.73
      ],
      [
-      1798568100,
-      15.82
+      1798622400,
+      15.69
      ],
      [
-      1798568400,
-      15.82
+      1798622700,
+      15.69
      ],
      [
-      1798568700,
-      15.9
+      1798623000,
+      15.69
      ],
      [
-      1798569000,
-      15.95
+      1798623300,
+      15.7
      ],
      [
-      1798569300,
-      15.99
+      1798623600,
+      15.67
      ],
      [
-      1798569600,
-      16.04
+      1798623900,
+      15.66
      ],
      [
-      1798569900,
-      15.96
+      1798624200,
+      15.63
      ],
      [
-      1798570200,
-      15.85
+      1798624500,
+      15.66
      ],
      [
-      1798570500,
-      15.82
+      1798624800,
+      15.7
      ],
      [
-      1798570800,
-      15.72
+      1798625100,
+      15.71
      ],
      [
-      1798571100,
+      1798625400,
       15.75
      ],
      [
-      1798571400,
-      15.83
+      1798625700,
+      15.77
      ],
      [
-      1798571700,
-      15.76
+      1798626000,
+      15.73
      ],
      [
-      1798572000,
-      15.8
+      1798626300,
+      15.72
      ],
      [
-      1798572300,
-      15.92
+      1798626600,
+      15.72
      ],
      [
-      1798572600,
-      15.88
+      1798626900,
+      15.73
      ],
      [
-      1798572900,
-      15.78
+      1798627200,
+      15.7
      ],
      [
-      1798573200,
+      1798627500,
+      15.7
+     ],
+     [
+      1798627800,
       15.68
      ],
      [
-      1798573500,
+      1798628100,
+      15.69
+     ],
+     [
+      1798628400,
+      15.71
+     ],
+     [
+      1798628700,
+      15.68
+     ],
+     [
+      1798629000,
+      15.72
+     ],
+     [
+      1798629300,
+      15.69
+     ],
+     [
+      1798629600,
+      15.67
+     ],
+     [
+      1798629900,
+      15.66
+     ],
+     [
+      1798630200,
+      15.67
+     ],
+     [
+      1798630500,
+      15.67
+     ],
+     [
+      1798630800,
+      15.66
+     ],
+     [
+      1798631100,
+      15.67
+     ],
+     [
+      1798631400,
       15.63
      ],
      [
-      1798573800,
+      1798631700,
       15.62
      ],
      [
-      1798574100,
-      15.63
-     ],
-     [
-      1798574400,
+      1798632000,
       15.6
      ],
      [
-      1798574700,
+      1798632300,
+      15.57
+     ],
+     [
+      1798632600,
       15.59
      ],
      [
-      1798575000,
+      1798632900,
       15.59
      ],
      [
-      1798575300,
+      1798633200,
+      15.59
+     ],
+     [
+      1798633500,
+      15.59
+     ],
+     [
+      1798633800,
+      15.58
+     ],
+     [
+      1798634100,
+      15.59
+     ],
+     [
+      1798634400,
+      15.56
+     ],
+     [
+      1798634700,
+      15.54
+     ],
+     [
+      1798635000,
       15.53
      ],
      [
-      1798575600,
+      1798635300,
       15.53
      ],
      [
-      1798575900,
+      1798635600,
+      15.57
+     ],
+     [
+      1798635900,
+      15.58
+     ],
+     [
+      1798636200,
+      15.53
+     ],
+     [
+      1798636500,
       15.52
      ],
      [
-      1798576200,
-      15.5
+      1798636800,
+      15.56
      ],
      [
-      1798576500,
-      15.53
-     ],
-     [
-      1798576800,
-      15.55
-     ],
-     [
-      1798577100,
+      1798637100,
       15.59
      ],
      [
-      1798577400,
+      1798637400,
+      15.58
+     ],
+     [
+      1798637700,
+      15.61
+     ],
+     [
+      1798638000,
+      15.59
+     ],
+     [
+      1798638300,
+      15.63
+     ],
+     [
+      1798638600,
       15.6
      ],
      [
-      1798577700,
-      15.51
+      1798638900,
+      15.59
      ],
      [
-      1798578000,
-      15.5
+      1798639200,
+      15.6
      ],
      [
-      1798578300,
-      15.51
+      1798639500,
+      15.6
      ],
      [
-      1798578600,
+      1798639800,
+      15.59
+     ],
+     [
+      1798640100,
+      15.59
+     ],
+     [
+      1798640400,
+      15.62
+     ],
+     [
+      1798640700,
+      15.63
+     ],
+     [
+      1798641000,
+      15.71
+     ],
+     [
+      1798641300,
+      15.61
+     ],
+     [
+      1798641600,
+      15.53
+     ],
+     [
+      1798641900,
+      15.48
+     ],
+     [
+      1798642200,
+      15.52
+     ],
+     [
+      1798642500,
+      15.46
+     ],
+     [
+      1798642800,
       15.55
      ],
      [
-      1798578900,
-      15.55
+      1798643100,
+      15.43
+     ],
+     [
+      1798643400,
+      15.42
+     ],
+     [
+      1798643700,
+      15.39
+     ],
+     [
+      1798644000,
+      15.37
+     ],
+     [
+      1798644300,
+      15.64
+     ],
+     [
+      1798644600,
+      15.79
+     ],
+     [
+      1798644900,
+      15.88
+     ],
+     [
+      1798645200,
+      16.22
+     ],
+     [
+      1798645500,
+      16.01
+     ],
+     [
+      1798645800,
+      15.87
+     ],
+     [
+      1798646100,
+      16.01
+     ],
+     [
+      1798646400,
+      15.92
+     ],
+     [
+      1798646700,
+      16.18
+     ],
+     [
+      1798647000,
+      16.26
+     ],
+     [
+      1798647300,
+      16.25
+     ],
+     [
+      1798647600,
+      16.3
+     ],
+     [
+      1798647900,
+      16.29
+     ],
+     [
+      1798648200,
+      16.3
+     ],
+     [
+      1798648500,
+      16.3
+     ],
+     [
+      1798648800,
+      16.33
+     ],
+     [
+      1798649100,
+      16.43
+     ],
+     [
+      1798649400,
+      16.3
+     ],
+     [
+      1798649700,
+      16.34
+     ],
+     [
+      1798650000,
+      16.36
+     ],
+     [
+      1798650226,
+      16.4
      ]
     ]
    }
@@ -2348,17 +1757,29 @@
  },
  "equity": 100000.0,
  "day_start": 100000.0,
- "day": null,
+ "day": "2026-12-30",
  "new_today": 0,
- "curve": [],
+ "curve": [
+  [
+   1798651127,
+   100000.0
+  ],
+  [
+   1798651127,
+   100000.0
+  ]
+ ],
  "scanned": 503,
- "prep_day": "2026-12-29",
- "updated": 1798601095,
- "day_number": 0,
- "days_total": 21,
+ "prep_day": "2026-12-30",
+ "updated": 1798651127,
+ "day_number": 1,
+ "days_total": 40,
  "first_day": "2026-12-30",
- "last_day": "2027-01-29",
+ "last_day": "2027-02-26",
  "start_cash": 100000.0,
- "blocked": "The experiment starts on 2026-12-30.",
- "next_day": "2026-12-30"
+ "blocked": null,
+ "next_day": "2026-12-31",
+ "skipped": [],
+ "health": null,
+ "orders_day": "2026-12-30"
 }

@@ -28,5 +28,17 @@
   "kind": "order",
   "symbol": "TYL",
   "text": "Order: buy 50 TYL if it trades at $415.19 or less today."
+ },
+ {
+  "t": 1798651380,
+  "kind": "buy",
+  "symbol": "MSCI",
+  "text": "Bought 38 MSCI at $653.79. If I am wrong I get out at $632.20 and lose about $820."
+ },
+ {
+  "t": 1798651140,
+  "kind": "buy",
+  "symbol": "TYL",
+  "text": "Bought 50 TYL at $415.06. If I am wrong I get out at $395.40 and lose about $983."
  }
 ]

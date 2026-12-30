@@ -1,18 +1,12 @@
 {
- "cash": 100000.0,
- "positions": [],
- "orders": [
+ "cash": 54403.23186929322,
+ "positions": [
   {
    "symbol": "MSCI",
    "name": "MSCI",
    "sector": "Financials",
    "strategy": "leader",
    "qty": 38,
-   "limit": 653.530029296875,
-   "stop": 632.1985909598214,
-   "target": 696.1929059709821,
-   "max_days": 10,
-   "exit_ma": null,
    "confidence": 46,
    "parts": [
     [
@@ -33,6 +27,9 @@
     "gain3m": 21.1,
     "from20": 1.0
    },
+   "mood": -1,
+   "tone": 1,
+   "id": "2026-12-30-MSCI",
    "news": [
     {
      "title": "FactSet's ASV Rises 7% Y/Y: Can It Drive  FY27 Top Line Growth?",
@@ -59,11 +56,51 @@
      "reason": null
     }
    ],
-   "mood": -1,
-   "tone": 1,
-   "placed": 1798651127,
-   "expires": 1798664400,
-   "day": "2026-12-30"
+   "kind": "swing",
+   "day": "2026-12-30",
+   "bought": 1798651380,
+   "entry": 653.7868,
+   "stop": 632.2,
+   "target": 696.19,
+   "risk": 820.35,
+   "last": 651.6599731445312,
+   "checked": 1798660920,
+   "path": [
+    [
+     1798641000,
+     652.0
+    ],
+    [
+     1798644600,
+     655.0
+    ],
+    [
+     1798648200,
+     653.21
+    ],
+    [
+     1798650000,
+     653.2
+    ],
+    [
+     1798653600,
+     652.42
+    ],
+    [
+     1798655400,
+     652.41
+    ],
+    [
+     1798657200,
+     651.98
+    ],
+    [
+     1798659000,
+     651.6
+    ]
+   ],
+   "max_days": 10,
+   "exit_ma": null
   },
   {
    "symbol": "TYL",
@@ -71,11 +108,6 @@
    "sector": "Information Technology",
    "strategy": "leader",
    "qty": 50,
-   "limit": 415.19000244140625,
-   "stop": 395.39857264927457,
-   "target": 454.77286202566967,
-   "max_days": 10,
-   "exit_ma": null,
    "confidence": 43,
    "parts": [
     [
@@ -92,6 +124,9 @@
     "gain3m": 31.3,
     "from20": 0.6
    },
+   "mood": -1,
+   "tone": 0,
+   "id": "2026-12-30-TYL",
    "news": [
     {
      "title": "Axon Stock At 10 Times Sales Is Not Cheap",
@@ -102,13 +137,42 @@
      "reason": null
     }
    ],
-   "mood": -1,
-   "tone": 0,
-   "placed": 1798651127,
-   "expires": 1798664400,
-   "day": "2026-12-30"
+   "kind": "swing",
+   "day": "2026-12-30",
+   "bought": 1798651140,
+   "entry": 415.0574,
+   "stop": 395.4,
+   "target": 454.77,
+   "risk": 982.94,
+   "last": 413.45001220703125,
+   "checked": 1798660980,
+   "path": [
+    [
+     1798641000,
+     414.26
+    ],
+    [
+     1798650000,
+     415.24
+    ],
+    [
+     1798651800,
+     415.18
+    ],
+    [
+     1798653600,
+     415.5
+    ],
+    [
+     1798659000,
+     413.86
+    ]
+   ],
+   "max_days": 10,
+   "exit_ma": null
   }
  ],
+ "orders": [],
  "ideas": [
   {
    "limit": 653.530029296875,
@@ -786,68 +850,76 @@
  ],
  "news": [
   {
-   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-   "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+   "title": "Prediction market traders are split on rate outlook for 2027",
+   "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
    "source": "CNBC",
-   "t": 1798648740,
+   "t": 1798660069,
    "tone": 0,
-   "reason": "Conflict makes investors nervous. Defence and energy stocks often rise first, while travel stocks often fall."
+   "reason": null
+  },
+  {
+   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "source": "CNBC",
+   "t": 1798659821,
+   "tone": 0,
+   "reason": "Interest rates change what every loan costs. Higher rates usually hurt fast-growing and property companies. Lower rates usually help them."
+  },
+  {
+   "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+   "link": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+   "source": "CNBC",
+   "t": 1798659806,
+   "tone": 0,
+   "reason": null
+  },
+  {
+   "title": "Treasury yields inch lower as investors assess Fed minutes",
+   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "source": "CNBC",
+   "t": 1798658618,
+   "tone": 0,
+   "reason": "Interest rates change what every loan costs. Higher rates usually hurt fast-growing and property companies. Lower rates usually help them."
   },
   {
    "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
    "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
    "source": "CNBC",
-   "t": 1798647964,
+   "t": 1798658459,
    "tone": 0,
    "reason": null
+  },
+  {
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "source": "Federal Reserve",
+   "t": 1798657200,
+   "tone": 0,
+   "reason": null
+  },
+  {
+   "title": "Google says the Gemini hack was material. It hasn’t said why",
+   "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+   "source": "CNBC",
+   "t": 1798655055,
+   "tone": 0,
+   "reason": null
+  },
+  {
+   "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
+   "link": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
+   "source": "CNBC",
+   "t": 1798654478,
+   "tone": 0,
+   "reason": "Chip and AI companies are a big part of the S&P 500, so news about them can move the whole index."
   },
   {
    "title": "Restaurant bankruptcies hit record high in 2026",
    "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
    "source": "CNBC",
-   "t": 1798646716,
+   "t": 1798652368,
    "tone": 1,
    "reason": null
-  },
-  {
-   "title": "Our top 10 things to watch in the stock market Wednesday",
-   "link": "https://www.cnbc.com/investingclub/2026/12/30/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
-   "source": "CNBC",
-   "t": 1798640253,
-   "tone": 0,
-   "reason": null
-  },
-  {
-   "title": "After years of waiting, some rare disease patients got first treatments this year",
-   "link": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
-   "source": "CNBC",
-   "t": 1798639651,
-   "tone": 0,
-   "reason": null
-  },
-  {
-   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-   "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-   "source": "CNBC",
-   "t": 1798638533,
-   "tone": 0,
-   "reason": "Conflict makes investors nervous. Defence and energy stocks often rise first, while travel stocks often fall."
-  },
-  {
-   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "source": "CNBC",
-   "t": 1798638515,
-   "tone": 0,
-   "reason": "Interest rates change what every loan costs. Higher rates usually hurt fast-growing and property companies. Lower rates usually help them."
-  },
-  {
-   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-   "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-   "source": "CNBC",
-   "t": 1798637611,
-   "tone": 0,
-   "reason": "Chip and AI companies are a big part of the S&P 500, so news about them can move the whole index."
   },
   {
    "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
@@ -872,8 +944,8 @@
    {
     "symbol": "^GSPC",
     "name": "S&P 500",
-    "price": 7347.91,
-    "change": -0.62,
+    "price": 7310.26,
+    "change": -1.12,
     "prev": 7393.4,
     "points": [
      [
@@ -1010,19 +1082,151 @@
      ],
      [
       1798650900,
-      7348.87
+      7348.09
      ],
      [
-      1798651132,
-      7347.91
+      1798651200,
+      7349.35
+     ],
+     [
+      1798651500,
+      7346.67
+     ],
+     [
+      1798651800,
+      7344.92
+     ],
+     [
+      1798652100,
+      7343.87
+     ],
+     [
+      1798652400,
+      7339.53
+     ],
+     [
+      1798652700,
+      7336.22
+     ],
+     [
+      1798653000,
+      7333.04
+     ],
+     [
+      1798653300,
+      7330.6
+     ],
+     [
+      1798653600,
+      7333.15
+     ],
+     [
+      1798653900,
+      7333.92
+     ],
+     [
+      1798654200,
+      7326.39
+     ],
+     [
+      1798654500,
+      7328.38
+     ],
+     [
+      1798654800,
+      7328.27
+     ],
+     [
+      1798655100,
+      7329.25
+     ],
+     [
+      1798655400,
+      7329.76
+     ],
+     [
+      1798655700,
+      7330.96
+     ],
+     [
+      1798656000,
+      7328.65
+     ],
+     [
+      1798656300,
+      7324.9
+     ],
+     [
+      1798656600,
+      7319.41
+     ],
+     [
+      1798656900,
+      7317.49
+     ],
+     [
+      1798657200,
+      7319.19
+     ],
+     [
+      1798657500,
+      7320.01
+     ],
+     [
+      1798657800,
+      7316.71
+     ],
+     [
+      1798658100,
+      7313.38
+     ],
+     [
+      1798658400,
+      7306.68
+     ],
+     [
+      1798658700,
+      7304.7
+     ],
+     [
+      1798659000,
+      7306.53
+     ],
+     [
+      1798659300,
+      7302.78
+     ],
+     [
+      1798659600,
+      7310.89
+     ],
+     [
+      1798659900,
+      7312.32
+     ],
+     [
+      1798660200,
+      7315.51
+     ],
+     [
+      1798660500,
+      7315.18
+     ],
+     [
+      1798660800,
+      7310.46
+     ],
+     [
+      1798661112,
+      7310.26
      ]
     ]
    },
    {
     "symbol": "^IXIC",
     "name": "Nasdaq",
-    "price": 24770.623,
-    "change": -0.66,
+    "price": 24623.475,
+    "change": -1.25,
     "prev": 24936.332,
     "points": [
      [
@@ -1159,19 +1363,151 @@
      ],
      [
       1798650900,
-      24776.65
+      24773.57
      ],
      [
-      1798651132,
-      24770.62
+      1798651200,
+      24779.55
+     ],
+     [
+      1798651500,
+      24766.46
+     ],
+     [
+      1798651800,
+      24762.5
+     ],
+     [
+      1798652100,
+      24759.01
+     ],
+     [
+      1798652400,
+      24737.66
+     ],
+     [
+      1798652700,
+      24718.67
+     ],
+     [
+      1798653000,
+      24704.16
+     ],
+     [
+      1798653300,
+      24690.41
+     ],
+     [
+      1798653600,
+      24697.9
+     ],
+     [
+      1798653900,
+      24699.62
+     ],
+     [
+      1798654200,
+      24660.3
+     ],
+     [
+      1798654500,
+      24682.88
+     ],
+     [
+      1798654800,
+      24684.85
+     ],
+     [
+      1798655100,
+      24686.77
+     ],
+     [
+      1798655400,
+      24688.2
+     ],
+     [
+      1798655700,
+      24691.8
+     ],
+     [
+      1798656000,
+      24680.23
+     ],
+     [
+      1798656300,
+      24664.1
+     ],
+     [
+      1798656600,
+      24642.44
+     ],
+     [
+      1798656900,
+      24647.29
+     ],
+     [
+      1798657200,
+      24641.65
+     ],
+     [
+      1798657500,
+      24649.36
+     ],
+     [
+      1798657800,
+      24639.78
+     ],
+     [
+      1798658100,
+      24627.04
+     ],
+     [
+      1798658400,
+      24600.79
+     ],
+     [
+      1798658700,
+      24587.44
+     ],
+     [
+      1798659000,
+      24592.72
+     ],
+     [
+      1798659300,
+      24576.14
+     ],
+     [
+      1798659600,
+      24616.59
+     ],
+     [
+      1798659900,
+      24623.95
+     ],
+     [
+      1798660200,
+      24640.92
+     ],
+     [
+      1798660500,
+      24643.48
+     ],
+     [
+      1798660800,
+      24624.39
+     ],
+     [
+      1798661113,
+      24623.47
      ]
     ]
    },
    {
     "symbol": "^DJI",
     "name": "Dow",
-    "price": 50095.23,
-    "change": -0.71,
+    "price": 49883.98,
+    "change": -1.13,
     "prev": 50455.94,
     "points": [
      [
@@ -1308,19 +1644,151 @@
      ],
      [
       1798650900,
-      50100.43
+      50095.7
      ],
      [
-      1798651132,
-      50095.23
+      1798651200,
+      50105.77
+     ],
+     [
+      1798651500,
+      50095.21
+     ],
+     [
+      1798651800,
+      50083.72
+     ],
+     [
+      1798652100,
+      50079.59
+     ],
+     [
+      1798652400,
+      50063.94
+     ],
+     [
+      1798652700,
+      50054.39
+     ],
+     [
+      1798653000,
+      50028.91
+     ],
+     [
+      1798653300,
+      50021.79
+     ],
+     [
+      1798653600,
+      50048.65
+     ],
+     [
+      1798653900,
+      50048.94
+     ],
+     [
+      1798654200,
+      50016.06
+     ],
+     [
+      1798654500,
+      50010.96
+     ],
+     [
+      1798654800,
+      50013.88
+     ],
+     [
+      1798655100,
+      50021.27
+     ],
+     [
+      1798655400,
+      50029.93
+     ],
+     [
+      1798655700,
+      50033.71
+     ],
+     [
+      1798656000,
+      50032.19
+     ],
+     [
+      1798656300,
+      50004.03
+     ],
+     [
+      1798656600,
+      49971.87
+     ],
+     [
+      1798656900,
+      49943.43
+     ],
+     [
+      1798657200,
+      49963.49
+     ],
+     [
+      1798657500,
+      49972.41
+     ],
+     [
+      1798657800,
+      49945.95
+     ],
+     [
+      1798658100,
+      49931.97
+     ],
+     [
+      1798658400,
+      49889.53
+     ],
+     [
+      1798658700,
+      49884.72
+     ],
+     [
+      1798659000,
+      49901.48
+     ],
+     [
+      1798659300,
+      49870.95
+     ],
+     [
+      1798659600,
+      49904.5
+     ],
+     [
+      1798659900,
+      49910.6
+     ],
+     [
+      1798660200,
+      49918.03
+     ],
+     [
+      1798660500,
+      49914.14
+     ],
+     [
+      1798660800,
+      49885.81
+     ],
+     [
+      1798661112,
+      49883.98
      ]
     ]
    },
    {
     "symbol": "^VIX",
     "name": "Fear index (VIX)",
-    "price": 16.4,
-    "change": 5.47,
+    "price": 17.15,
+    "change": 10.29,
     "prev": 15.55,
     "points": [
      [
@@ -1745,20 +2213,152 @@
      ],
      [
       1798650000,
-      16.36
+      16.4
      ],
      [
-      1798650226,
+      1798650300,
+      16.47
+     ],
+     [
+      1798650600,
+      16.44
+     ],
+     [
+      1798650900,
+      16.34
+     ],
+     [
+      1798651200,
+      16.31
+     ],
+     [
+      1798651500,
+      16.34
+     ],
+     [
+      1798651800,
       16.4
+     ],
+     [
+      1798652100,
+      16.41
+     ],
+     [
+      1798652400,
+      16.55
+     ],
+     [
+      1798652700,
+      16.61
+     ],
+     [
+      1798653000,
+      16.82
+     ],
+     [
+      1798653300,
+      16.87
+     ],
+     [
+      1798653600,
+      16.73
+     ],
+     [
+      1798653900,
+      16.73
+     ],
+     [
+      1798654200,
+      16.96
+     ],
+     [
+      1798654500,
+      16.92
+     ],
+     [
+      1798654800,
+      16.91
+     ],
+     [
+      1798655100,
+      16.77
+     ],
+     [
+      1798655400,
+      16.75
+     ],
+     [
+      1798655700,
+      16.71
+     ],
+     [
+      1798656000,
+      16.7
+     ],
+     [
+      1798656300,
+      16.87
+     ],
+     [
+      1798656600,
+      17.02
+     ],
+     [
+      1798656900,
+      17.07
+     ],
+     [
+      1798657200,
+      17.03
+     ],
+     [
+      1798657500,
+      16.98
+     ],
+     [
+      1798657800,
+      17.07
+     ],
+     [
+      1798658100,
+      17.11
+     ],
+     [
+      1798658400,
+      17.25
+     ],
+     [
+      1798658700,
+      17.33
+     ],
+     [
+      1798659000,
+      17.28
+     ],
+     [
+      1798659300,
+      17.45
+     ],
+     [
+      1798659600,
+      17.26
+     ],
+     [
+      1798659900,
+      17.13
+     ],
+     [
+      1798660201,
+      17.15
      ]
     ]
    }
   ]
  },
- "equity": 100000.0,
+ "equity": 99838.81,
  "day_start": 100000.0,
  "day": "2026-12-30",
- "new_today": 0,
+ "new_today": 2,
  "curve": [
   [
    1798651127,
@@ -1767,11 +2367,19 @@
   [
    1798651127,
    100000.0
+  ],
+  [
+   1798661113,
+   99838.81
+  ],
+  [
+   1798661113,
+   99838.81
   ]
  ],
  "scanned": 503,
  "prep_day": "2026-12-30",
- "updated": 1798651127,
+ "updated": 1798661113,
  "day_number": 1,
  "days_total": 40,
  "first_day": "2026-12-30",

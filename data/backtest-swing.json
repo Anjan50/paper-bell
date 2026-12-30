@@ -1,0 +1,20 @@
+{
+ "dip": {
+  "trades": 5637,
+  "win_rate": 0.599,
+  "avg_r": 0.028,
+  "period": "about 2 years, daily candles"
+ },
+ "breakout": {
+  "trades": 3212,
+  "win_rate": 0.457,
+  "avg_r": 0.003,
+  "period": "about 2 years, daily candles"
+ },
+ "leader": {
+  "trades": 1223,
+  "win_rate": 0.456,
+  "avg_r": 0.039,
+  "period": "about 2 years, daily candles"
+ }
+}

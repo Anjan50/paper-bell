@@ -1,0 +1,88 @@
+:root{
+  --page:#e6eee8;--sheet:#fbfdfb;--ink:#17263a;--soft:#4e5f72;--line:#c5d3c9;--buy:#dbe8fb;--sell:#fbe0e3;--gold:#f2b705;
+  --blue:#257de0;--orange:#f47230;--up:#00701a;--down:#b3273a;--link:#1a5fb4;color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --page:#101a17;--sheet:#192620;--ink:#e7f0ea;--soft:#a5b6ac;--line:#31443a;--buy:#1c3350;--sell:#472329;--gold:#f2b705;
+  --blue:#338ced;--orange:#e76624;--up:#4fc968;--down:#ff8a93;--link:#8bbcf5;color-scheme:dark;
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:400 1.0625rem/1.55 "Atkinson Hyperlegible Next",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:2px}
+main:focus{outline:none}
+.skip{position:absolute;left:-99rem}.skip:focus{left:1rem;top:1rem;background:var(--sheet);padding:.5rem 1rem;z-index:9}
+header,main,footer{max-width:68rem;margin:auto;padding-inline:1.25rem}
+header{display:flex;flex-wrap:wrap;gap:.25rem 2rem;align-items:center;padding-block:1rem}
+.brand{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.25rem;color:var(--ink);text-decoration:none}
+.brand svg{width:1.75rem;fill:var(--gold);stroke:var(--ink);stroke-width:1.6}
+nav{display:flex;overflow-x:auto;gap:.25rem;margin-left:auto}
+nav a{color:var(--ink);text-decoration:none;padding:.5rem .8rem;white-space:nowrap;border-bottom:3px solid transparent}
+nav a:hover{border-color:var(--line)}
+nav a[aria-current]{font-weight:600;border-color:var(--gold)}
+h1{font-weight:800;font-size:clamp(2rem,5.4vw,3.4rem);line-height:1.08;letter-spacing:-.02em;margin:1.5rem 0 .75rem;max-width:18ch;text-wrap:balance}
+h2{font-weight:800;font-size:1.5rem;line-height:1.2;margin:3rem 0 .35rem}
+h3{font-size:1.125rem;line-height:1.3;margin:0}
+p{margin:.35rem 0;max-width:68ch}
+.soft{color:var(--soft)}.up{color:var(--up)}.down{color:var(--down)}
+.lead{font-size:1.2rem;max-width:56ch}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:2.5rem;align-items:center}
+.sheet{background:var(--sheet);border:1px solid var(--line);padding:1.1rem 1.25rem}
+.warn{border-left:5px solid var(--gold);background:var(--sheet);padding:.6rem 1rem;margin:1rem 0;max-width:none}
+/* the day, drawn as one strip */
+.day{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);margin:2rem 0 0;padding:0}
+.day li{border-top:6px solid var(--line);padding:.6rem .8rem 0 0;position:relative}
+.day li.done{border-color:var(--ink)}
+.day li.now{border-color:var(--gold)}
+.day b{display:block}.day span{display:block;color:var(--soft);font-size:.95rem;line-height:1.35}
+/* trade tickets: blue slip for a buy, pink slip once it is sold, torn along the bottom */
+.tickets{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,30rem),1fr));gap:1.25rem;margin-top:1rem}
+.ticket{background:var(--buy);padding:1.1rem 1.25rem 1.6rem;
+  --m:radial-gradient(circle at 8px 100%,#0000 6px,#000 6.5px) 0 0/16px 100%;-webkit-mask:var(--m);mask:var(--m)}
+.ticket.sold{background:var(--sell)}
+.ticket.wait{background:var(--sheet)}
+.ticket header{padding:0;display:flex;justify-content:space-between;gap:1rem;align-items:start;flex-wrap:nowrap}
+.ticket .money{font-weight:800;font-size:1.35rem;white-space:nowrap;line-height:1.2;text-align:right}
+.ticket details{margin-top:.6rem}
+summary{cursor:pointer;color:var(--link);width:fit-content}
+.ladder{position:relative;height:4.6rem;margin:1rem .25rem .25rem}
+.ladder .rail{position:absolute;left:0;right:0;top:2.15rem;height:6px;background:color-mix(in srgb,var(--ink) 18%,transparent)}
+.ladder .run{position:absolute;top:2.15rem;height:6px}
+.ladder .mark{position:absolute;top:2.6rem;transform:translateX(-50%);font-size:.85rem;line-height:1.2;text-align:center;white-space:nowrap;padding-top:.35rem}
+.ladder .mark:before{content:"";position:absolute;left:50%;top:-.6rem;height:.9rem;width:2px;background:var(--ink)}
+.ladder .mark.first{transform:none;text-align:left}.ladder .mark.first:before{left:0}
+.ladder .mark.end{transform:translateX(-100%);text-align:right}.ladder .mark.end:before{left:auto;right:0}
+.ladder .here{position:absolute;top:.1rem;transform:translateX(-50%);font-weight:600;white-space:nowrap;font-size:.95rem}
+.ladder .here:after{content:"";position:absolute;left:50%;top:1.75rem;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--ink);border:2px solid var(--sheet)}
+.parts{margin:.35rem 0 0;padding:0;list-style:none}.parts li{display:flex;justify-content:space-between;gap:1rem;border-top:1px solid color-mix(in srgb,var(--ink) 14%,transparent);padding:.2rem 0}
+.rows{list-style:none;padding:0;margin:.75rem 0 0;background:var(--sheet);border:1px solid var(--line)}
+.rows>li{padding:.7rem 1.1rem;border-top:1px solid var(--line);display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:.2rem 1rem}
+.rows>li:first-child{border-top:0}.rows>li.only{display:block}.rows time,.rows .key{color:var(--soft)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2.5rem}
+.market{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-top:.75rem}
+.market .sheet{padding:.8rem 1rem}.market strong{display:block;font-size:1.25rem}
+table{border-collapse:collapse;width:100%;background:var(--sheet)}
+.scroll{overflow-x:auto;border:1px solid var(--line);margin-top:.75rem}
+th,td{padding:.6rem .9rem;text-align:right;border-top:1px solid var(--line);white-space:nowrap}
+th{font-weight:600;border-top:0}th:first-child,td:first-child{text-align:left;white-space:normal;min-width:11rem}
+.strategy{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:1rem 2.5rem;padding:1.4rem 1.5rem;margin-top:1.25rem}
+.strategy h2{margin:0}.strategy dl{margin:.75rem 0 0}.strategy dt{font-weight:600}.strategy dd{margin:0 0 .5rem;max-width:60ch}
+.strategy aside{border-left:1px solid var(--line);padding-left:1.5rem}
+.big{font-size:2rem;font-weight:800;line-height:1.1;margin:.1rem 0}
+.badge{display:inline-block;padding:.1rem .6rem;border:1.5px solid var(--ink);border-radius:99px;font-size:.95rem}
+.video{display:grid;grid-template-columns:minmax(0,22rem) minmax(0,1fr);gap:1.5rem;margin-top:1.5rem;padding:1.25rem}
+.frame{aspect-ratio:16/9;background:var(--ink);color:var(--sheet);display:grid;place-items:center;text-align:center;padding:1rem;font-weight:600;text-decoration:none;width:100%;border:0}
+.frame iframe{width:100%;height:100%;border:0}
+.terms{columns:2;column-gap:2.5rem;margin:1rem 0 0}.terms div{break-inside:avoid;padding:.7rem 0;border-top:1px solid var(--line)}.terms dt{font-weight:800}.terms dd{margin:0}
+.chart{width:100%;height:auto;display:block;touch-action:pan-y}.chart text{font:400 13px "Atkinson Hyperlegible Next",sans-serif;fill:var(--soft)}
+.legend{display:flex;flex-wrap:wrap;gap:.2rem 1.25rem;margin:0 0 .4rem}.legend i{display:inline-block;width:1.2rem;height:4px;vertical-align:middle;margin-right:.4rem}
+#tip{position:fixed;z-index:5;background:var(--ink);color:var(--sheet);padding:.35rem .7rem;font-size:.95rem;pointer-events:none;white-space:pre-line}
+footer{border-top:1px solid var(--line);margin-top:4rem;padding-block:1.5rem 3rem;color:var(--soft)}
+@media (max-width:760px){
+  header{padding-bottom:0}nav{margin:0 -1.25rem;padding:0 1.25rem;width:calc(100% + 2.5rem)}nav a:first-child{margin-left:-.8rem}
+  .hero,.two,.strategy,.video{grid-template-columns:minmax(0,1fr);gap:1rem}.strategy aside{border:0;padding:0}
+  .market{grid-template-columns:repeat(2,minmax(0,1fr))}.terms{columns:1}
+  .day{grid-template-columns:1fr}.day li{border-top:0;border-left:6px solid var(--line);padding:.35rem 0 .35rem .9rem}
+  .rows>li{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:no-preference){.ticket .run{transition:width .6s}}

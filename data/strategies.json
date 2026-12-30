@@ -1,0 +1,42 @@
+{
+ "orb": {
+  "live": {
+   "trades": 0,
+   "wins": 0,
+   "sum_r": 0.0,
+   "pnl": 0.0
+  }
+ },
+ "gap": {
+  "live": {
+   "trades": 0,
+   "wins": 0,
+   "sum_r": 0.0,
+   "pnl": 0.0
+  }
+ },
+ "dip": {
+  "live": {
+   "trades": 0,
+   "wins": 0,
+   "sum_r": 0.0,
+   "pnl": 0.0
+  }
+ },
+ "breakout": {
+  "live": {
+   "trades": 0,
+   "wins": 0,
+   "sum_r": 0.0,
+   "pnl": 0.0
+  }
+ },
+ "leader": {
+  "live": {
+   "trades": 0,
+   "wins": 0,
+   "sum_r": 0.0,
+   "pnl": 0.0
+  }
+ }
+}

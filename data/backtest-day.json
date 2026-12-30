@@ -1,0 +1,14 @@
+{
+ "orb": {
+  "trades": 1284,
+  "win_rate": 0.445,
+  "avg_r": -0.039,
+  "period": "last 60 days, 5-minute candles"
+ },
+ "gap": {
+  "trades": 447,
+  "win_rate": 0.541,
+  "avg_r": 0.134,
+  "period": "last 60 days, 5-minute candles"
+ }
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Bell: learning to trade with $10,000 of pretend money</title>
+<meta name="description" content="A public paper trading experiment. Real S&P 500 prices, pretend money, and a plain reason for every trade.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%23f2b705' stroke='%2317263a' stroke-width='2' d='M16 4c-6 0-8 5-8 10 0 6-3 7-3 10h22c0-3-3-4-3-10 0-5-2-10-8-10zM12 26a4 4 0 0 0 8 0z'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="brand" href="#today">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c-6 0-8 5-8 10 0 6-3 7-3 10h22c0-3-3-4-3-10 0-5-2-10-8-10zM12 26a4 4 0 0 0 8 0z"/></svg>
+    Paper Bell
+  </a>
+  <nav aria-label="Pages">
+    <a href="#today">Today</a><a href="#trades">Trades</a><a href="#strategies">Strategies</a><a href="#videos">Daily videos</a><a href="#learn">Learn</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1"><p class="loading">Loading the desk</p></main>
+<footer>
+  <p>Pretend money, real prices. This is a learning project, not advice to buy or sell anything. Prices come from Yahoo Finance and can be late or wrong.</p>
+  <p><a href="https://github.com/Anjan50/paper-bell">Code and full trade record on GitHub</a></p>
+</footer>
+<div id="tip" role="status" hidden></div>
+<script src="app.js" type="module"></script>
+</body>
+</html>

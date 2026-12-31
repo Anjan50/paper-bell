@@ -195,83 +195,810 @@
  "orders": [],
  "ideas": [
   {
-   "limit": 653.530029296875,
-   "stop": 632.1985909598214,
-   "target": 696.1929059709821,
-   "max_days": 10,
-   "exit_ma": null,
-   "score": 2.107788970521387,
+   "limit": 104.26000213623047,
+   "stop": 99.9475018637521,
+   "target": null,
+   "max_days": 5,
+   "exit_ma": 5,
+   "score": 6.37623847523362,
    "facts": {
-    "gain3m": 21.1,
-    "from20": 1.0
+    "rsi": 3.6,
+    "above200": 15.8,
+    "fall5": -1.4
    },
-   "strategy": "leader",
-   "symbol": "MSCI",
-   "last": 653.530029296875,
-   "last_day": "2026-12-29",
+   "strategy": "dip",
+   "symbol": "EW",
+   "last": 104.26000213623047,
+   "last_day": "2026-12-30",
    "chart": [
-    664.49,
-    636.58,
-    636.9,
-    624.33,
-    610.48,
-    627.64,
-    633.92,
-    633.0,
-    637.41,
-    638.18,
-    645.36,
-    667.9,
-    656.21,
-    660.72,
-    659.6,
-    665.2,
-    662.56,
-    647.19,
-    640.46,
-    632.39,
-    627.8,
-    632.35,
-    630.51,
-    635.79,
-    637.0,
-    642.47,
-    643.56,
-    654.05,
-    652.29,
-    653.53
+    105.43,
+    105.23,
+    103.88,
+    101.85,
+    105.06,
+    106.12,
+    106.36,
+    106.0,
+    104.94,
+    104.11,
+    104.91,
+    104.96,
+    107.67,
+    107.88,
+    107.05,
+    106.31,
+    105.06,
+    105.83,
+    105.5,
+    104.61,
+    106.69,
+    106.3,
+    105.9,
+    105.85,
+    105.79,
+    105.77,
+    106.12,
+    105.39,
+    105.3,
+    104.26
    ],
    "news": [
     {
-     "title": "FactSet's ASV Rises 7% Y/Y: Can It Drive  FY27 Top Line Growth?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/factsets-asv-rises-7-y-123900761.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "t": 1798634340,
-     "tone": 1,
+     "title": "Do You Really Understand Boston Scientific Stock's Risk?",
+     "link": "https://www.trefis.com/stock/bsx/articles/640738/do-you-really-understand-boston-scientific-stock-s-risk/2026-12-31?.tsrc=rss",
+     "source": "trefis.com",
+     "t": 1798722315,
+     "tone": 0,
      "reason": null
     },
     {
-     "title": "FactSet Rallies 34% in 6 Months: How Should Investors Play This Stock?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/factset-rallies-34-6-months-130500442.html?.tsrc=rss",
+     "title": "Edwards Lifesciences (EW) Stock May Be Fairly Valued Despite Raised Sales Guidance",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/edwards-lifesciences-ew-stock-may-060502533.html?.tsrc=rss",
      "source": "finance.yahoo.com",
-     "t": 1798463100,
+     "t": 1798524302,
      "tone": 1,
+     "reason": "Profits drive prices over time. What a company expects next often matters more than the quarter it just finished."
+    },
+    {
+     "title": "Edwards Lifesciences (EW) Looks 11% Undervalued, Is That Upside Already Priced In?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/edwards-lifesciences-ew-looks-11-042105793.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798518065,
+     "tone": 0,
      "reason": null
     },
     {
-     "title": "Beat the Market the Zacks Way: LSCC, BR, ZIM in Focus",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/beat-market-zacks-way-lscc-130000664.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "t": 1798462800,
+     "title": "Own Boston Scientific For Growth? Plan On Waiting",
+     "link": "https://www.trefis.com/stock/bsx/articles/639175/own-boston-scientific-for-growth-plan-on-waiting/2026-12-28?.tsrc=rss",
+     "source": "trefis.com",
+     "t": 1798481403,
      "tone": 1,
      "reason": null
     }
    ],
    "tone": 1,
-   "name": "MSCI",
+   "name": "Edwards Lifesciences",
+   "sector": "Health Care",
+   "mood": -1,
+   "qty": 231,
+   "confidence": 60,
+   "parts": [
+    [
+     "How often this setup has worked",
+     60
+    ],
+    [
+     "The whole market is falling",
+     -3
+    ],
+    [
+     "Recent headlines sound good",
+     3
+    ]
+   ],
+   "why": "It fell 1.4% over five days, but it is still 15.8% above its 200-day average. The 2-day RSI is 3.6, so the fall looks stretched and a bounce is worth a small try.",
+   "no": null
+  },
+  {
+   "limit": 14.609999656677246,
+   "stop": 13.175178255353655,
+   "target": null,
+   "max_days": 5,
+   "exit_ma": 5,
+   "score": 5.272940600014792,
+   "facts": {
+    "rsi": 4.7,
+    "above200": 5.0,
+    "fall5": -6.8
+   },
+   "strategy": "dip",
+   "symbol": "RKT",
+   "last": 14.609999656677246,
+   "last_day": "2026-12-30",
+   "chart": [
+    13.26,
+    13.49,
+    13.19,
+    13.75,
+    13.89,
+    14.25,
+    15.3,
+    15.06,
+    14.61,
+    15.07,
+    15.58,
+    14.9,
+    15.22,
+    15.13,
+    15.26,
+    15.43,
+    14.87,
+    15.54,
+    15.71,
+    15.37,
+    15.52,
+    15.19,
+    15.59,
+    15.79,
+    15.68,
+    15.36,
+    15.64,
+    15.63,
+    15.22,
+    14.61
+   ],
+   "news": [
+    {
+     "title": "Starter Home Market Cools as Sales Decline, Price Growth Stalls",
+     "link": "https://finance.yahoo.com/real-estate/articles/starter-home-market-cools-sales-130000960.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798635600,
+     "tone": 1,
+     "reason": null
+    },
+    {
+     "title": "Stock Market Today, Dec. 28: UWM Holdings Rises but Remains Down 90% Since Its IPO. Could Lower Mortgage Rates Spark a Comeback?",
+     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-uwm-holdings-rises-but-remains-down-90-since-its-ipo-could-lower-mortgage-rates-spark-a-comeback/?.tsrc=rss",
+     "source": "fool.com",
+     "t": 1798498672,
+     "tone": 0,
+     "reason": null
+    },
+    {
+     "title": "Mortgage Rates Hit 7.21%, and Rocket Companies Stock Is Down 19% in 2026",
+     "link": "https://247wallst.com/investing/2026/12/28/mortgage-rates-hit-7-21-and-rocket-companies-stock-is-down-19-in-2026/?.tsrc=rss",
+     "source": "247wallst.com",
+     "t": 1798478910,
+     "tone": 0,
+     "reason": null
+    }
+   ],
+   "tone": 1,
+   "name": "Rocket Companies",
    "sector": "Financials",
    "mood": -1,
-   "qty": 38,
+   "qty": 696,
+   "confidence": 60,
+   "parts": [
+    [
+     "How often this setup has worked",
+     60
+    ],
+    [
+     "The whole market is falling",
+     -3
+    ],
+    [
+     "Recent headlines sound good",
+     3
+    ]
+   ],
+   "why": "It fell 6.8% over five days, but it is still 5.0% above its 200-day average. The 2-day RSI is 4.7, so the fall looks stretched and a bounce is worth a small try.",
+   "no": null
+  },
+  {
+   "limit": 127.30000305175781,
+   "stop": 117.69822066170829,
+   "target": null,
+   "max_days": 5,
+   "exit_ma": 5,
+   "score": 2.7923466111040085,
+   "facts": {
+    "rsi": 7.2,
+    "above200": 1.9,
+    "fall5": -2.2
+   },
+   "strategy": "dip",
+   "symbol": "ARES",
+   "last": 127.30000305175781,
+   "last_day": "2026-12-30",
+   "chart": [
+    127.74,
+    127.98,
+    124.42,
+    123.3,
+    129.89,
+    132.23,
+    133.94,
+    136.46,
+    137.88,
+    137.04,
+    137.26,
+    140.14,
+    137.75,
+    131.99,
+    133.01,
+    134.47,
+    128.25,
+    129.74,
+    124.64,
+    122.9,
+    122.41,
+    125.67,
+    128.29,
+    131.76,
+    130.21,
+    130.69,
+    132.31,
+    131.13,
+    131.14,
+    127.3
+   ],
+   "news": [
+    {
+     "title": "Here are Chicago’s top commercial real estate loans of 2026",
+     "link": "https://finance.yahoo.com/real-estate/articles/chicago-top-commercial-real-estate-131500050.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798722900,
+     "tone": 0,
+     "reason": null
+    },
+    {
+     "title": "Withdrawal Requests Fall at Ares' Private Credit Fund, but Many Investors Will Still Have to Wait",
+     "link": "https://www.benzinga.com/markets/private-markets/26/12/64519094/withdrawal-requests-fall-at-ares-private-credit-fund-but-many-investors-will-still-have-to-wait?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+     "source": "benzinga.com",
+     "t": 1798663756,
+     "tone": 0,
+     "reason": "Banks lend to everyone else. Trouble there can spread, and calm there supports the rest of the market."
+    },
+    {
+     "title": "Ares Capital Is Down 11% in 2026. Is Its Dividend Yield a Bargain Now?",
+     "link": "https://www.tikr.com/blog/ares-capital-is-down-9-in-2026-is-its-dividend-yield-a-bargain-now?ref=yahoofinancedividend&tlnk=yf-261230-pm722jhj&.tsrc=rss",
+     "source": "tikr.com",
+     "t": 1798650558,
+     "tone": 0,
+     "reason": null
+    },
+    {
+     "title": "Will FHI's $884B AUM Base Support Earnings Growth in 2027?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/fhis-884b-aum-support-earnings-125800274.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798635480,
+     "tone": 1,
+     "reason": "Profits drive prices over time. What a company expects next often matters more than the quarter it just finished."
+    }
+   ],
+   "tone": 1,
+   "name": "Ares Management",
+   "sector": "Financials",
+   "mood": -1,
+   "qty": 104,
+   "confidence": 60,
+   "parts": [
+    [
+     "How often this setup has worked",
+     60
+    ],
+    [
+     "The whole market is falling",
+     -3
+    ],
+    [
+     "Recent headlines sound good",
+     3
+    ]
+   ],
+   "why": "It fell 2.2% over five days, but it is still 1.9% above its 200-day average. The 2-day RSI is 7.2, so the fall looks stretched and a bounce is worth a small try.",
+   "no": null
+  },
+  {
+   "limit": 78.0199966430664,
+   "stop": 72.00517409188407,
+   "target": null,
+   "max_days": 5,
+   "exit_ma": 5,
+   "score": 6.640947146121533,
+   "facts": {
+    "rsi": 3.4,
+    "above200": 13.0,
+    "fall5": -3.7
+   },
+   "strategy": "dip",
+   "symbol": "CVNA",
+   "last": 78.0199966430664,
+   "last_day": "2026-12-30",
+   "chart": [
+    71.1,
+    71.78,
+    68.0,
+    63.85,
+    67.81,
+    65.96,
+    67.84,
+    70.08,
+    70.99,
+    72.94,
+    72.65,
+    71.04,
+    73.18,
+    74.48,
+    77.5,
+    75.94,
+    74.27,
+    77.97,
+    78.21,
+    76.35,
+    76.74,
+    77.37,
+    79.66,
+    81.05,
+    81.02,
+    81.49,
+    80.65,
+    79.92,
+    79.76,
+    78.02
+   ],
+   "news": [
+    {
+     "title": "Here's Why Carvana (CVNA) Fell More Than Broader Market",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-carvana-cvna-fell-220004556.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798668004,
+     "tone": 0,
+     "reason": null
+    },
+    {
+     "title": "An Analyst Gave Carvana a $1 Price Target in 2022. $1,000 Invested at That Month’s Low Is Now Worth More Than $90,000",
+     "link": "https://247wallst.com/investing/2026/12/30/an-analyst-gave-carvana-a-1-price-target-in-2022-1000-invested-at-that-months-low-is-now-worth-more-than-90000/?.tsrc=rss",
+     "source": "247wallst.com",
+     "t": 1798660663,
+     "tone": 0,
+     "reason": null
+    },
+    {
+     "title": "Computers Cost 10% More. Why Is Goods Inflation Low?",
+     "link": "https://www.trefis.com/stock/dell/articles/630359/your-laptop-costs-10-more-why-does-it-barely-show-up-in-inflation/2026-12-28?.tsrc=rss",
+     "source": "trefis.com",
+     "t": 1798469405,
+     "tone": 0,
+     "reason": "High inflation can keep interest rates high, and that weighs on most stocks. Falling inflation does the opposite."
+    }
+   ],
+   "tone": 0,
+   "name": "Carvana",
+   "sector": "Consumer Discretionary",
+   "mood": -1,
+   "qty": 166,
+   "confidence": 57,
+   "parts": [
+    [
+     "How often this setup has worked",
+     60
+    ],
+    [
+     "The whole market is falling",
+     -3
+    ]
+   ],
+   "why": "It fell 3.7% over five days, but it is still 13.0% above its 200-day average. The 2-day RSI is 3.4, so the fall looks stretched and a bounce is worth a small try.",
+   "no": null
+  },
+  {
+   "limit": 19.1200008392334,
+   "stop": 17.79857267652239,
+   "target": null,
+   "max_days": 5,
+   "exit_ma": 5,
+   "score": 5.412346633860125,
+   "facts": {
+    "rsi": 4.6,
+    "above200": 12.5,
+    "fall5": -2.8
+   },
+   "strategy": "dip",
+   "symbol": "VTRS",
+   "last": 19.1200008392334,
+   "last_day": "2026-12-30",
+   "chart": [
+    20.45,
+    20.28,
+    19.88,
+    19.63,
+    19.65,
+    19.85,
+    19.83,
+    20.2,
+    20.24,
+    19.43,
+    19.76,
+    19.87,
+    20.46,
+    20.5,
+    20.21,
+    20.19,
+    19.31,
+    19.2,
+    19.61,
+    19.01,
+    19.29,
+    19.6,
+    19.74,
+    19.59,
+    19.68,
+    19.52,
+    19.58,
+    19.38,
+    19.29,
+    19.12
+   ],
+   "news": [
+    {
+     "title": "VTRS vs. DHR: Which Stock Is the Better Value Option?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/vtrs-vs-dhr-stock-better-154003163.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798472403,
+     "tone": 0,
+     "reason": null
+    }
+   ],
+   "tone": 0,
+   "name": "Viatris",
+   "sector": "Health Care",
+   "mood": -1,
+   "qty": 756,
+   "confidence": 57,
+   "parts": [
+    [
+     "How often this setup has worked",
+     60
+    ],
+    [
+     "The whole market is falling",
+     -3
+    ]
+   ],
+   "why": "It fell 2.8% over five days, but it is still 12.5% above its 200-day average. The 2-day RSI is 4.6, so the fall looks stretched and a bounce is worth a small try.",
+   "no": null
+  },
+  {
+   "limit": 76.33000183105469,
+   "stop": 71.3960737500872,
+   "target": null,
+   "max_days": 5,
+   "exit_ma": 5,
+   "score": 3.14894395583876,
+   "facts": {
+    "rsi": 6.9,
+    "above200": 3.8,
+    "fall5": -1.5
+   },
+   "strategy": "dip",
+   "symbol": "MAS",
+   "last": 76.33000183105469,
+   "last_day": "2026-12-30",
+   "chart": [
+    83.22,
+    84.33,
+    82.79,
+    82.6,
+    85.15,
+    85.1,
+    86.93,
+    87.23,
+    86.38,
+    86.12,
+    86.37,
+    87.01,
+    87.93,
+    85.7,
+    85.24,
+    85.36,
+    82.6,
+    83.09,
+    80.33,
+    77.15,
+    77.12,
+    77.1,
+    77.47,
+    77.24,
+    77.48,
+    77.17,
+    77.62,
+    77.1,
+    77.06,
+    76.33
+   ],
+   "news": [],
+   "tone": 0,
+   "name": "Masco",
+   "sector": "Industrials",
+   "mood": -1,
+   "qty": 202,
+   "confidence": 57,
+   "parts": [
+    [
+     "How often this setup has worked",
+     60
+    ],
+    [
+     "The whole market is falling",
+     -3
+    ]
+   ],
+   "why": "It fell 1.5% over five days, but it is still 3.8% above its 200-day average. The 2-day RSI is 6.9, so the fall looks stretched and a bounce is worth a small try.",
+   "no": null
+  },
+  {
+   "limit": 101.12999725341797,
+   "stop": 93.62999589102608,
+   "target": null,
+   "max_days": 5,
+   "exit_ma": 5,
+   "score": 2.971234328571427,
+   "facts": {
+    "rsi": 7.0,
+    "above200": 10.1,
+    "fall5": -2.3
+   },
+   "strategy": "dip",
+   "symbol": "EL",
+   "last": 101.12999725341797,
+   "last_day": "2026-12-30",
+   "chart": [
+    104.52,
+    104.04,
+    101.77,
+    99.46,
+    103.75,
+    108.13,
+    109.61,
+    112.02,
+    114.94,
+    116.46,
+    117.72,
+    116.13,
+    114.03,
+    113.44,
+    115.18,
+    112.42,
+    107.24,
+    109.16,
+    108.53,
+    105.84,
+    105.5,
+    105.07,
+    107.63,
+    104.33,
+    103.51,
+    104.96,
+    104.07,
+    102.3,
+    102.36,
+    101.13
+   ],
+   "news": [
+    {
+     "title": "$1,000 in Estée Lauder Grew to Roughly $5,000 by the End of 2021. Five Years Later, It’s Back Down to About $1,500",
+     "link": "https://247wallst.com/investing/2026/12/30/1000-in-estee-lauder-grew-to-roughly-5000-by-the-end-of-2021-five-years-later-its-back-down-to-about-1500/?.tsrc=rss",
+     "source": "247wallst.com",
+     "t": 1798659158,
+     "tone": 0,
+     "reason": null
+    }
+   ],
+   "tone": 0,
+   "name": "Estée Lauder Companies (The)",
+   "sector": "Consumer Staples",
+   "mood": -1,
+   "qty": 133,
+   "confidence": 57,
+   "parts": [
+    [
+     "How often this setup has worked",
+     60
+    ],
+    [
+     "The whole market is falling",
+     -3
+    ]
+   ],
+   "why": "It fell 2.3% over five days, but it is still 10.1% above its 200-day average. The 2-day RSI is 7.0, so the fall looks stretched and a bounce is worth a small try.",
+   "no": null
+  },
+  {
+   "limit": 705.1900024414062,
+   "stop": 649.9096439906529,
+   "target": null,
+   "max_days": 5,
+   "exit_ma": 5,
+   "score": 3.7155948562443797,
+   "facts": {
+    "rsi": 6.3,
+    "above200": 11.7,
+    "fall5": -3.7
+   },
+   "strategy": "dip",
+   "symbol": "META",
+   "last": 705.1900024414062,
+   "last_day": "2026-12-30",
+   "chart": [
+    618.87,
+    616.38,
+    596.22,
+    560.84,
+    597.6,
+    589.82,
+    609.89,
+    628.96,
+    633.47,
+    647.97,
+    646.3,
+    627.51,
+    625.7,
+    650.6,
+    660.62,
+    651.17,
+    649.34,
+    687.34,
+    659.14,
+    657.72,
+    677.91,
+    703.8,
+    712.46,
+    722.49,
+    732.04,
+    730.22,
+    736.89,
+    729.11,
+    722.07,
+    705.19
+   ],
+   "news": [
+    {
+     "title": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
+     "link": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798724246,
+     "tone": 0,
+     "reason": "Chip and AI companies are a big part of the S&P 500, so news about them can move the whole index."
+    },
+    {
+     "title": "Is AMD Worth 12 Times Hewlett Packard Enterprise?",
+     "link": "https://www.trefis.com/stock/amd/articles/637725/is-amd-worth-12-times-hewlett-packard-enterprise/2026-12-31?.tsrc=rss",
+     "source": "trefis.com",
+     "t": 1798719326,
+     "tone": 0,
+     "reason": null
+    },
+    {
+     "title": "Which Magnificent Seven Stock Should You Own In 2027?",
+     "link": "https://www.trefis.com/stock/nvda/articles/638633/which-magnificent-seven-stock-should-you-own-in-2027/2026-12-31?.tsrc=rss",
+     "source": "trefis.com",
+     "t": 1798719047,
+     "tone": 0,
+     "reason": null
+    },
+    {
+     "title": "You Didn't Miss Clear Signs Before AppLovin's Run",
+     "link": "https://www.trefis.com/stock/app/articles/640622/you-didn-t-miss-clear-signs-before-applovin-s-run/2026-12-31?.tsrc=rss",
+     "source": "trefis.com",
+     "t": 1798718116,
+     "tone": -1,
+     "reason": null
+    }
+   ],
+   "tone": -1,
+   "name": "Meta Platforms",
+   "sector": "Communication Services",
+   "mood": -1,
+   "qty": 18,
+   "confidence": 54,
+   "parts": [
+    [
+     "How often this setup has worked",
+     60
+    ],
+    [
+     "The whole market is falling",
+     -3
+    ],
+    [
+     "Recent headlines sound bad",
+     -3
+    ]
+   ],
+   "why": "It fell 3.7% over five days, but it is still 11.7% above its 200-day average. The 2-day RSI is 6.3, so the fall looks stretched and a bounce is worth a small try.",
+   "no": null
+  },
+  {
+   "limit": 213.24000549316406,
+   "stop": 205.49143545968192,
+   "target": 228.73714556012834,
+   "max_days": 10,
+   "exit_ma": null,
+   "score": 2.489896961835867,
+   "facts": {
+    "gain3m": 24.9,
+    "from20": 0.9
+   },
+   "strategy": "leader",
+   "symbol": "MRSH",
+   "last": 213.24000549316406,
+   "last_day": "2026-12-30",
+   "chart": [
+    206.07,
+    205.43,
+    204.66,
+    206.22,
+    207.1,
+    213.16,
+    216.66,
+    218.04,
+    214.75,
+    211.06,
+    214.41,
+    213.47,
+    215.28,
+    215.99,
+    215.69,
+    213.17,
+    208.75,
+    210.65,
+    208.08,
+    205.82,
+    206.74,
+    205.65,
+    207.49,
+    207.55,
+    209.09,
+    211.73,
+    214.29,
+    214.74,
+    215.53,
+    213.24
+   ],
+   "news": [
+    {
+     "title": "3 Insurance Stocks With Pricing Power As Sticky US Inflation Tests Weaker Businesses",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/3-insurance-stocks-pricing-power-200827207.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798661307,
+     "tone": 0,
+     "reason": "High inflation can keep interest rates high, and that weighs on most stocks. Falling inflation does the opposite."
+    },
+    {
+     "title": "Can Rising AI Risks Drive Growth for AON's Insurance Business?",
+     "link": "https://finance.yahoo.com/technology/ai/articles/rising-ai-risks-drive-growth-120700358.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798632420,
+     "tone": 1,
+     "reason": "Chip and AI companies are a big part of the S&P 500, so news about them can move the whole index."
+    },
+    {
+     "title": "Marsh to Host Fourth Quarter Earnings Investor Call on January 28",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/marsh-host-fourth-quarter-earnings-153000212.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798558200,
+     "tone": 0,
+     "reason": "Profits drive prices over time. What a company expects next often matters more than the quarter it just finished."
+    }
+   ],
+   "tone": 1,
+   "name": "Marsh McLennan",
+   "sector": "Financials",
+   "mood": -1,
+   "qty": 117,
    "confidence": 46,
    "parts": [
     [
@@ -287,27 +1014,329 @@
      3
     ]
    ],
-   "why": "It is up 21.1% in three months and has eased back to within 1.0% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping. The company has set its next earnings call for January 26, after my longest holding time ends. I found no fresh news that explains its recent moves.",
-   "no": null,
-   "ordered": true
+   "why": "It is up 24.9% in three months and has eased back to within 0.9% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping.",
+   "no": null
   },
   {
-   "limit": 415.19000244140625,
-   "stop": 395.39857264927457,
-   "target": 454.77286202566967,
+   "limit": 254.0500030517578,
+   "stop": 231.173579624721,
+   "target": 288.36463819231307,
    "max_days": 10,
    "exit_ma": null,
-   "score": 3.1281221027311235,
+   "score": 1.5979500425929487,
    "facts": {
-    "gain3m": 31.3,
+    "volume": 1.6,
+    "day": 4.8
+   },
+   "strategy": "breakout",
+   "symbol": "OKTA",
+   "last": 254.0500030517578,
+   "last_day": "2026-12-30",
+   "chart": [
+    174.54,
+    195.61,
+    206.85,
+    191.46,
+    206.28,
+    198.12,
+    201.77,
+    207.46,
+    216.2,
+    206.28,
+    210.34,
+    232.17,
+    228.41,
+    208.74,
+    223.47,
+    208.56,
+    196.28,
+    195.5,
+    196.33,
+    206.54,
+    209.54,
+    212.77,
+    223.88,
+    224.23,
+    225.95,
+    231.07,
+    230.47,
+    230.97,
+    242.5,
+    254.05
+   ],
+   "news": [
+    {
+     "title": "Google AI Breach Echoes SolarWinds. Here’s What Cybersecurity Stocks Did in the Year After.",
+     "link": "https://247wallst.com/investing/2026/12/31/google-ai-breach-echoes-solarwinds-heres-what-cybersecurity-stocks-did-in-the-year-after/?.tsrc=rss",
+     "source": "247wallst.com",
+     "t": 1798720782,
+     "tone": 0,
+     "reason": "Chip and AI companies are a big part of the S&P 500, so news about them can move the whole index."
+    },
+    {
+     "title": "3 Funds With Software Exposure After Wyoming's Cyberattack Emergency",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/3-funds-software-exposure-wyomings-120945848.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798718985,
+     "tone": 0,
+     "reason": null
+    },
+    {
+     "title": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
+     "link": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-extend-rally-google-100739543.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798711659,
+     "tone": 1,
+     "reason": null
+    },
+    {
+     "title": "Okta Inc. (OKTA) Just Surged to Fresh Records Ahead of 2027. Here’s What Lifted Sentiment",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/okta-inc-okta-just-surged-040423018.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798689863,
+     "tone": 0,
+     "reason": null
+    }
+   ],
+   "tone": 1,
+   "name": "Okta, Inc.",
+   "sector": "Information Technology",
+   "mood": -1,
+   "qty": 21,
+   "confidence": 46,
+   "parts": [
+    [
+     "How often this setup has worked",
+     46
+    ],
+    [
+     "The whole market is falling",
+     -3
+    ],
+    [
+     "Recent headlines sound good",
+     3
+    ]
+   ],
+   "why": "It closed at its highest price in 20 days, a 4.8% day, on 1.6 times normal volume. More people than usual agreed on the higher price.",
+   "no": null
+  },
+  {
+   "limit": 1038.25,
+   "stop": 995.9470912388393,
+   "target": 1122.8558175223213,
+   "max_days": 10,
+   "exit_ma": null,
+   "score": 3.6923519756435708,
+   "facts": {
+    "gain3m": 36.9,
     "from20": 0.6
    },
    "strategy": "leader",
-   "symbol": "TYL",
-   "last": 415.19000244140625,
-   "last_day": "2026-12-29",
+   "symbol": "REGN",
+   "last": 1038.25,
+   "last_day": "2026-12-30",
    "chart": [
-    425.98,
+    957.76,
+    945.53,
+    923.34,
+    920.69,
+    942.24,
+    987.09,
+    981.87,
+    992.14,
+    969.6,
+    977.83,
+    998.61,
+    1001.37,
+    1018.84,
+    1035.23,
+    1060.48,
+    1052.01,
+    1035.6,
+    1041.1,
+    1034.47,
+    1010.46,
+    1022.52,
+    1023.72,
+    1029.9,
+    1029.86,
+    1032.19,
+    1043.34,
+    1049.51,
+    1040.0,
+    1048.05,
+    1038.25
+   ],
+   "news": [
+    {
+     "title": "Beyond AI: Billionaires Are Backing These 5 Biotech Stocks",
+     "link": "https://finance.yahoo.com/healthcare/articles/beyond-ai-billionaires-backing-5-203415930.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798662855,
+     "tone": 0,
+     "reason": "Chip and AI companies are a big part of the S&P 500, so news about them can move the whole index."
+    },
+    {
+     "title": "Where Could Regeneron Stock Be In A Year?",
+     "link": "https://www.trefis.com/stock/regn/articles/640219/where-could-regeneron-stock-be-in-a-year/2026-12-30?.tsrc=rss",
+     "source": "trefis.com",
+     "t": 1798648729,
+     "tone": 0,
+     "reason": null
+    },
+    {
+     "title": "Your BMY Shares Lean On One Drug",
+     "link": "https://www.trefis.com/stock/bmy/articles/640237/your-bmy-shares-lean-on-one-drug/2026-12-30?.tsrc=rss",
+     "source": "trefis.com",
+     "t": 1798634711,
+     "tone": 0,
+     "reason": null
+    },
+    {
+     "title": "Buying Regeneron Near Its High Is Not Paying Up",
+     "link": "https://www.trefis.com/stock/regn/articles/639852/buying-regeneron-near-its-high-is-not-paying-up/2026-12-29?.tsrc=rss",
+     "source": "trefis.com",
+     "t": 1798569936,
+     "tone": 0,
+     "reason": null
+    }
+   ],
+   "tone": 0,
+   "name": "Regeneron Pharmaceuticals",
+   "sector": "Health Care",
+   "mood": -1,
+   "qty": 23,
+   "confidence": 43,
+   "parts": [
+    [
+     "How often this setup has worked",
+     46
+    ],
+    [
+     "The whole market is falling",
+     -3
+    ]
+   ],
+   "why": "It is up 36.9% in three months and has eased back to within 0.6% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping.",
+   "no": null
+  },
+  {
+   "limit": 149.3800048828125,
+   "stop": 139.9128635951451,
+   "target": 168.31428745814733,
+   "max_days": 10,
+   "exit_ma": null,
+   "score": 3.101211127942649,
+   "facts": {
+    "gain3m": 31.0,
+    "from20": 0.8
+   },
+   "strategy": "leader",
+   "symbol": "DLTR",
+   "last": 149.3800048828125,
+   "last_day": "2026-12-30",
+   "chart": [
+    139.71,
+    142.44,
+    140.24,
+    137.96,
+    139.1,
+    154.65,
+    152.21,
+    148.53,
+    147.31,
+    142.59,
+    147.69,
+    148.4,
+    152.82,
+    150.17,
+    149.9,
+    145.84,
+    144.59,
+    147.88,
+    145.93,
+    142.38,
+    146.71,
+    147.5,
+    151.14,
+    145.5,
+    147.02,
+    148.06,
+    147.31,
+    153.58,
+    151.14,
+    149.38
+   ],
+   "news": [
+    {
+     "title": "Own Dollar Tree? Watch Import Freight, Not Diesel",
+     "link": "https://www.trefis.com/stock/dltr/articles/640289/own-dollar-tree-watch-import-freight-not-diesel/2026-12-30?.tsrc=rss",
+     "source": "trefis.com",
+     "t": 1798658120,
+     "tone": 0,
+     "reason": null
+    },
+    {
+     "title": "The One Thing To Settle Before Buying Dollar Tree Stock",
+     "link": "https://www.trefis.com/stock/dltr/articles/639812/the-one-thing-to-settle-before-buying-dollar-tree-stock/2026-12-29?.tsrc=rss",
+     "source": "trefis.com",
+     "t": 1798550421,
+     "tone": 0,
+     "reason": null
+    },
+    {
+     "title": "Can Dollar Tree's Brand Revamp Attract Higher-Income Shoppers?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/dollar-trees-brand-revamp-attract-131600274.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798550160,
+     "tone": 0,
+     "reason": null
+    },
+    {
+     "title": "US Stock Market Today: S&P 500 Futures Edge Lower As Higher Rates Tighten Screws",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130726886.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798549646,
+     "tone": 0,
+     "reason": null
+    }
+   ],
+   "tone": 0,
+   "name": "Dollar Tree",
+   "sector": "Consumer Staples",
+   "mood": -1,
+   "qty": 105,
+   "confidence": 43,
+   "parts": [
+    [
+     "How often this setup has worked",
+     46
+    ],
+    [
+     "The whole market is falling",
+     -3
+    ]
+   ],
+   "why": "It is up 31.0% in three months and has eased back to within 0.8% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping.",
+   "no": null
+  },
+  {
+   "limit": 414.5199890136719,
+   "stop": 395.1799883161272,
+   "target": 453.19999040876115,
+   "max_days": 10,
+   "exit_ma": null,
+   "score": 3.010671094557076,
+   "facts": {
+    "gain3m": 30.1,
+    "from20": 0.4
+   },
+   "strategy": "leader",
+   "symbol": "TYL",
+   "last": 414.5199890136719,
+   "last_day": "2026-12-30",
+   "chart": [
     409.43,
     410.37,
     404.16,
@@ -336,7 +1365,8 @@
     405.11,
     409.25,
     412.16,
-    415.19
+    415.19,
+    414.52
    ],
    "news": [
     {
@@ -352,7 +1382,7 @@
    "name": "Tyler Technologies",
    "sector": "Information Technology",
    "mood": -1,
-   "qty": 50,
+   "qty": 51,
    "confidence": 43,
    "parts": [
     [
@@ -364,80 +1394,87 @@
      -3
     ]
    ],
-   "why": "It is up 31.3% in three months and has eased back to within 0.6% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping. I found no fresh company news. Its next earnings report is expected around February 9, but I could not confirm that date with the company.",
-   "no": null,
-   "ordered": true
+   "why": "It is up 30.1% in three months and has eased back to within 0.4% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping.",
+   "no": null
   },
   {
-   "limit": 91.0999984741211,
-   "stop": 86.67714255196708,
-   "target": 99.94571031842914,
+   "limit": 63.7599983215332,
+   "stop": 61.34428242274693,
+   "target": 68.59143011910575,
    "max_days": 10,
    "exit_ma": null,
-   "score": 2.287563963325394,
+   "score": 2.6182465588455384,
    "facts": {
-    "gain3m": 22.9,
-    "from20": 0.7
+    "gain3m": 26.2,
+    "from20": 0.9
    },
    "strategy": "leader",
-   "symbol": "OMC",
-   "last": 91.0999984741211,
-   "last_day": "2026-12-29",
+   "symbol": "TSN",
+   "last": 63.7599983215332,
+   "last_day": "2026-12-30",
    "chart": [
-    88.0,
-    87.6,
-    88.17,
-    85.57,
-    85.18,
-    87.32,
-    89.23,
-    90.7,
-    92.23,
-    90.5,
-    91.58,
-    93.04,
-    92.27,
-    93.47,
-    94.44,
-    94.92,
-    94.74,
-    91.79,
-    89.95,
-    89.74,
-    87.65,
-    85.09,
-    85.7,
-    86.29,
-    87.5,
-    89.06,
-    89.52,
-    91.25,
-    90.6,
-    91.1
+    63.65,
+    64.25,
+    63.86,
+    65.12,
+    62.95,
+    63.42,
+    63.52,
+    63.2,
+    62.8,
+    61.65,
+    62.87,
+    62.68,
+    63.52,
+    64.0,
+    64.0,
+    62.61,
+    63.29,
+    62.74,
+    62.61,
+    63.42,
+    63.33,
+    62.32,
+    62.48,
+    62.22,
+    62.25,
+    63.1,
+    63.68,
+    64.08,
+    64.55,
+    63.76
    ],
    "news": [
     {
-     "title": "T-Bills Now Pay About What SPYD Does: Switch?",
-     "link": "https://www.trefis.com/stock/spyd/articles/639887/t-bills-now-pay-about-what-spyd-dividend-etf-does-switch/2026-12-30?.tsrc=rss",
-     "source": "trefis.com",
-     "t": 1798638079,
+     "title": "Tyson Foods (TSN) Suffers a Larger Drop Than the General Market: Key Insights",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/tyson-foods-tsn-suffers-larger-220006235.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798668006,
      "tone": 0,
      "reason": null
     },
     {
-     "title": "Want $3,000 In Passive Income? Invest $25,000 In Each of These 4 Dividend Stocks",
-     "link": "https://247wallst.com/investing/2026/12/28/want-3000-in-passive-income-invest-25000-in-each-of-these-4-dividend-stocks/?.tsrc=rss",
-     "source": "247wallst.com",
-     "t": 1798485444,
+     "title": "Sector Update: Consumer Stocks Decline Late Afternoon",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-afternoon-205248874.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798663968,
+     "tone": 0,
+     "reason": null
+    },
+    {
+     "title": "Tyson Foods vs. Sysco: catalyst comparison and valuation signals",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/tyson-foods-vs-sysco-catalyst-185838225.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798657118,
      "tone": 0,
      "reason": null
     }
    ],
    "tone": 0,
-   "name": "Omnicom Group",
-   "sector": "Communication Services",
+   "name": "Tyson Foods",
+   "sector": "Consumer Staples",
    "mood": -1,
-   "qty": 226,
+   "qty": 391,
    "confidence": 43,
    "parts": [
     [
@@ -449,26 +1486,201 @@
      -3
     ]
    ],
-   "why": "It is up 22.9% in three months and has eased back to within 0.7% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping. I found no fresh company news. Its next earnings report is expected in mid-February, not confirmed by the company.",
-   "no": "I already placed my two orders for today."
+   "why": "It is up 26.2% in three months and has eased back to within 0.9% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping.",
+   "no": null
   },
   {
-   "limit": 117.91999816894531,
-   "stop": 114.25185830252511,
-   "target": 125.25627790178571,
+   "limit": 284.8800048828125,
+   "stop": 272.96429443359375,
+   "target": 308.71142578125,
    "max_days": 10,
    "exit_ma": null,
-   "score": 2.2007238807307394,
+   "score": 2.4887117671545322,
    "facts": {
-    "gain3m": 22.0,
+    "gain3m": 24.9,
     "from20": 0.7
    },
    "strategy": "leader",
-   "symbol": "VLTO",
-   "last": 117.91999816894531,
-   "last_day": "2026-12-29",
+   "symbol": "AJG",
+   "last": 284.8800048828125,
+   "last_day": "2026-12-30",
    "chart": [
-    120.31,
+    282.88,
+    282.22,
+    277.62,
+    279.26,
+    275.07,
+    286.82,
+    292.39,
+    292.5,
+    290.22,
+    281.61,
+    288.19,
+    287.73,
+    290.77,
+    291.02,
+    289.47,
+    283.75,
+    278.65,
+    276.24,
+    273.03,
+    275.42,
+    275.15,
+    275.3,
+    280.49,
+    280.4,
+    280.72,
+    282.68,
+    286.67,
+    287.76,
+    288.36,
+    284.88
+   ],
+   "news": [
+    {
+     "title": "3 Insurance Stocks With Pricing Power As Sticky US Inflation Tests Weaker Businesses",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/3-insurance-stocks-pricing-power-200827207.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798661307,
+     "tone": 0,
+     "reason": "High inflation can keep interest rates high, and that weighs on most stocks. Falling inflation does the opposite."
+    },
+    {
+     "title": "Vanguard Mid-Cap Value ETF: $100,000 Became $263,000 In 10 Years",
+     "link": "https://www.trefis.com/stock/voe/articles/638984/vanguard-mid-cap-value-etf-100-000-became-263-000-in-10-years/2026-12-30?.tsrc=rss",
+     "source": "trefis.com",
+     "t": 1798638315,
+     "tone": 0,
+     "reason": null
+    }
+   ],
+   "tone": 0,
+   "name": "Arthur J. Gallagher & Co.",
+   "sector": "Financials",
+   "mood": -1,
+   "qty": 83,
+   "confidence": 43,
+   "parts": [
+    [
+     "How often this setup has worked",
+     46
+    ],
+    [
+     "The whole market is falling",
+     -3
+    ]
+   ],
+   "why": "It is up 24.9% in three months and has eased back to within 0.7% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping.",
+   "no": null
+  },
+  {
+   "limit": 78.0199966430664,
+   "stop": 73.20813860212054,
+   "target": 87.64371272495815,
+   "max_days": 10,
+   "exit_ma": null,
+   "score": 2.4752151424570434,
+   "facts": {
+    "gain3m": 24.8,
+    "from20": 0.8
+   },
+   "strategy": "leader",
+   "symbol": "CVNA",
+   "last": 78.0199966430664,
+   "last_day": "2026-12-30",
+   "chart": [
+    71.1,
+    71.78,
+    68.0,
+    63.85,
+    67.81,
+    65.96,
+    67.84,
+    70.08,
+    70.99,
+    72.94,
+    72.65,
+    71.04,
+    73.18,
+    74.48,
+    77.5,
+    75.94,
+    74.27,
+    77.97,
+    78.21,
+    76.35,
+    76.74,
+    77.37,
+    79.66,
+    81.05,
+    81.02,
+    81.49,
+    80.65,
+    79.92,
+    79.76,
+    78.02
+   ],
+   "news": [
+    {
+     "title": "Here's Why Carvana (CVNA) Fell More Than Broader Market",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-carvana-cvna-fell-220004556.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "t": 1798668004,
+     "tone": 0,
+     "reason": null
+    },
+    {
+     "title": "An Analyst Gave Carvana a $1 Price Target in 2022. $1,000 Invested at That Month’s Low Is Now Worth More Than $90,000",
+     "link": "https://247wallst.com/investing/2026/12/30/an-analyst-gave-carvana-a-1-price-target-in-2022-1000-invested-at-that-months-low-is-now-worth-more-than-90000/?.tsrc=rss",
+     "source": "247wallst.com",
+     "t": 1798660663,
+     "tone": 0,
+     "reason": null
+    },
+    {
+     "title": "Computers Cost 10% More. Why Is Goods Inflation Low?",
+     "link": "https://www.trefis.com/stock/dell/articles/630359/your-laptop-costs-10-more-why-does-it-barely-show-up-in-inflation/2026-12-28?.tsrc=rss",
+     "source": "trefis.com",
+     "t": 1798469405,
+     "tone": 0,
+     "reason": "High inflation can keep interest rates high, and that weighs on most stocks. Falling inflation does the opposite."
+    }
+   ],
+   "tone": 0,
+   "name": "Carvana",
+   "sector": "Consumer Discretionary",
+   "mood": -1,
+   "qty": 207,
+   "confidence": 43,
+   "parts": [
+    [
+     "How often this setup has worked",
+     46
+    ],
+    [
+     "The whole market is falling",
+     -3
+    ]
+   ],
+   "why": "It is up 24.8% in three months and has eased back to within 0.8% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping.",
+   "no": null
+  },
+  {
+   "limit": 117.25,
+   "stop": 113.72257450648716,
+   "target": 124.30485098702567,
+   "max_days": 10,
+   "exit_ma": null,
+   "score": 2.4310857060397195,
+   "facts": {
+    "gain3m": 24.3,
+    "from20": 0.2
+   },
+   "strategy": "leader",
+   "symbol": "VLTO",
+   "last": 117.25,
+   "last_day": "2026-12-30",
+   "chart": [
     118.38,
     117.87,
     116.08,
@@ -497,14 +1709,15 @@
     116.32,
     117.65,
     117.88,
-    117.92
+    117.92,
+    117.25
    ],
    "news": [],
    "tone": 0,
    "name": "Veralto",
    "sector": "Industrials",
    "mood": -1,
-   "qty": 212,
+   "qty": 213,
    "confidence": 43,
    "parts": [
     [
@@ -516,397 +1729,73 @@
      -3
     ]
    ],
-   "why": "It is up 22.0% in three months and has eased back to within 0.7% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping. From December 31 new buyers no longer get its next dividend, a small cash payment to owners, so the price may slip by about that much. Earnings are expected around the start of February, not confirmed.",
-   "no": "I already placed my two orders for today."
-  },
-  {
-   "limit": 165.91000366210938,
-   "stop": 159.9971444266183,
-   "target": 177.7357221330915,
-   "max_days": 10,
-   "exit_ma": null,
-   "score": 2.0460327313388382,
-   "facts": {
-    "gain3m": 20.5,
-    "from20": -0.4
-   },
-   "strategy": "leader",
-   "symbol": "YUM",
-   "last": 165.91000366210938,
-   "last_day": "2026-12-29",
-   "chart": [
-    162.22,
-    161.35,
-    160.8,
-    159.33,
-    160.7,
-    164.44,
-    166.33,
-    167.12,
-    166.97,
-    164.62,
-    163.28,
-    165.17,
-    166.93,
-    168.6,
-    167.26,
-    168.54,
-    169.14,
-    167.96,
-    169.13,
-    170.5,
-    168.4,
-    164.99,
-    163.93,
-    165.65,
-    162.05,
-    164.29,
-    165.73,
-    167.88,
-    165.72,
-    165.91
-   ],
-   "news": [
-    {
-     "title": "McDonald’s Just Became a Dividend King but Its 2.52% Yield Is Easy to Overlook",
-     "link": "https://247wallst.com/investing/2026/12/29/mcdonalds-just-became-a-dividend-king-but-its-2-52-yield-is-easy-to-overlook/?.tsrc=rss",
-     "source": "247wallst.com",
-     "t": 1798577233,
-     "tone": 0,
-     "reason": null
-    },
-    {
-     "title": "Chipotle Stock Could Gain Even As Its P/E Slips",
-     "link": "https://www.trefis.com/stock/cmg/articles/639759/chipotle-stock-could-gain-even-as-its-p-e-slips/2026-12-29?.tsrc=rss",
-     "source": "trefis.com",
-     "t": 1798548917,
-     "tone": 0,
-     "reason": null
-    }
-   ],
-   "tone": 0,
-   "name": "Yum! Brands",
-   "sector": "Consumer Discretionary",
-   "mood": -1,
-   "qty": 150,
-   "confidence": 43,
-   "parts": [
-    [
-     "How often this setup has worked",
-     46
-    ],
-    [
-     "The whole market is falling",
-     -3
-    ]
-   ],
-   "why": "It is up 20.5% in three months and has eased back to within 0.4% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping. I found no news that changes the setup. Its next earnings report is expected in early February, not confirmed by the company.",
-   "no": "I already placed my two orders for today."
-  },
-  {
-   "limit": 74.2300033569336,
-   "stop": 71.29571642194476,
-   "target": 80.09857722691127,
-   "max_days": 10,
-   "exit_ma": null,
-   "score": 2.249175779869552,
-   "facts": {
-    "gain3m": 22.5,
-    "from20": 0.6
-   },
-   "strategy": "leader",
-   "symbol": "BRO",
-   "last": 74.2300033569336,
-   "last_day": "2026-12-29",
-   "chart": [
-    73.51,
-    72.25,
-    72.9,
-    72.35,
-    73.07,
-    72.73,
-    76.01,
-    78.43,
-    78.38,
-    76.71,
-    73.75,
-    76.61,
-    75.61,
-    75.26,
-    75.65,
-    76.0,
-    74.8,
-    73.75,
-    73.1,
-    72.44,
-    72.43,
-    71.61,
-    71.37,
-    72.68,
-    72.81,
-    72.5,
-    73.06,
-    74.2,
-    74.33,
-    74.23
-   ],
-   "news": [
-    {
-     "title": "Earnings Preview: What To Expect From Brown & Brown's Report",
-     "link": "https://www.barchart.com/story/news/9461527/earnings-preview-what-to-expect-from-brown-brown-s-report?.tsrc=rss",
-     "source": "barchart.com",
-     "t": 1798535139,
-     "tone": 0,
-     "reason": "Profits drive prices over time. What a company expects next often matters more than the quarter it just finished."
-    }
-   ],
-   "tone": 0,
-   "name": "Brown & Brown",
-   "sector": "Financials",
-   "mood": -1,
-   "qty": 336,
-   "confidence": 41,
-   "parts": [
-    [
-     "How often this setup has worked",
-     46
-    ],
-    [
-     "The whole market is falling",
-     -3
-    ],
-    [
-     "My own reading of the news",
-     -2
-    ]
-   ],
-   "why": "It is up 22.5% in three months and has eased back to within 0.6% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping. The broker Raymond James lowered its rating on December 22, so I trust this setup slightly less. Earnings are expected around January 25, after my longest holding time, but the company has not confirmed the date as far as I could find.",
-   "no": "I already placed my two orders for today."
-  },
-  {
-   "limit": 79.95999908447266,
-   "stop": 76.62928553989956,
-   "target": 86.62142617361886,
-   "max_days": 10,
-   "exit_ma": null,
-   "score": 2.031297048746734,
-   "facts": {
-    "gain3m": 20.3,
-    "from20": 0.1
-   },
-   "strategy": "leader",
-   "symbol": "GEHC",
-   "last": 79.95999908447266,
-   "last_day": "2026-12-29",
-   "chart": [
-    82.96,
-    81.84,
-    83.66,
-    81.89,
-    80.64,
-    81.31,
-    82.52,
-    83.33,
-    84.62,
-    83.2,
-    83.76,
-    83.32,
-    82.72,
-    84.09,
-    84.25,
-    82.74,
-    80.53,
-    77.84,
-    78.41,
-    76.54,
-    75.92,
-    77.18,
-    76.73,
-    77.92,
-    77.82,
-    78.54,
-    79.06,
-    79.63,
-    80.4,
-    79.96
-   ],
-   "news": [
-    {
-     "title": "DaVita Backs New K-LEAD Model to Advance Value-Based Kidney Care",
-     "link": "https://finance.yahoo.com/healthcare/articles/davita-backs-k-lead-model-135900682.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "t": 1798639140,
-     "tone": 0,
-     "reason": null
-    },
-    {
-     "title": "Should Investors Add TMO Stock to Their Portfolios Now?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/investors-add-tmo-stock-portfolios-122200754.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "t": 1798633320,
-     "tone": 0,
-     "reason": null
-    },
-    {
-     "title": "Prediction: GE Vernova Will Be Worth More Than GE Aerospace by 2030",
-     "link": "https://www.fool.com/investing/2026/12/30/prediction-ge-vernova-will-be-worth-more-than-ge-aerospace-by-2030/?.tsrc=rss",
-     "source": "fool.com",
-     "t": 1798628102,
-     "tone": 0,
-     "reason": null
-    },
-    {
-     "title": "Here's Why You Should Retain Alcon Stock in Your Portfolio for Now?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-retain-alcon-stock-120900668.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "t": 1798546140,
-     "tone": 0,
-     "reason": null
-    }
-   ],
-   "tone": 0,
-   "name": "GE HealthCare",
-   "sector": "Health Care",
-   "mood": -1,
-   "qty": 300,
-   "confidence": 41,
-   "parts": [
-    [
-     "How often this setup has worked",
-     46
-    ],
-    [
-     "The whole market is falling",
-     -3
-    ],
-    [
-     "My own reading of the news",
-     -2
-    ]
-   ],
-   "why": "It is up 20.3% in three months and has eased back to within 0.1% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping. Two banks, Citi and Morgan Stanley, took a negative view of the stock this month, so I trust this setup slightly less. Earnings are expected in early February, not confirmed.",
-   "no": "I already placed my two orders for today."
-  },
-  {
-   "limit": 247.05999755859375,
-   "stop": 229.21284702845983,
-   "target": 282.7542986188616,
-   "max_days": 10,
-   "exit_ma": null,
-   "score": 3.5419860914516987,
-   "facts": {
-    "gain3m": 35.4,
-    "from20": -0.7
-   },
-   "strategy": "leader",
-   "symbol": "SN",
-   "last": 247.05999755859375,
-   "last_day": "2026-12-29",
-   "chart": [
-    223.29,
-    220.12,
-    230.09,
-    216.8,
-    212.64,
-    225.37,
-    228.93,
-    232.5,
-    236.98,
-    235.7,
-    240.42,
-    256.05,
-    257.99,
-    262.71,
-    264.23,
-    254.95,
-    248.93,
-    246.83,
-    241.23,
-    239.26,
-    243.33,
-    242.65,
-    248.44,
-    253.02,
-    253.36,
-    235.76,
-    244.66,
-    245.93,
-    248.53,
-    247.06
-   ],
-   "news": [
-    {
-     "title": "Dear SharkNinja Stock Fans, Keep an Eye on This FDA Review",
-     "link": "https://www.barchart.com/story/news/9454960/dear-sharkninja-stock-fans-keep-an-eye-on-this-fda-review?.tsrc=rss",
-     "source": "barchart.com",
-     "t": 1798475025,
-     "tone": 0,
-     "reason": null
-    }
-   ],
-   "tone": 0,
-   "name": "SharkNinja",
-   "sector": "Consumer Discretionary",
-   "mood": -1,
-   "qty": 56,
-   "confidence": 40,
-   "parts": [
-    [
-     "How often this setup has worked",
-     46
-    ],
-    [
-     "The whole market is falling",
-     -3
-    ],
-    [
-     "My own reading of the news",
-     -3
-    ]
-   ],
-   "why": "It is up 35.4% in three months and has eased back to within 0.7% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping. The US health regulator is reviewing safety reports about its CryoGlow face masks, and news from that could make the price jump past my stop, so I trust this setup a little less. Earnings are expected around February 9, not confirmed.",
-   "no": "I already placed my two orders for today."
+   "why": "It is up 24.3% in three months and has eased back to within 0.2% of its 20-day average. I would rather buy a strong stock when it is calm than when it is jumping.",
+   "no": null
   }
  ],
  "news": [
   {
-   "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
-   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "title": "Nike: Just buy it — for less, says Mike Khouw",
+   "link": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
    "source": "CNBC",
-   "t": 1798665467,
-   "tone": 0,
-   "reason": "Interest rates change what every loan costs. Higher rates usually hurt fast-growing and property companies. Lower rates usually help them."
-  },
-  {
-   "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-   "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-   "source": "CNBC",
-   "t": 1798664560,
+   "t": 1798723685,
    "tone": 0,
    "reason": null
   },
   {
-   "title": "Prediction market traders are split on rate outlook for 2027",
-   "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+   "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+   "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
    "source": "CNBC",
-   "t": 1798660069,
+   "t": 1798722675,
+   "tone": 1,
+   "reason": "Tariffs and trade limits raise costs for companies that buy or sell abroad, such as carmakers, chip makers and retailers."
+  },
+  {
+   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "source": "CNBC",
+   "t": 1798722141,
+   "tone": 0,
+   "reason": "Expensive oil helps energy companies and hurts airlines, cruise lines and delivery firms. Cheap oil does the reverse."
+  },
+  {
+   "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+   "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+   "source": "CNBC",
+   "t": 1798720044,
    "tone": 0,
    "reason": null
   },
   {
-   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-   "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "title": "You may qualify for more student loan assistance at work in 2027. Here's how",
+   "link": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
    "source": "CNBC",
-   "t": 1798659821,
+   "t": 1798718401,
    "tone": 0,
-   "reason": "Interest rates change what every loan costs. Higher rates usually hurt fast-growing and property companies. Lower rates usually help them."
+   "reason": null
   },
   {
-   "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
-   "link": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+   "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+   "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
    "source": "CNBC",
-   "t": 1798659806,
+   "t": 1798696801,
    "tone": 0,
+   "reason": null
+  },
+  {
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "source": "CNBC",
+   "t": 1798695583,
+   "tone": 0,
+   "reason": "Many large American companies sell or build things in China, so trouble there can reach their profits."
+  },
+  {
+   "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+   "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+   "source": "CNBC",
+   "t": 1798687580,
+   "tone": 1,
    "reason": null
   },
   {
@@ -914,38 +1803,6 @@
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
    "source": "Federal Reserve",
    "t": 1798657200,
-   "tone": 0,
-   "reason": null
-  },
-  {
-   "title": "Google says the Gemini hack was material. It hasn’t said why",
-   "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-   "source": "CNBC",
-   "t": 1798655055,
-   "tone": 0,
-   "reason": null
-  },
-  {
-   "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
-   "link": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
-   "source": "CNBC",
-   "t": 1798654478,
-   "tone": 0,
-   "reason": "Chip and AI companies are a big part of the S&P 500, so news about them can move the whole index."
-  },
-  {
-   "title": "Restaurant bankruptcies hit record high in 2026",
-   "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
-   "source": "CNBC",
-   "t": 1798652368,
-   "tone": 1,
-   "reason": null
-  },
-  {
-   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
-   "source": "Federal Reserve",
-   "t": 1798570800,
    "tone": 0,
    "reason": null
   }
@@ -1608,7 +2465,7 @@
     "name": "Dow",
     "price": 49962.51,
     "change": -0.98,
-    "prev": 50455.94,
+    "prev": 50455.9,
     "points": [
      [
       1798641000,
@@ -1931,682 +2788,285 @@
    {
     "symbol": "^VIX",
     "name": "Fear index (VIX)",
-    "price": 16.82,
-    "change": 8.17,
-    "prev": 15.55,
+    "price": 17.95,
+    "change": 6.72,
+    "prev": 16.82,
     "points": [
      [
-      1798618500,
-      15.82
+      1798704900,
+      17.65
      ],
      [
-      1798618800,
-      15.81
+      1798705200,
+      17.58
      ],
      [
-      1798619100,
-      15.84
+      1798705500,
+      17.54
      ],
      [
-      1798619400,
-      15.83
+      1798705800,
+      17.67
      ],
      [
-      1798619700,
-      15.8
+      1798706100,
+      17.81
      ],
      [
-      1798620000,
-      15.79
+      1798706400,
+      17.81
      ],
      [
-      1798620300,
-      15.78
+      1798706700,
+      17.83
      ],
      [
-      1798620600,
-      15.76
+      1798707000,
+      17.79
      ],
      [
-      1798620900,
-      15.74
+      1798707300,
+      17.8
      ],
      [
-      1798621200,
-      15.72
+      1798707600,
+      17.72
      ],
      [
-      1798621500,
-      15.73
+      1798707900,
+      17.75
      ],
      [
-      1798621800,
-      15.71
+      1798708200,
+      17.75
      ],
      [
-      1798622100,
-      15.73
+      1798708500,
+      17.81
      ],
      [
-      1798622400,
-      15.69
+      1798708800,
+      17.79
      ],
      [
-      1798622700,
-      15.69
+      1798709100,
+      17.75
      ],
      [
-      1798623000,
-      15.69
+      1798709400,
+      17.74
      ],
      [
-      1798623300,
-      15.7
+      1798709700,
+      17.7
      ],
      [
-      1798623600,
-      15.67
+      1798710000,
+      17.63
      ],
      [
-      1798623900,
-      15.66
+      1798710300,
+      17.64
      ],
      [
-      1798624200,
-      15.63
+      1798710600,
+      17.6
      ],
      [
-      1798624500,
-      15.66
+      1798710900,
+      17.6
      ],
      [
-      1798624800,
-      15.7
+      1798711200,
+      17.54
      ],
      [
-      1798625100,
-      15.71
+      1798711500,
+      17.65
      ],
      [
-      1798625400,
-      15.75
+      1798711800,
+      17.66
      ],
      [
-      1798625700,
-      15.77
+      1798712100,
+      17.69
      ],
      [
-      1798626000,
-      15.73
+      1798712400,
+      17.68
      ],
      [
-      1798626300,
-      15.72
+      1798712700,
+      17.72
      ],
      [
-      1798626600,
-      15.72
+      1798713000,
+      17.67
      ],
      [
-      1798626900,
-      15.73
+      1798713300,
+      17.64
      ],
      [
-      1798627200,
-      15.7
+      1798713600,
+      17.64
      ],
      [
-      1798627500,
-      15.7
+      1798713900,
+      17.69
      ],
      [
-      1798627800,
-      15.68
+      1798714200,
+      17.7
      ],
      [
-      1798628100,
-      15.69
+      1798714500,
+      17.67
      ],
      [
-      1798628400,
-      15.71
+      1798714800,
+      17.63
      ],
      [
-      1798628700,
-      15.68
+      1798715100,
+      17.58
      ],
      [
-      1798629000,
-      15.72
+      1798715400,
+      17.58
      ],
      [
-      1798629300,
-      15.69
+      1798715700,
+      17.63
      ],
      [
-      1798629600,
-      15.67
+      1798716000,
+      17.63
      ],
      [
-      1798629900,
-      15.66
+      1798716300,
+      17.75
      ],
      [
-      1798630200,
-      15.67
+      1798716600,
+      17.77
      ],
      [
-      1798630500,
-      15.67
+      1798716900,
+      17.79
      ],
      [
-      1798630800,
-      15.66
+      1798717200,
+      17.79
      ],
      [
-      1798631100,
-      15.67
+      1798717500,
+      17.81
      ],
      [
-      1798631400,
-      15.63
+      1798717800,
+      17.89
      ],
      [
-      1798631700,
-      15.62
+      1798718100,
+      17.86
      ],
      [
-      1798632000,
-      15.6
+      1798718400,
+      17.85
      ],
      [
-      1798632300,
-      15.57
+      1798718700,
+      17.84
      ],
      [
-      1798632600,
-      15.59
+      1798719000,
+      17.78
      ],
      [
-      1798632900,
-      15.59
+      1798719300,
+      17.89
      ],
      [
-      1798633200,
-      15.59
+      1798719600,
+      17.9
      ],
      [
-      1798633500,
-      15.59
+      1798719900,
+      17.95
      ],
      [
-      1798633800,
-      15.58
+      1798720200,
+      17.85
      ],
      [
-      1798634100,
-      15.59
+      1798720500,
+      17.83
      ],
      [
-      1798634400,
-      15.56
+      1798720800,
+      17.89
      ],
      [
-      1798634700,
-      15.54
+      1798721100,
+      18.05
      ],
      [
-      1798635000,
-      15.53
+      1798721400,
+      18.05
      ],
      [
-      1798635300,
-      15.53
+      1798721700,
+      17.99
      ],
      [
-      1798635600,
-      15.57
+      1798722000,
+      18.07
      ],
      [
-      1798635900,
-      15.58
+      1798722300,
+      18.02
      ],
      [
-      1798636200,
-      15.53
+      1798722600,
+      17.95
      ],
      [
-      1798636500,
-      15.52
+      1798722900,
+      17.93
      ],
      [
-      1798636800,
-      15.56
+      1798723200,
+      17.98
      ],
      [
-      1798637100,
-      15.59
+      1798723500,
+      17.94
      ],
      [
-      1798637400,
-      15.58
-     ],
-     [
-      1798637700,
-      15.61
-     ],
-     [
-      1798638000,
-      15.59
-     ],
-     [
-      1798638300,
-      15.63
-     ],
-     [
-      1798638600,
-      15.6
-     ],
-     [
-      1798638900,
-      15.59
-     ],
-     [
-      1798639200,
-      15.6
-     ],
-     [
-      1798639500,
-      15.6
-     ],
-     [
-      1798639800,
-      15.59
-     ],
-     [
-      1798640100,
-      15.59
-     ],
-     [
-      1798640400,
-      15.62
-     ],
-     [
-      1798640700,
-      15.63
-     ],
-     [
-      1798641000,
-      15.71
-     ],
-     [
-      1798641300,
-      15.61
-     ],
-     [
-      1798641600,
-      15.53
-     ],
-     [
-      1798641900,
-      15.48
-     ],
-     [
-      1798642200,
-      15.52
-     ],
-     [
-      1798642500,
-      15.46
-     ],
-     [
-      1798642800,
-      15.55
-     ],
-     [
-      1798643100,
-      15.43
-     ],
-     [
-      1798643400,
-      15.42
-     ],
-     [
-      1798643700,
-      15.39
-     ],
-     [
-      1798644000,
-      15.37
-     ],
-     [
-      1798644300,
-      15.64
-     ],
-     [
-      1798644600,
-      15.79
-     ],
-     [
-      1798644900,
-      15.88
-     ],
-     [
-      1798645200,
-      16.22
-     ],
-     [
-      1798645500,
-      16.01
-     ],
-     [
-      1798645800,
-      15.87
-     ],
-     [
-      1798646100,
-      16.01
-     ],
-     [
-      1798646400,
-      15.92
-     ],
-     [
-      1798646700,
-      16.18
-     ],
-     [
-      1798647000,
-      16.26
-     ],
-     [
-      1798647300,
-      16.25
-     ],
-     [
-      1798647600,
-      16.3
-     ],
-     [
-      1798647900,
-      16.29
-     ],
-     [
-      1798648200,
-      16.3
-     ],
-     [
-      1798648500,
-      16.3
-     ],
-     [
-      1798648800,
-      16.33
-     ],
-     [
-      1798649100,
-      16.43
-     ],
-     [
-      1798649400,
-      16.3
-     ],
-     [
-      1798649700,
-      16.34
-     ],
-     [
-      1798650000,
-      16.4
-     ],
-     [
-      1798650300,
-      16.47
-     ],
-     [
-      1798650600,
-      16.44
-     ],
-     [
-      1798650900,
-      16.34
-     ],
-     [
-      1798651200,
-      16.31
-     ],
-     [
-      1798651500,
-      16.34
-     ],
-     [
-      1798651800,
-      16.4
-     ],
-     [
-      1798652100,
-      16.41
-     ],
-     [
-      1798652400,
-      16.55
-     ],
-     [
-      1798652700,
-      16.61
-     ],
-     [
-      1798653000,
-      16.82
-     ],
-     [
-      1798653300,
-      16.87
-     ],
-     [
-      1798653600,
-      16.73
-     ],
-     [
-      1798653900,
-      16.73
-     ],
-     [
-      1798654200,
-      16.96
-     ],
-     [
-      1798654500,
-      16.92
-     ],
-     [
-      1798654800,
-      16.91
-     ],
-     [
-      1798655100,
-      16.77
-     ],
-     [
-      1798655400,
-      16.75
-     ],
-     [
-      1798655700,
-      16.71
-     ],
-     [
-      1798656000,
-      16.7
-     ],
-     [
-      1798656300,
-      16.87
-     ],
-     [
-      1798656600,
-      17.02
-     ],
-     [
-      1798656900,
-      17.07
-     ],
-     [
-      1798657200,
-      17.03
-     ],
-     [
-      1798657500,
-      16.98
-     ],
-     [
-      1798657800,
-      17.07
-     ],
-     [
-      1798658100,
-      17.11
-     ],
-     [
-      1798658400,
-      17.25
-     ],
-     [
-      1798658700,
-      17.33
-     ],
-     [
-      1798659000,
-      17.28
-     ],
-     [
-      1798659300,
-      17.45
-     ],
-     [
-      1798659600,
-      17.26
-     ],
-     [
-      1798659900,
-      17.13
-     ],
-     [
-      1798660200,
-      17.12
-     ],
-     [
-      1798660500,
-      17.09
-     ],
-     [
-      1798660800,
-      17.33
-     ],
-     [
-      1798661100,
-      17.49
-     ],
-     [
-      1798661400,
-      17.43
-     ],
-     [
-      1798661700,
-      17.23
-     ],
-     [
-      1798662000,
-      17.09
-     ],
-     [
-      1798662300,
-      17.08
-     ],
-     [
-      1798662600,
-      16.92
-     ],
-     [
-      1798662900,
-      16.9
-     ],
-     [
-      1798663200,
-      16.9
-     ],
-     [
-      1798663500,
-      16.86
-     ],
-     [
-      1798663800,
-      16.84
-     ],
-     [
-      1798664100,
-      16.74
-     ],
-     [
-      1798664400,
-      16.86
-     ],
-     [
-      1798664700,
-      16.83
-     ],
-     [
-      1798665000,
-      16.81
-     ],
-     [
-      1798665300,
-      16.82
+      1798723741,
+      17.95
      ]
     ]
    }
   ]
  },
  "equity": 99912.07,
- "day_start": 100000.0,
- "day": "2026-12-30",
- "new_today": 2,
- "curve": [
-  [
-   1798651127,
-   100000.0
-  ],
-  [
-   1798651127,
-   100000.0
-  ],
-  [
-   1798661113,
-   99838.81
-  ],
-  [
-   1798661113,
-   99838.81
-  ],
-  [
-   1798666970,
-   99912.07
-  ],
-  [
-   1798666970,
-   99912.07
-  ]
- ],
+ "day_start": 99912.07,
+ "day": "2026-12-31",
+ "new_today": 0,
+ "curve": [],
  "scanned": 503,
- "prep_day": "2026-12-30",
- "updated": 1798666970,
- "day_number": 1,
+ "prep_day": "2026-12-31",
+ "updated": 1798724650,
+ "day_number": 2,
  "days_total": 40,
  "first_day": "2026-12-30",
  "last_day": "2027-02-26",
  "start_cash": 100000.0,
  "blocked": null,
- "next_day": "2026-12-31",
+ "next_day": "2027-01-04",
  "skipped": [],
  "health": null,
  "orders_day": "2026-12-30",

@@ -1,0 +1,66 @@
+{
+  "view": "Before the open, futures (bets on where the market will start) point to a fall of about 0.5% on the last trading day of the year. Oil jumped on a report that the US may strike Iran again, and the Federal Reserve's notes said more interest rate rises are likely, so I expect a weak, thin day where new buys need extra care. Several of today's ideas are stocks that have dropped quickly, and those bounces can fail when the whole market is sliding. I would be wrong if oil gives back its jump and the S&P 500 (an index of about 500 big US companies) climbs above Wednesday's close of 7,331.",
+  "news": [
+    {
+      "title": "New US jobless claims rise a little to 188,000 but stay very low",
+      "reason": "This counts people asking for unemployment pay for the first time. It rose from 182,000, slightly above the 185,000 forecast on this page. Few layoffs help shops and lenders, but a strong job market also gives the Fed less reason to stop raising rates. I think the effect on prices today is small, because the number was close to what people expected.",
+      "stocks": [],
+      "source": "Trading Economics",
+      "link": "https://tradingeconomics.com/united-states/jobless-claims"
+    },
+    {
+      "title": "Oil jumps almost 6% on a report that Trump is weighing new strikes on Iran",
+      "reason": "Brent crude, the world's main oil price, rose to about $89 a barrel. Dearer oil helps oil producers and hurts airlines and other big fuel users, and it can push inflation up, which makes rate rises more likely. I am fairly sure of that link. The report says no final decision has been made, so the jump could reverse quickly.",
+      "stocks": [],
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+    },
+    {
+      "title": "US puts a 15% tax on imported refined copper from January 1",
+      "reason": "The tax is due to rise to 30% in 2028. It can help companies that mine copper in the US, because rival imports cost more: Freeport-McMoRan was up about 10% before the open. It can hurt companies that buy a lot of copper, such as makers of wiring and electrical gear. I am confident about the direction, less so about how long the jump lasts.",
+      "stocks": ["FCX"],
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "Fed notes: almost all officials think more rate rises are likely",
+      "reason": "The Federal Reserve, the US central bank, published the notes of its December meeting on Wednesday. A couple of officials said a bigger step could be needed if inflation does not improve. Higher rates make borrowing dearer, which tends to hurt home lenders and builders most. The S&P 500 fell 0.84% that day, but it was already lower before the notes came out, so they are only part of the reason.",
+      "stocks": ["RKT", "MAS"],
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    },
+    {
+      "title": "Meta falls after its AI chief says sorry for remarks about people",
+      "reason": "Alexandr Wang apologised after a newspaper reported comments he made at a private event. Meta closed 2.3% lower on Wednesday. Other big technology companies fell too, and investors also worry about how much Meta spends on AI, so nobody can say how much of the drop came from the remarks. I see embarrassment here, not a clear hit to sales.",
+      "stocks": ["META"],
+      "source": "FX Leaders",
+      "link": "https://www.fxleaders.com/news/2026/12/30/meta-platforms-stock-tests-700-support-as-ai-chiefs-remarks-and-spending-plans-raise-new-questions/"
+    },
+    {
+      "title": "Security stocks climb again after break-in news at Google and Anthropic",
+      "reason": "Google said an attacker copied code from two of its AI models, and Reuters reported that Anthropic stopped similar attempts. Fear of hacking can bring more customers to security companies. Okta, which handles company logins, rose 4.8% on Wednesday. The link is likely but not proven, and stocks that rise on fear can fall back when the headlines fade.",
+      "stocks": ["OKTA", "GOOGL"],
+      "source": "Yahoo Finance",
+      "link": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-extend-rally-google-100739543.html"
+    }
+  ],
+  "stocks": {
+    "MSCI": { "adjust": 0, "reason": "One automated website says it fell 10.7% after hours on Wednesday, but CNBC and Yahoo showed no such price when I checked, and I found no company news. I treat it as unconfirmed. Its next earnings call is on January 26, after my longest holding time." },
+    "TYL": { "adjust": 0, "reason": "I found no fresh company news. Its next earnings report is expected around February 10, not confirmed by the company." },
+    "CVNA": { "skip": true, "reason": "Gotham City Research, a short seller (it profits when a stock falls), said this year that Carvana overstated its earnings through deals with related companies. Carvana says that is completely wrong. I cannot settle an accounting question, so I stay out." },
+    "EW": { "adjust": -3, "reason": "Edwards pulled all of its ECLIPTIS heart clips this month after reports of clips moving or coming loose, so I trust a quick bounce a little less. Earnings are expected around February 9, not confirmed." },
+    "RKT": { "adjust": -4, "reason": "The average 30-year mortgage rate was 7.21% on December 24, and the Fed's notes point to more rate rises. That is a real reason for a home lender to fall, so a bounce is less certain. I found no set date for its next earnings; last year's report for this quarter came on February 26." },
+    "ARES": { "adjust": -2, "reason": "Investors asked to take 11.9% of their shares out of its big private lending fund, and it will pay out only 5%. Requests are falling, but the worry is not over. Earnings are expected around February 4, not confirmed." },
+    "META": { "adjust": -2, "reason": "It fell after its AI chief apologised for remarks about people, while investors already worried about its AI spending. The story may run for a few more days. Earnings are expected around January 27, after my holding time, not confirmed." },
+    "MAS": { "adjust": -2, "reason": "Masco sells paint and plumbing goods, and higher interest rates can slow home projects. It also just bought the Liquid Nails brand and sold BrassCraft. Earnings are expected around February 9, not confirmed." },
+    "VTRS": { "adjust": 0, "reason": "I found no fresh news that explains the drop. There is no set date for its next earnings; last year's report for this quarter came on February 26." },
+    "EL": { "adjust": 0, "reason": "I found no fresh company news that explains the drop, so nobody can say for sure why it fell. Earnings are expected around February 4, not confirmed." },
+    "OKTA": { "adjust": 0, "reason": "It rose with other security stocks after break-in news at Google, not because of its own results. That is a real reason, but it can fade. It reported on December 1, and I found no date for the next report." },
+    "MRSH": { "adjust": 0, "reason": "The company has set its next earnings report for January 28, after my longest holding time. I found no other fresh news." },
+    "REGN": { "adjust": -2, "reason": "In October the company expected a US regulator's decision by the end of 2026 on a ready-filled syringe for its eye medicine, and I could not find the result. A surprise could move the price. Earnings are expected around January 29, not confirmed." },
+    "DLTR": { "adjust": 0, "reason": "I found no fresh company news. It last reported on November 24, and there is no date yet for the next report." },
+    "TSN": { "adjust": 0, "reason": "I found no fresh news that explains its recent moves. Earnings are expected around February 1, not confirmed." },
+    "AJG": { "adjust": 0, "reason": "I found no fresh company news. Earnings are expected around February 4, not confirmed." },
+    "VLTO": { "adjust": 0, "reason": "I found no fresh company news. Earnings are expected around February 2, not confirmed." }
+  }
+}

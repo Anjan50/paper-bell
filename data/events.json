@@ -70,5 +70,29 @@
   "kind": "order",
   "symbol": "MAS",
   "text": "Order: buy 202 MAS if it trades at $76.33 or less today."
+ },
+ {
+  "t": 1798748760,
+  "kind": "buy",
+  "symbol": "EW",
+  "text": "Bought 231 EW at $103.27. If I am wrong I get out at $99.95 and lose about $768."
+ },
+ {
+  "t": 1798748760,
+  "kind": "buy",
+  "symbol": "MAS",
+  "text": "Bought 202 MAS at $74.35. If I am wrong I get out at $71.40 and lose about $597."
+ },
+ {
+  "t": 1798753424,
+  "kind": "learn",
+  "symbol": null,
+  "text": "No setup finished today, so nothing changes. I do not invent lessons."
+ },
+ {
+  "t": 1798753424,
+  "kind": "close",
+  "symbol": null,
+  "text": "Day 2 of 40: up $32.51. The account is worth $99,944.58."
  }
 ]

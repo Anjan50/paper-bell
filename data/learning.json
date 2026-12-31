@@ -39,6 +39,46 @@
      "own": 0.0
     }
    }
+  },
+  {
+   "date": "2026-12-31",
+   "lessons": [
+    "No setup finished today, so nothing changes. I do not invent lessons."
+   ],
+   "finished": 0,
+   "following": 18,
+   "beliefs": {
+    "orb": {
+     "win_chance": 0.445,
+     "avg_r": -0.039,
+     "status": "half",
+     "own": 0.0
+    },
+    "gap": {
+     "win_chance": 0.541,
+     "avg_r": 0.134,
+     "status": "full",
+     "own": 0.0
+    },
+    "dip": {
+     "win_chance": 0.599,
+     "avg_r": 0.028,
+     "status": "full",
+     "own": 0.0
+    },
+    "breakout": {
+     "win_chance": 0.457,
+     "avg_r": 0.003,
+     "status": "half",
+     "own": 0.0
+    },
+    "leader": {
+     "win_chance": 0.456,
+     "avg_r": 0.039,
+     "status": "full",
+     "own": 0.0
+    }
+   }
   }
  ],
  "patterns": [],

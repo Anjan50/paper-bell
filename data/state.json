@@ -1,5 +1,5 @@
 {
- "cash": 54403.23186929322,
+ "cash": 15528.353368759159,
  "positions": [
   {
    "symbol": "MSCI",
@@ -63,8 +63,8 @@
    "stop": 632.2,
    "target": 696.19,
    "risk": 820.35,
-   "last": 645.989990234375,
-   "checked": 1798748700,
+   "last": 648.1199951171875,
+   "checked": 1798750860,
    "path": [
     [
      1798641000,
@@ -141,6 +141,14 @@
     [
      1798747200,
      645.23
+    ],
+    [
+     1798749000,
+     645.83
+    ],
+    [
+     1798750800,
+     648.12
     ]
    ],
    "max_days": 10,
@@ -188,8 +196,8 @@
    "stop": 395.4,
    "target": 454.77,
    "risk": 982.94,
-   "last": 414.635009765625,
-   "checked": 1798748679,
+   "last": 415.7200012207031,
+   "checked": 1798750860,
    "path": [
     [
      1798641000,
@@ -254,24 +262,25 @@
     [
      1798745400,
      413.1
+    ],
+    [
+     1798749000,
+     414.93
+    ],
+    [
+     1798750800,
+     415.72
     ]
    ],
    "max_days": 10,
    "exit_ma": null
-  }
- ],
- "orders": [
+  },
   {
    "symbol": "EW",
    "name": "Edwards Lifesciences",
    "sector": "Health Care",
    "strategy": "dip",
    "qty": 231,
-   "limit": 104.26000213623047,
-   "stop": 99.9475018637521,
-   "target": null,
-   "max_days": 5,
-   "exit_ma": 5,
    "confidence": 57,
    "parts": [
     [
@@ -297,6 +306,9 @@
     "above200": 15.8,
     "fall5": -1.4
    },
+   "mood": -1,
+   "tone": 1,
+   "id": "2026-12-31-EW",
    "news": [
     {
      "title": "Do You Really Understand Boston Scientific Stock's Risk?",
@@ -331,11 +343,75 @@
      "reason": null
     }
    ],
-   "mood": -1,
-   "tone": 1,
-   "placed": 1798748750,
-   "expires": 1798750800,
-   "day": "2026-12-31"
+   "kind": "swing",
+   "day": "2026-12-31",
+   "bought": 1798748760,
+   "entry": 103.2716,
+   "stop": 99.95,
+   "target": null,
+   "risk": 767.87,
+   "last": 103.62999725341797,
+   "checked": 1798750860,
+   "path": [
+    [
+     1798727400,
+     104.0
+    ],
+    [
+     1798729200,
+     103.92
+    ],
+    [
+     1798731000,
+     103.74
+    ],
+    [
+     1798732800,
+     103.41
+    ],
+    [
+     1798734600,
+     103.22
+    ],
+    [
+     1798736400,
+     103.26
+    ],
+    [
+     1798738200,
+     103.21
+    ],
+    [
+     1798740000,
+     103.17
+    ],
+    [
+     1798741800,
+     103.05
+    ],
+    [
+     1798743600,
+     103.08
+    ],
+    [
+     1798745400,
+     102.98
+    ],
+    [
+     1798747200,
+     103.05
+    ],
+    [
+     1798749000,
+     103.27
+    ],
+    [
+     1798750800,
+     103.63
+    ]
+   ],
+   "max_days": 5,
+   "exit_ma": 5
   },
   {
    "symbol": "MAS",
@@ -343,11 +419,6 @@
    "sector": "Industrials",
    "strategy": "dip",
    "qty": 202,
-   "limit": 76.33000183105469,
-   "stop": 71.3960737500872,
-   "target": null,
-   "max_days": 5,
-   "exit_ma": 5,
    "confidence": 55,
    "parts": [
     [
@@ -369,14 +440,82 @@
     "above200": 3.8,
     "fall5": -1.5
    },
-   "news": [],
    "mood": -1,
    "tone": 0,
-   "placed": 1798748750,
-   "expires": 1798750800,
-   "day": "2026-12-31"
+   "id": "2026-12-31-MAS",
+   "news": [],
+   "kind": "swing",
+   "day": "2026-12-31",
+   "bought": 1798748760,
+   "entry": 74.3522,
+   "stop": 71.4,
+   "target": null,
+   "risk": 597.13,
+   "last": 74.56999969482422,
+   "checked": 1798750860,
+   "path": [
+    [
+     1798727400,
+     75.44
+    ],
+    [
+     1798729200,
+     74.79
+    ],
+    [
+     1798731000,
+     74.96
+    ],
+    [
+     1798732800,
+     74.71
+    ],
+    [
+     1798734600,
+     74.62
+    ],
+    [
+     1798736400,
+     74.39
+    ],
+    [
+     1798738200,
+     74.15
+    ],
+    [
+     1798740000,
+     74.07
+    ],
+    [
+     1798741800,
+     73.9
+    ],
+    [
+     1798743600,
+     74.2
+    ],
+    [
+     1798745400,
+     74.26
+    ],
+    [
+     1798747200,
+     74.17
+    ],
+    [
+     1798749000,
+     74.33
+    ],
+    [
+     1798750800,
+     74.57
+    ]
+   ],
+   "max_days": 5,
+   "exit_ma": 5
   }
  ],
+ "orders": [],
  "ideas": [
   {
    "limit": 104.26000213623047,
@@ -1945,6 +2084,14 @@
  ],
  "news": [
   {
+   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "source": "CNBC",
+   "t": 1798747676,
+   "tone": 0,
+   "reason": "Expensive oil helps energy companies and hurts airlines, cruise lines and delivery firms. Cheap oil does the reverse."
+  },
+  {
    "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
    "link": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
    "source": "CNBC",
@@ -1969,6 +2116,14 @@
    "reason": "Chip and AI companies are a big part of the S&P 500, so news about them can move the whole index."
   },
   {
+   "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+   "source": "CNBC",
+   "t": 1798739133,
+   "tone": 0,
+   "reason": "Expensive oil helps energy companies and hurts airlines, cruise lines and delivery firms. Cheap oil does the reverse."
+  },
+  {
    "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
    "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
    "source": "CNBC",
@@ -1985,26 +2140,10 @@
    "reason": "Many large American companies sell or build things in China, so trouble there can reach their profits."
   },
   {
-   "title": "Energy investing outlook for 2027: Four themes to watch",
-   "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-   "source": "CNBC",
-   "t": 1798736525,
-   "tone": 0,
-   "reason": null
-  },
-  {
    "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
    "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
    "source": "CNBC",
    "t": 1798734058,
-   "tone": 0,
-   "reason": null
-  },
-  {
-   "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
-   "link": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
-   "source": "CNBC",
-   "t": 1798730637,
    "tone": 0,
    "reason": null
   },
@@ -2023,8 +2162,8 @@
    {
     "symbol": "^GSPC",
     "name": "S&P 500",
-    "price": 7262.92,
-    "change": -0.93,
+    "price": 7265.61,
+    "change": -0.9,
     "prev": 7331.44,
     "points": [
      [
@@ -2312,16 +2451,44 @@
       7261.19
      ],
      [
-      1798748750,
-      7262.92
+      1798748700,
+      7264.71
+     ],
+     [
+      1798749000,
+      7262.07
+     ],
+     [
+      1798749300,
+      7262.29
+     ],
+     [
+      1798749600,
+      7257.87
+     ],
+     [
+      1798749900,
+      7252.3
+     ],
+     [
+      1798750200,
+      7259.3
+     ],
+     [
+      1798750500,
+      7266.93
+     ],
+     [
+      1798750800,
+      7265.61
      ]
     ]
    },
    {
     "symbol": "^IXIC",
     "name": "Nasdaq",
-    "price": 24485.785,
-    "change": -0.99,
+    "price": 24493.168,
+    "change": -0.96,
     "prev": 24729.818,
     "points": [
      [
@@ -2609,16 +2776,44 @@
       24480.11
      ],
      [
-      1798748749,
-      24485.79
+      1798748700,
+      24493.24
+     ],
+     [
+      1798749000,
+      24481.92
+     ],
+     [
+      1798749300,
+      24478.7
+     ],
+     [
+      1798749600,
+      24462.77
+     ],
+     [
+      1798749900,
+      24442.73
+     ],
+     [
+      1798750200,
+      24469.3
+     ],
+     [
+      1798750500,
+      24499.64
+     ],
+     [
+      1798750800,
+      24493.17
      ]
     ]
    },
    {
     "symbol": "^DJI",
     "name": "Dow",
-    "price": 49497.57,
-    "change": -0.93,
+    "price": 49520.78,
+    "change": -0.88,
     "prev": 49962.51,
     "points": [
      [
@@ -2906,16 +3101,44 @@
       49490.25
      ],
      [
-      1798748749,
-      49497.57
+      1798748700,
+      49507.35
+     ],
+     [
+      1798749000,
+      49492.44
+     ],
+     [
+      1798749300,
+      49503.48
+     ],
+     [
+      1798749600,
+      49482.65
+     ],
+     [
+      1798749900,
+      49440.7
+     ],
+     [
+      1798750200,
+      49489.55
+     ],
+     [
+      1798750500,
+      49529.62
+     ],
+     [
+      1798750800,
+      49520.78
      ]
     ]
    },
    {
     "symbol": "^VIX",
     "name": "Fear index (VIX)",
-    "price": 18.11,
-    "change": 7.67,
+    "price": 17.69,
+    "change": 5.17,
     "prev": 16.82,
     "points": [
      [
@@ -3491,17 +3714,69 @@
       18.08
      ],
      [
-      1798747846,
-      18.11
+      1798747800,
+      18.09
+     ],
+     [
+      1798748100,
+      17.93
+     ],
+     [
+      1798748400,
+      17.88
+     ],
+     [
+      1798748700,
+      17.86
+     ],
+     [
+      1798749000,
+      17.94
+     ],
+     [
+      1798749300,
+      17.9
+     ],
+     [
+      1798749600,
+      17.9
+     ],
+     [
+      1798749900,
+      17.95
+     ],
+     [
+      1798750200,
+      17.84
+     ],
+     [
+      1798750500,
+      17.89
+     ],
+     [
+      1798750800,
+      17.6
+     ],
+     [
+      1798751100,
+      17.66
+     ],
+     [
+      1798751400,
+      17.68
+     ],
+     [
+      1798751700,
+      17.69
      ]
     ]
    }
   ]
  },
- "equity": 99682.6,
+ "equity": 99944.58,
  "day_start": 99912.07,
  "day": "2026-12-31",
- "new_today": 0,
+ "new_today": 2,
  "curve": [
   [
    1798748750,
@@ -3510,11 +3785,19 @@
   [
    1798748750,
    99682.6
+  ],
+  [
+   1798753424,
+   99944.58
+  ],
+  [
+   1798753424,
+   99944.58
   ]
  ],
  "scanned": 503,
  "prep_day": "2026-12-31",
- "updated": 1798748750,
+ "updated": 1798753424,
  "day_number": 2,
  "days_total": 40,
  "first_day": "2026-12-30",
@@ -3525,5 +3808,5 @@
  "skipped": [],
  "health": null,
  "orders_day": "2026-12-31",
- "close_day": "2026-12-30"
+ "close_day": "2026-12-31"
 }

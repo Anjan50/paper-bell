@@ -58,5 +58,17 @@
   "kind": "plan",
   "symbol": null,
   "text": "Checked 503 stocks and found 17 ideas worth a closer look."
+ },
+ {
+  "t": 1798748750,
+  "kind": "order",
+  "symbol": "EW",
+  "text": "Order: buy 231 EW if it trades at $104.26 or less today."
+ },
+ {
+  "t": 1798748750,
+  "kind": "order",
+  "symbol": "MAS",
+  "text": "Order: buy 202 MAS if it trades at $76.33 or less today."
  }
 ]
